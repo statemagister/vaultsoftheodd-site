@@ -2,6 +2,6 @@
 title: "Vaults of the ODD"
 ---
 
-Vaults of the ODD is the personal publishing home of Drew Griffiths. The name describes the structure: each section is a vault of something odd and eclectic, kept apart so you can wander into whichever one suits you.
+Vaults of the ODD is the personal publishing home of Drew Griffiths. Each vault holds writing of a different kind, brought together by curiosity rather than a common subject.
 
-It began with close readings of TSR-era Dungeons & Dragons and it now gathers everything alongside that, from gaming analysis to fiction, mythology, writing on Welsh constitutional questions, and plain-language writing about money, together with a growing range of published journals.
+What began with close readings of TSR-era Dungeons & Dragons has grown into a collection of historical research, gaming material, fiction, Welsh mythology, political and economic analysis, and plain-language writing about money. Alongside these sits a growing range of journals published under the Vaults of the ODD imprint.

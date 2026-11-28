@@ -1,6 +1,6 @@
 ---
 title: "Money"
-description: "A plain-language series about money — what it is for, how it behaves, and how to think about it when money is tight. A new article every Monday."
+description: "A plain-language series about money: what it is for, how it behaves, and how to think about it when money is tight. A new article every Monday."
 # Money-specific social-share banner, cascaded to every article in the section.
 cascade:
   images:
@@ -129,7 +129,7 @@ schedule:
     date: "2026-12-28"
 ---
 
-A series about money in plain language — what it is for, how it behaves, and how to think about it — written for people for whom money is often tight, not for those who already have plenty.
+A series about money in plain language: what it is for, how it behaves, and how to think about it. It is written for people for whom money is often tight, not for those who already have plenty.
 
 Each article builds on the one before, so the numbers are the reading order. A **new article publishes every Monday morning**; the ones still to come are listed below with their dates, and each becomes a link on the day it goes live.
 

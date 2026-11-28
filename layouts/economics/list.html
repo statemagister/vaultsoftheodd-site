@@ -20,7 +20,7 @@
     {{- $note := .Site.GetPage "/economics/two-instruments" }}
     {{- if and $charge $stress $longAsset $arith }}
     <section class="instruments" aria-label="How the papers relate">
-      <p class="instruments-lead">Four papers sit alongside each other, forming <strong>two instruments</strong> — each a design with its companion. They address adjacent constraints, and are offered together for that reason and no other.</p>
+      <p class="instruments-lead">Four papers sit alongside each other, forming <strong>two instruments</strong>, each a design with its companion. They address adjacent constraints, and are offered together for that reason and no other.</p>
       <ol class="instrument-list">
         <li class="instrument">
           <a class="instrument-primary" href="{{ $charge.RelPermalink }}">The Persistent Asset Charge</a>
@@ -37,7 +37,7 @@
           </ul>
         </li>
       </ol>
-      {{- with $note }}<p class="instruments-more"><a href="{{ .RelPermalink }}">Read the note — what each answers, what none of them does, and what would settle the rest →</a></p>{{ end }}
+      {{- with $note }}<p class="instruments-more"><a href="{{ .RelPermalink }}">Read the note: what each answers, what none of them does, and what would settle the rest →</a></p>{{ end }}
     </section>
     {{- end }}
 

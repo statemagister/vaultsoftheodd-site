@@ -2,4 +2,4 @@
 title: "The Gaming Vault"
 ---
 
-Close analysis of TSR-era Dungeons & Dragons and its campaign worlds. The writing here pays serious attention to the original material and tries to be honest about what it actually contains: source criticism, setting history, artefacts, and some very peculiar history. It began with Ravenloft; choose a setting below.
+Research into TSR-era Dungeons & Dragons and its campaign worlds, examining original sources, setting history, rules, artefacts and in-world documents. Alongside this are practical guides designed to help Dungeon Masters bring published adventures to the gaming table.

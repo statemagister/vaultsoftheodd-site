@@ -1,6 +1,6 @@
 ---
 title: "The Politics Vault"
-description: "Constitutional development, fiscal architecture and institutional design. A published analytical corpus by Drew Griffiths. Nine papers, no advocacy, no party line."
+description: "Writing on Welsh politics, devolution, independence, constitutional development and the workings of government."
 # The vault is organised into sections, rendered in the order below. A section
 # appears when it has published papers, or when it carries a `note` (used to
 # hold a place for a section whose first paper is still to come). Papers join a
@@ -20,4 +20,4 @@ sections:
     intro: "Independent work that shares standards of analysis but not subject matter with the constitutional programme above. These are institutional design studies and policy architecture papers on questions outside Welsh constitutional development. Each is fully self-contained."
 ---
 
-Analysis and proposals on constitutional development, public institutions and fiscal policy.
+Writing on Welsh politics, devolution, independence, constitutional development and the workings of government. Examining where power rests, how it’s exercised, and what that means for the people of Wales.

@@ -26,7 +26,7 @@
         {{ .Content }}
       </div>
 
-      <p class="fan-disclaimer">General information, not financial advice &mdash; see the note on <a href="/money/">the Money vault</a>. Rules and figures change; check the official sources linked in each article before acting.</p>
+      <p class="fan-disclaimer">General information, not financial advice: see the note on <a href="/money/">the Money vault</a>. Rules and figures change; check the official sources linked in each article before acting.</p>
       {{- /* Route-out for articles that touch debt in passing. Suppressed on the
              debt pieces that already carry this exact link in their own body. */ -}}
       {{- if not (strings.Contains .RawContent "debt-advice-locator") }}
@@ -35,7 +35,7 @@
     </article>
 
     <aside class="money-questions">
-      <strong>Questions?</strong> There are no comments here &mdash; if something needs explaining or looks wrong, email <a href="mailto:contact&#64;vaultsoftheodd.com">contact&#64;vaultsoftheodd.com</a> and I&rsquo;ll read it.
+      <strong>Questions?</strong> There are no comments here. If something needs explaining or looks wrong, email <a href="mailto:contact&#64;vaultsoftheodd.com">contact&#64;vaultsoftheodd.com</a> and I&rsquo;ll read it.
     </aside>
 
     {{- /* Previous / next follow WEIGHT (reading order), never publication date:

@@ -74,7 +74,7 @@
         {{- with (uniq $tags) }}
         <section class="aside-block">
           <details class="aside-collapse" open>
-            <summary>{{ $label }} &mdash; by tag</summary>
+            <summary>{{ $label }}: by tag</summary>
             <div class="aside-tags">
               {{- range (sort .) }}<a class="tag" href="/tags/{{ . | urlize }}/">{{ . }}</a>{{ end }}
             </div>
@@ -83,7 +83,7 @@
         {{- end }}
         <section class="aside-block">
           <details class="aside-collapse">
-            <summary>{{ $label }} &mdash; by date</summary>
+            <summary>{{ $label }}: by date</summary>
             <div class="aside-bydate">
               {{- range $gp.GroupByDate "January 2006" }}
               <details class="aside-folder">

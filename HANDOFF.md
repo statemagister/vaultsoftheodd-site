@@ -177,23 +177,29 @@ not in the repo.
 - **British English in prose, American English in slugs** (search-friendliness);
   titles keep British spelling.
 
-## House style: dashes (Drew's editorial rule, 29 November 2026)
+## House style: dashes and hyphenation (Drew's editorial rule, 29 November 2026)
 
-The objection is to dashes used as **sentence punctuation**, not to their
-legitimate grammatical or typographical functions.
+This rule supersedes all previous blanket prohibitions on en and em dashes and
+applies across all writing, research, publications and website content, not
+merely website maintenance. The same text is in Drew's AI Notes
+(`corpus_writing_discipline.md`, section 2); keep the two identical.
 
-- **Remove** en and em dashes used as sentence punctuation (asides, breaks,
-  appended clauses). Replace them with a comma, colon, parentheses or a full
-  stop, or restructure the sentence, whichever keeps the meaning.
-- **Keep** en dashes in date and numerical ranges: 2026–2030, pages 12–18.
-- **Keep** hyphenation: TSR-era, long-form, system-agnostic.
-- **Keep** other legitimate uses, such as an en dash joining two parties or
-  places ("Wales–Westminster").
-- **Keep** original punctuation in direct quotations and in externally
-  published titles.
-- **Never touch** URLs, filenames, slugs or identifiers.
-- **Never** do a blanket character replacement. Judge each occurrence in context,
-  and make no substantive change to published material.
+- Do not use en or em dashes as stylistic sentence punctuation. Restructure the
+  sentence or use commas, colons, semicolons, parentheses or full stops as
+  appropriate.
+- Retain en dashes where typographically appropriate, including date and
+  numerical ranges (2026–2030) and relationships between distinct entities
+  (Wales–Westminster).
+- Retain grammatically appropriate hyphenation, including compound words and
+  modifiers.
+- Preserve original punctuation in direct quotations, source material and
+  externally published titles.
+- Preserve URLs, filenames, identifiers and technical syntax.
+
+Automated scans may identify occurrences for inspection, but compliance must be
+assessed in context. A zero-occurrence requirement is neither necessary nor
+desirable. Never do a blanket character replacement, and make no substantive
+change to published material.
 
 Applied on 29 November 2026 to the home page, the vault landing pages, the About
 page, the Journals product descriptions, and the titles, subtitles, summaries

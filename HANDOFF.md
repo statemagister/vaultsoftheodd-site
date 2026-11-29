@@ -7,6 +7,15 @@ file records the conventions that are **not** obvious from the code alone.
 
 For routine editing, see `README.md`. This file is the deeper picture.
 
+**Where the rules live.** Drew's AI Notes file `corpus_writing_discipline.md` is
+the authoritative source for general editorial rules across all projects,
+including the house style on dashes. This file is the authoritative source for
+website-specific operational and maintenance instructions. Where a general
+editorial rule is reproduced here, it must stay consistent with that source: if
+the two ever differ, the AI Notes version governs and this copy is corrected.
+The WordPress-era notes in AI Notes (`vaults_of_the_odd_website.md`) are
+superseded by this file and kept for history only.
+
 ## The 30-second orientation
 
 - **Hugo extended**, pinned to the version in `.github/workflows/deploy.yml`
@@ -126,6 +135,8 @@ and they should not be committed.
   public, page-embedded token, *not* a secret; it is fine in version control.
 - **buymeacoffee** and **eBay** — the support and shop links in `hugo.toml`.
 - **giscus / GitHub Discussions** — if comments are enabled (see `README.md`).
+- **Google Search Console**: the site is verified there. The WordPress-era
+  `wp-sitemap.xml` submission is obsolete; the Hugo sitemap is `/sitemap.xml`.
 
 ## Adding a new vault (e.g. the planned Economics section)
 
@@ -163,6 +174,25 @@ from the old URLs to preserve indexing — or stay in Politics and are cross-lin
 The section's fixed data model and rules live in a build spec Drew holds; it is
 not in the repo.
 
+## Conventions carried over from the WordPress-era notes
+
+Still current, and recorded here since those notes were retired (29 November 2026):
+
+- **Byline marks the register.** No `byline` in front matter means Drew's own
+  analytical voice ("By Drew Griffiths"). A named `byline`, such as
+  "Dr. Eward Halstoy", marks diegetic, in-world writing; in those pieces the
+  name appears only in the byline field, not in the article text.
+- **Tags record an article's type; `settings` records its campaign world.**
+  Gaming types are Artefacts, Source Analysis, In-World Documents and
+  Commentary (plus series tags such as Peculiar History).
+- **Series numbering.** Pieces sharing a project name (for example "The Peculiar
+  History of…") are not numbered, except where two are directly sequential,
+  which take "Part 1" and "Part 2".
+- **Comments are wanted on articles** (giscus); do not treat the site as
+  read-only.
+- **The site owner is in the UK**, so UK GDPR and the Data Protection Act 2018
+  apply; the privacy and cookie policy pages reflect this.
+
 ## Things not to "helpfully" fix
 
 - **Reading order ≠ publication order** in Money (and the two seasonal articles
@@ -181,8 +211,9 @@ not in the repo.
 
 This rule supersedes all previous blanket prohibitions on en and em dashes and
 applies across all writing, research, publications and website content, not
-merely website maintenance. The same text is in Drew's AI Notes
-(`corpus_writing_discipline.md`, section 2); keep the two identical.
+merely website maintenance. It is reproduced from Drew's AI Notes
+(`corpus_writing_discipline.md`, section 2), which is authoritative; this copy
+must stay consistent with it.
 
 - Do not use en or em dashes as stylistic sentence punctuation. Restructure the
   sentence or use commas, colons, semicolons, parentheses or full stops as

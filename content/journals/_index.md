@@ -4,7 +4,7 @@ title: "The Journals"
 
 Journals published under the Vaults of the ODD imprint. Each one is built to be used and kept: hardback, with a date margin on every page for circle-the-date journalling, so a single journal works for any year and never goes out of date.
 
-Published titles are listed below, each with its buy links; those still in preparation are marked as planned. Each is offered in a choice of covers — pick the one you like, and choose a different cover next time. If you bought a journal that carried this website on its cover, welcome; this is the home it points to.
+Published titles are listed below, each with its buy links; those still in preparation are marked as planned. Each is offered in a choice of covers: pick the one you like, and choose a different cover next time. If you bought a journal that carried this website on its cover, welcome; this is the home it points to.
 
 <div class="product-grid">
 
@@ -14,7 +14,7 @@ Published titles are listed below, each with its buy links; those still in prepa
       <span class="book-cover" style="--c:#0b0b0d"></span>
       <span class="book-cover" style="--c:#f26b24"></span>
     </div>
-    <p class="product-desc">A clean, undated hardback in a plain cover — open it on any day and carry it through any year. A slim date strip runs down the outer edge of every page: circle the month, circle the date and write the year in the box. Nothing is printed to a fixed date, so no page is wasted and the book never expires on a shelf. 256 lined, numbered pages, with a two-page index and an ownership and volume page for keeping a numbered set. Hardcover, 7 × 10 inches.</p>
+    <p class="product-desc">A clean, undated hardback in a plain cover. Open it on any day and carry it through any year. A slim date strip runs down the outer edge of every page: circle the month, circle the date and write the year in the box. Nothing is printed to a fixed date, so no page is wasted and the book never expires on a shelf. 256 lined, numbered pages, with a two-page index and an ownership and volume page for keeping a numbered set. Hardcover, 7 × 10 inches.</p>
     <p class="product-variants">Choose your cover and store:</p>
     <div class="buy">
       <p class="buy-row"><span class="buy-cover">Black</span><a class="button" data-store="us" href="https://www.amazon.com/dp/B0H599D1NW" rel="noopener noreferrer" target="_blank">Amazon US</a><a class="button ghost" data-store="uk" href="https://www.amazon.co.uk/dp/B0H599D1NW" rel="noopener noreferrer" target="_blank">Amazon UK</a><a class="button ghost" data-store="ie" href="https://www.amazon.ie/dp/B0H599D1NW" rel="noopener noreferrer" target="_blank">Amazon IE</a><a class="button ghost" data-store="au" href="https://www.amazon.com.au/dp/B0H599D1NW" rel="noopener noreferrer" target="_blank">Amazon AU</a></p>
@@ -29,7 +29,7 @@ Published titles are listed below, each with its buy links; those still in prepa
       <img class="cover-img" src="/images/journals/monster-hunters-journal-midnight.png" alt="The Monster Hunter's Journal, midnight cover" loading="lazy">
       <img class="cover-img" src="/images/journals/monster-hunters-journal-gold.png" alt="The Monster Hunter's Journal, gold cover" loading="lazy">
     </div>
-    <p class="product-desc">A campaign keepsake for any tabletop roleplaying game: a chronological log of every creature your party brings down, with character pages, trackers, and an atmospheric bestiary running through it. System-agnostic — bring your own monsters.</p>
+    <p class="product-desc">A campaign keepsake for any tabletop roleplaying game: a chronological log of every creature your party brings down, with character pages, trackers, and an atmospheric bestiary running through it. System-agnostic: bring your own monsters.</p>
     <p class="product-variants">Choose your cover and store:</p>
     <div class="buy">
       <p class="buy-row"><span class="buy-cover">Midnight</span><a class="button" data-store="us" href="https://www.amazon.com/dp/B0H5FS9GRV" rel="noopener noreferrer" target="_blank">Amazon US</a><a class="button ghost" data-store="uk" href="https://www.amazon.co.uk/dp/B0H5FS9GRV" rel="noopener noreferrer" target="_blank">Amazon UK</a><a class="button ghost" data-store="ie" href="https://www.amazon.ie/dp/B0H5FS9GRV" rel="noopener noreferrer" target="_blank">Amazon IE</a><a class="button ghost" data-store="au" href="https://www.amazon.com.au/dp/B0H5FS9GRV" rel="noopener noreferrer" target="_blank">Amazon AU</a></p>
@@ -44,7 +44,7 @@ Published titles are listed below, each with its buy links; those still in prepa
       <img class="cover-img" src="/images/journals/monster-hunters-notebook-midnight.png" alt="The Monster Hunter's Notebook, midnight cover" loading="lazy">
       <img class="cover-img" src="/images/journals/monster-hunters-notebook-gold.png" alt="The Monster Hunter's Notebook, gold cover" loading="lazy">
     </div>
-    <p class="product-desc">The companion to The Monster Hunter's Journal. Capture every encounter while the fight is still warm — the beast, the wound, the loot, the way out — then write the confirmed account into the Journal afterward. This is the working book: rough, fast, partial, and made to be used hard. Inside the 7 × 10 inch notebook: ruled-and-blank session pages, square-grid pages throughout for buildings, dungeons, tunnels and mazes, occasional hex pages for overland maps, and a &ldquo;To Write Up&rdquo; roster to carry every confirmed encounter into the Journal. The capture book that feeds the keepsake. System-neutral — bring your own monsters. Paperback, 120 pages.</p>
+    <p class="product-desc">The companion to The Monster Hunter's Journal. Capture every encounter while the fight is still warm (the beast, the wound, the loot, the way out), then write the confirmed account into the Journal afterward. This is the working book: rough, fast, partial, and made to be used hard. Inside the 7 × 10 inch notebook: ruled-and-blank session pages, square-grid pages throughout for buildings, dungeons, tunnels and mazes, occasional hex pages for overland maps, and a &ldquo;To Write Up&rdquo; roster to carry every confirmed encounter into the Journal. The capture book that feeds the keepsake. System-neutral: bring your own monsters. Paperback, 120 pages.</p>
     <p class="product-variants">Choose your cover and store:</p>
     <div class="buy">
       <p class="buy-row"><span class="buy-cover">Midnight</span><a class="button" data-store="us" href="https://www.amazon.com/dp/B0H6XMJXGH" rel="noopener noreferrer" target="_blank">Amazon US</a><a class="button ghost" data-store="uk" href="https://www.amazon.co.uk/dp/B0H6XMJXGH" rel="noopener noreferrer" target="_blank">Amazon UK</a><a class="button ghost" data-store="ie" href="https://www.amazon.ie/dp/B0H6XMJXGH" rel="noopener noreferrer" target="_blank">Amazon IE</a><a class="button ghost" data-store="au" href="https://www.amazon.com.au/dp/B0H6XMJXGH" rel="noopener noreferrer" target="_blank">Amazon AU</a></p>
@@ -64,7 +64,7 @@ Further titles are on the way. These are in development behind the first two.
   <div class="product-card">
     <div class="product-cover placeholder">Cover<br>to come</div>
     <h3 class="product-name">The Gothic Creature Journal</h3>
-    <p class="product-desc">A gothic-horror line for the table: period engravings and atmospheric prompts, with sections for the creatures of folklore — vampires, werewolves, liches, ghouls, witches and ghosts. Made for players of dark fantasy.</p>
+    <p class="product-desc">A gothic-horror line for the table: period engravings and atmospheric prompts, with sections for the creatures of folklore: vampires, werewolves, liches, ghouls, witches and ghosts. Made for players of dark fantasy.</p>
     <p class="product-status">Planned</p>
   </div>
 

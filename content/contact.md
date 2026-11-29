@@ -8,7 +8,7 @@ For journal enquiries, corrections, permissions, review copies, or any other bus
 
 <p class="contact-email"><a href="mailto:contact&#64;vaultsoftheodd.com"><strong>contact&#64;vaultsoftheodd.com</strong></a></p>
 
-Comments are also welcome on any article, and I read them — but for product and permissions questions, email is the better route.
+Comments are also welcome on any article, and I read them, but for product and permissions questions, email is the better route.
 
 You can also support the writing through [buymeacoffee.com/drewgriffiths](https://buymeacoffee.com/drewgriffiths).
 

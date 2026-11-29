@@ -11,7 +11,7 @@ summary: "A constitutional architecture for a recurring charge on the holding of
 description: "A recurring charge on concentrated asset holdings, independent of income, gains and transfers, immune to the legal form in which assets are held. Architecture paper."
 tags: ["asset taxation", "fiscal policy", "constitutional design", "fiscal architecture", "institutional design", "United Kingdom"]
 pdf: "/papers/griffiths-persistent-asset-charge-august-2026.pdf"
-prereq: "The architecture pass — it sets out the model on its own terms. Its companion, the [**Stress-Testing Pass**](/economics/persistent-asset-charge-stress-test/), tries to break the model and reports honestly what holds and what doesn't. Read this paper first."
+prereq: "The architecture pass: it sets out the model on its own terms. Its companion, the [**Stress-Testing Pass**](/economics/persistent-asset-charge-stress-test/), tries to break the model and reports honestly what holds and what doesn't. Read this paper first."
 aliases: ["/politics/persistent-asset-charge/"]
 ---
 

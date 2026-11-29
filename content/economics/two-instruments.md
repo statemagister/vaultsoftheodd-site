@@ -6,7 +6,7 @@ date: 2026-08-29T08:00:00Z
 weight: 5
 format: "note"
 frontdoor: true
-description: "How the four Economics papers relate — two instruments, each with a companion — what each establishes, what none of them does, and what external work would settle the rest."
+description: "How the four Economics papers relate (two instruments, each with a companion), what each establishes, what none of them does, and what external work would settle the rest."
 ---
 
 *Note, 29 August 2026 — Drew Griffiths.*

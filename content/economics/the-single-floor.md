@@ -6,7 +6,7 @@ date: 2026-07-24T09:00:00Z
 weight: 50
 series: "uk"
 format: "discussion-paper"
-summary: "A discussion paper proposing to replace the state pension triple lock with a single legislated figure — the Floor — that is at once the full new state pension and the income tax personal allowance, uprated by one collared rule. It guarantees the state pension alone is never taxed, resumes personal-allowance uprating, and removes the earnings ratchet, while mapping the specification dependencies — Pension Credit, the deferred-uprating ledger, and protected payments — that any costing must settle first."
+summary: "A discussion paper proposing to replace the state pension triple lock with a single legislated figure, the Floor, that is at once the full new state pension and the income tax personal allowance, uprated by one collared rule. It guarantees the state pension alone is never taxed, resumes personal-allowance uprating, and removes the earnings ratchet, while mapping the specification dependencies (Pension Credit, the deferred-uprating ledger, and protected payments) that any costing must settle first."
 description: "Replacing the state pension triple lock with a single legislated Floor that is both the full state pension and the income tax personal allowance. A discussion paper."
 tags: ["state pension", "personal allowance", "triple lock", "fiscal policy", "United Kingdom"]
 pdf: "/papers/griffiths-the-single-floor-july-2026.pdf"

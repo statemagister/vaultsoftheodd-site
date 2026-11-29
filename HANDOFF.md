@@ -176,3 +176,27 @@ not in the repo.
 - **The three `draft: true` Money articles are event-gated.** Leave the flag.
 - **British English in prose, American English in slugs** (search-friendliness);
   titles keep British spelling.
+
+## House style: dashes (Drew's editorial rule, 29 November 2026)
+
+The objection is to dashes used as **sentence punctuation**, not to their
+legitimate grammatical or typographical functions.
+
+- **Remove** en and em dashes used as sentence punctuation (asides, breaks,
+  appended clauses). Replace them with a comma, colon, parentheses or a full
+  stop, or restructure the sentence, whichever keeps the meaning.
+- **Keep** en dashes in date and numerical ranges: 2026–2030, pages 12–18.
+- **Keep** hyphenation: TSR-era, long-form, system-agnostic.
+- **Keep** other legitimate uses, such as an en dash joining two parties or
+  places ("Wales–Westminster").
+- **Keep** original punctuation in direct quotations and in externally
+  published titles.
+- **Never touch** URLs, filenames, slugs or identifiers.
+- **Never** do a blanket character replacement. Judge each occurrence in context,
+  and make no substantive change to published material.
+
+Applied on 29 November 2026 to the home page, the vault landing pages, the About
+page, the Journals product descriptions, and the titles, subtitles, summaries
+and descriptions of published pages. Article bodies and published PDFs were not
+changed. The I6 Encounter Guides and Playability Guide Parts render their
+approved source exactly (`as_written`), and their sources contain no dashes.

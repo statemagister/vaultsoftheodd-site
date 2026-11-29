@@ -5,7 +5,7 @@ slug: "wales-westminster-constitutional-development"
 date: 2026-06-13T10:00:00Z
 weight: 20
 series: "framework"
-summary: "The Westminster-facing companion to the Framework. It examines where the present devolution settlement creates problems — institutional coherence, accountability, intergovernmental friction, constitutional asymmetry — and where reform would serve both Welsh and UK Government interests. It argues no single constitutional endpoint."
+summary: "The Westminster-facing companion to the Framework. It examines where the present devolution settlement creates problems (institutional coherence, accountability, intergovernmental friction, constitutional asymmetry) and where reform would serve both Welsh and UK Government interests. It argues no single constitutional endpoint."
 description: "Where the Welsh devolution settlement creates friction and where reform would serve both Welsh and UK interests. Mutual-benefit analysis. Drew Griffiths, May 2026."
 tags: ["Welsh devolution", "intergovernmental relations", "Sewel Convention", "Crown Estate", "justice devolution", "broadcasting devolution", "fiscal capacity", "constitutional analysis", "Wales", "United Kingdom"]
 pdf: "/papers/griffiths-wales-westminster-constitutional-development-june-2026.pdf"

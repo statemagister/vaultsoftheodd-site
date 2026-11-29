@@ -4,13 +4,11 @@ slug: "about"
 layout: "page"
 ---
 
-This site is the personal publishing home of Drew Griffiths. It began with Dungeons & Dragons and its campaign worlds, and the gaming writing here still takes many forms: analysis of the source fiction, close reading of modules, exploration of settings, and examination of the ideas and history behind them.
+Vaults of the ODD is the personal publishing home of Drew Griffiths, bringing together independent writing, research and ideas across a range of subjects.
 
-The aim throughout is to pay serious attention to the original material and be honest about what it actually contains.
+The work spans the history and worlds of Dungeons & Dragons, practical gaming material, fantasy fiction, Welsh mythology, politics, economics and personal finance. It’s also home to a growing range of journals published under the Vaults of the ODD imprint.
 
-Alongside the gaming work, the site gathers other writing into separate vaults. There is original fiction; a strand on Welsh mythology; the Politics vault, which collects longer analytical papers on constitutional and social-policy questions; and Money, a plain-language series about personal finance written for people for whom money is often tight rather than for those who already have plenty. The site is also the home of the Vaults of the ODD journal range.
-
-Each vault has its own character, but the intention behind all of them is the same: to take the subject seriously, show the working, and be honest about what the material actually says.
+Although the subjects differ, there’s a common approach: to question assumptions, examine the evidence, explore possibilities and explain conclusions. Where something is uncertain, that uncertainty matters. Where an idea is proposed, it should be open to scrutiny. Where something is complicated, the aim is to make it understandable without losing what matters.
 
 Written and edited by Drew Griffiths. If you find the work useful, you can support it at [buymeacoffee.com/drewgriffiths](https://buymeacoffee.com/drewgriffiths).
 

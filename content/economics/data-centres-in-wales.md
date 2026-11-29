@@ -6,7 +6,7 @@ date: 2026-08-10T09:00:00Z
 weight: 55
 format: "submission"
 series: "wales"
-summary: "A submission to Senedd committees on large-scale data centre development in Wales. It does not oppose the industry but argues that development at the scale now proposed should not be consented without binding, testable conditions on power, water and monitoring. It sets out six conditions, each drafted to be delivered through devolved planning powers — chief among them hourly matching against additional Welsh renewable generation rather than annual certificate netting, and a prohibition on unabated fossil generation on site."
+summary: "A submission to Senedd committees on large-scale data centre development in Wales. It does not oppose the industry but argues that development at the scale now proposed should not be consented without binding, testable conditions on power, water and monitoring. It sets out six conditions, each drafted to be delivered through devolved planning powers, chief among them hourly matching against additional Welsh renewable generation rather than annual certificate netting, and a prohibition on unabated fossil generation on site."
 description: "A submission on large-scale data centre development in Wales: six binding, testable conditions on power, water and monitoring, deliverable through devolved planning powers."
 tags: ["planning policy", "energy", "data centres", "committee submission", "Wales", "devolution"]
 pdf: "/papers/griffiths-data-centres-in-wales-august-2026.pdf"

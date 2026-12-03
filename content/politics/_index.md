@@ -1,6 +1,10 @@
 ---
 title: "The Politics Vault"
-description: "Writing on Welsh politics, devolution, independence, constitutional development and the workings of government."
+description: "Writing on politics, devolution, independence, constitutional development and the workings of government, with a focus on Wales."
+# Politics-specific social-share banner, cascaded to every paper in the section.
+cascade:
+  images:
+    - /images/og-politics.png
 # The vault is organised into sections, rendered in the order below. A section
 # appears when it has published papers, or when it carries a `note` (used to
 # hold a place for a section whose first paper is still to come). Papers join a
@@ -20,4 +24,4 @@ sections:
     intro: "Independent work that shares standards of analysis but not subject matter with the constitutional programme above. These are institutional design studies and policy architecture papers on questions outside Welsh constitutional development. Each is fully self-contained."
 ---
 
-Writing on Welsh politics, devolution, independence, constitutional development and the workings of government. Examining where power rests, how it’s exercised, and what that means for the people of Wales.
+Writing on politics, devolution, independence, constitutional development and the workings of government, with a focus on Wales. Examining where power rests, how it’s exercised, and what that means for the people of Wales.

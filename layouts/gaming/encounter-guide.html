@@ -15,7 +15,7 @@
       <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep" aria-hidden="true">&rsaquo;</span><a href="/gaming/">Gaming</a></nav>
       <header class="post-header">
         {{- with .Params.settings }}
-        <p class="post-setting">{{ delimit . " &middot; " | safeHTML }}</p>
+        <p class="post-setting">{{ $n := 0 }}{{ range . }}{{ if $n }} &middot; {{ end }}{{ $n = 1 }}{{ with site.GetPage (printf "/settings/%s" (. | urlize)) }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}{{ . }}{{ end }}{{ end }}</p>
         {{- end }}
         <h1 class="post-title">{{ .Title }}</h1>
         <p class="post-meta">By {{ .Params.byline | default .Site.Params.author }}{{ if not .Date.IsZero }} &middot; <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>{{ end }}{{ with .Params.updated }} &middot; <span class="post-updated">Updated <time datetime="{{ (time .).Format "2006-01-02" }}">{{ (time .).Format "2 January 2006" }}</time></span>{{ end }}</p>

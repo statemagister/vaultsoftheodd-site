@@ -3,7 +3,11 @@
   <header class="list-header">
     <p class="post-setting">{{ .Data.Singular | title }}</p>
     <h1 class="list-title">{{ .Title }}</h1>
+    {{- if eq .Data.Plural "settings" }}
+    <p class="list-intro">{{ len .Pages }} piece{{ if ne (len .Pages) 1 }}s{{ end }} set in {{ .Title }}.</p>
+    {{- else }}
     <p class="list-intro">{{ len .Pages }} essay{{ if ne (len .Pages) 1 }}s{{ end }} tagged &ldquo;{{ .Title }}&rdquo;.</p>
+    {{- end }}
   </header>
 
   <ul class="post-list">

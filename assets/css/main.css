@@ -488,6 +488,10 @@ hr { border: 0; height: 1px; background: var(--rule); margin: 2.4rem auto; max-w
 .post { max-width: var(--maxw); }
 .post-header { text-align: center; margin-bottom: 2.4rem; }
 .post-setting { font-family: var(--display); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin: 0 0 0.8rem; }
+.post-setting a { color: inherit; text-decoration: none; border-bottom: 1px solid transparent; }
+.post-setting a:hover { border-bottom-color: currentColor; }
+.browse-settings { text-align: center; font-size: 0.95rem; color: var(--text-muted); margin: 0.8rem 0 0; }
+.browse-settings .bs-label { font-family: var(--display); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; margin-right: 0.3rem; }
 .post-title { font-size: clamp(1.8rem, 5vw, 2.8rem); margin: 0 0 0.5rem; }
 .post-subtitle { font-family: var(--display); font-style: italic; color: var(--gold); font-size: 1.1rem; margin: 0 0 0.6rem; }
 .post-meta { color: var(--text-muted); font-style: italic; margin: 0; }

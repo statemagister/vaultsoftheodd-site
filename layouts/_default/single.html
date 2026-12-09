@@ -5,7 +5,7 @@
       <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a>{{- if .Section }}{{- with .Site.GetPage (printf "/%s" .Section) }}<span class="sep" aria-hidden="true">&rsaquo;</span><a href="{{ .RelPermalink }}">{{ $.Section | humanize | title }}</a>{{- end }}{{- end }}{{- $cs := .CurrentSection }}{{- if and $cs (ne $cs.RelPermalink (printf "/%s/" .Section)) }}<span class="sep" aria-hidden="true">&rsaquo;</span><a href="{{ $cs.RelPermalink }}">{{ $cs.LinkTitle }}</a>{{- end }}</nav>
       <header class="post-header">
         {{- with .Params.settings }}
-        <p class="post-setting">{{ delimit . " &middot; " | safeHTML }}</p>
+        <p class="post-setting">{{ $n := 0 }}{{ range . }}{{ if $n }} &middot; {{ end }}{{ $n = 1 }}{{ with site.GetPage (printf "/settings/%s" (. | urlize)) }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}{{ . }}{{ end }}{{ end }}</p>
         {{- end }}
         <h1 class="post-title">{{ .Title }}</h1>
         {{- with .Params.subtitle }}<p class="post-subtitle">{{ . }}</p>{{- end }}

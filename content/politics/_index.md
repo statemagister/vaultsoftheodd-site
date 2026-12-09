@@ -24,7 +24,7 @@ sections:
     intro: "Independent work that shares standards of analysis but not subject matter with the constitutional programme above. These are institutional design studies and policy architecture papers on questions outside Welsh constitutional development. Each is fully self-contained."
   - key: wales-powers
     label: "Where Wales's Powers Stop"
-    intro: "Short articles on specific decisions that limit what Wales can do, who made them, and what could change."
+    intro: "Each article in this series takes one problem affecting people in Wales and traces it to the decision behind it. Some of those decisions are made in Westminster. Some are made in Cardiff. The point is to show which government had the power to act, what it did with it, and what could be different."
     landing: /politics/where-wales-powers-stop/
 ---
 

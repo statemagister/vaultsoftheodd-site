@@ -1,0 +1,36 @@
+{{- /* Landing page for a series inside the Politics vault (a subsection such as
+       where-wales-powers-stop/). The page's own text explains the series and
+       keeps its table of articles, so this renders it as a page, like a paper,
+       rather than as another list. Chosen by `layout: "series"` in _index.md. */ -}}
+{{ define "main" }}
+<div class="post-layout wrap">
+  <div class="post-main">
+    <article class="post">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a>{{- with .Parent }}<span class="sep" aria-hidden="true">&rsaquo;</span><a href="{{ .RelPermalink }}">{{ $.Section | humanize | title }}</a>{{- end }}</nav>
+      <header class="post-header">
+        <h1 class="post-title">{{ .Title }}</h1>
+      </header>
+      {{- with .Description }}<p class="post-lede">{{ . }}</p>{{- end }}
+      <div class="post-body">
+        {{ .Content | replaceRE "<table>" "<div class=\"table-scroll\"><table>" | replaceRE "</table>" "</table></div>" | safeHTML }}
+      </div>
+    </article>
+  </div>
+
+  <aside class="post-aside" aria-label="Vault information">
+    <div class="aside-inner">
+      {{ partial "search.html" . }}
+      {{- with .RegularPages.ByWeight }}
+      <section class="aside-block">
+        <details class="aside-folder" open>
+          <summary>{{ $.Title }} <span class="folder-count">{{ len . }}</span></summary>
+          <ul>
+            {{- range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+          </ul>
+        </details>
+      </section>
+      {{- end }}
+    </div>
+  </aside>
+</div>
+{{ end }}

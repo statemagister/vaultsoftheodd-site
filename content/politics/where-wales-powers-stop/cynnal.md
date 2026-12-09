@@ -7,6 +7,8 @@ series: "wales-powers"
 weight: 1
 classification: "Agreed in principle (9 December 2026)"
 evidence_reviewed: 2026-12-09
+first_published: 2026-12-09
+position_checked: 2026-12-09
 summary: "The UK Government has agreed to protect Wales's Cynnal child payment from tax and benefit deductions. Why did a Welsh-funded payment need its permission?"
 ---
 

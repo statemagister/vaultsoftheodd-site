@@ -28,21 +28,25 @@
     {{- if gt (len $groups) 1 }}
     <div class="setting-tabs" role="tablist" aria-label="Choose a body of work">
       {{- range $i, $g := $groups }}
-      {{- if $g.landing }}
-      {{- /* A series with its own landing page opens that page directly. */}}
-      <a class="setting-tab s-{{ $g.key }}" href="{{ $g.landing }}">{{ $g.label }}</a>
-      {{- else }}
       <button class="setting-tab s-{{ $g.key }}{{ if eq $i 0 }} is-active{{ end }}" type="button" role="tab" data-target="{{ $g.key }}" aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}">{{ $g.label }}</button>
-      {{- end }}
       {{- end }}
     </div>
     {{- end }}
 
     {{- range $i, $g := $groups }}
-    {{- if not $g.landing }}
     <section class="setting-section" data-set="{{ $g.key }}" aria-label="{{ $g.label }}">
       <h2 class="setting-heading s-{{ $g.key }}">{{ $g.label }}</h2>
       {{- with $g.intro }}<p class="rl-group-intro">{{ . }}</p>{{ end }}
+      {{- /* A series with its own landing page (a subsection of this vault) is
+             entered through that page: it explains the series, its questions and
+             its labels, so it leads the tab, ahead of the articles. */ -}}
+      {{- with $g.landing }}{{ with site.GetPage . }}
+      <a class="series-gateway" href="{{ .RelPermalink }}">
+        <span class="sg-kicker">Start here</span>
+        <span class="sg-title">About {{ .Title }}</span>
+        <span class="sg-text">How the series works: the five questions every article answers, how each case is judged, what the labels mean, and every article with its current position.</span>
+      </a>
+      {{- end }}{{ end }}
       {{- with $g.pages }}
       <ol class="reading-list">
         {{- range . }}
@@ -57,7 +61,6 @@
       {{- with $g.note }}<p class="rl-group-note">{{ . }}</p>{{ end }}
       {{- end }}
     </section>
-    {{- end }}
     {{- end }}
 
     {{- if not $groups }}
@@ -77,7 +80,7 @@
 <script>
 (function () {
   var bar = document.querySelector('.setting-tabs');
-  var tabs = document.querySelectorAll('.setting-tab[data-target]');
+  var tabs = document.querySelectorAll('.setting-tab');
   var panes = document.querySelectorAll('.setting-section');
   if (!bar || tabs.length < 2) return;
   bar.classList.add('ready');

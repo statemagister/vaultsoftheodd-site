@@ -752,7 +752,13 @@ figcaption, .wp-element-caption { display: table-caption; caption-side: bottom; 
 .reading-list { list-style: none; max-width: var(--maxw); margin: 0 auto; padding: 0; counter-reset: rl; }
 .reading-list > li { counter-increment: rl; position: relative; padding: 1.3rem 0 1.3rem 3rem; border-bottom: 1px solid var(--rule-soft); }
 .reading-list > li::before { content: counter(rl); position: absolute; left: 0; top: 1.25rem; font-family: var(--display); font-size: 1.3rem; color: var(--gold); width: 2rem; text-align: center; }
-a.setting-tab { display: inline-block; text-decoration: none; }
+/* Politics: the entry to a series that has its own landing page. */
+.series-gateway { display: block; max-width: var(--maxw); margin: 0 auto 1.2rem; padding: 1.1rem 1.3rem; border: 1px solid var(--rule-soft); border-left: 3px solid var(--gold); border-radius: 4px; color: var(--text-primary); text-decoration: none; }
+.series-gateway:hover { border-color: var(--gold); }
+.series-gateway .sg-kicker { display: block; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.25rem; }
+.series-gateway .sg-title { display: block; font-family: var(--display); font-size: 1.3rem; margin-bottom: 0.3rem; }
+.series-gateway:hover .sg-title { color: var(--gold); }
+.series-gateway .sg-text { display: block; color: var(--text-muted); font-size: 0.98rem; }
 .reading-list .rl-title { font-family: var(--display); font-size: 1.3rem; margin: 0 0 0.2rem; }
 .reading-list .rl-title a { color: var(--text-primary); }
 .reading-list .rl-title a:hover { color: var(--gold); }

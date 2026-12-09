@@ -1,6 +1,6 @@
 ---
 title: "Cynnal Has Westminster's Agreement. Why Did Wales Have to Ask?"
-date: 2026-12-10T07:00:00+00:00
+date: 2026-12-09T07:00:00+00:00
 description: "The UK Government has agreed to protect Wales's Cynnal child payment from tax and benefit deductions. Why did a Welsh-funded payment need its permission?"
 author: "Drew Griffiths"
 series: "wales-powers"

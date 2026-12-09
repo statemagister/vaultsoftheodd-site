@@ -29,6 +29,16 @@
         {{ .Content }}
         {{- end }}
       </div>
+      {{- /* A dated record kept beside the article in its page bundle
+             (record.md). Hugo places footnotes at the end of .Content, so the
+             record is printed here, after the article and its footnotes, and
+             can be updated without touching the article file. */ -}}
+      {{- with .Resources.Get "record.md" }}
+      <hr class="record-divider">
+      <section class="post-body post-record" aria-label="The record">
+        {{ .Content }}
+      </section>
+      {{- end }}
     </article>
 
     {{- if .Params.fancontent }}

@@ -833,6 +833,8 @@ figcaption, .wp-element-caption { display: table-caption; caption-side: bottom; 
 .post-body .footnotes::before { content: "Notes"; display: block; font-family: var(--display); font-size: 1.3rem; color: var(--text-primary); margin: 0 0 0.4rem; }
 .post-body .footnotes hr { display: none; }
 .post-body .footnotes li { margin: 0.35rem 0; }
+/* The dated record printed after an article and its notes (record.md in the page bundle). */
+.record-divider { border: 0; height: 0; background: none; max-width: none; border-top: 2px solid var(--gold); width: 6rem; margin: 3.2rem auto 2.4rem; }
 .money-questions { margin: 1.8rem 0 0; padding: 0.9rem 1.1rem; border: 1px solid var(--rule); border-left: 3px solid var(--gold); border-radius: 4px; background: var(--bg-alt); font-size: 0.95rem; line-height: 1.5; }
 .money-questions a { color: var(--gold); font-weight: 600; }
 

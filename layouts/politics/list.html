@@ -36,7 +36,17 @@
     {{- range $i, $g := $groups }}
     <section class="setting-section" data-set="{{ $g.key }}" aria-label="{{ $g.label }}">
       <h2 class="setting-heading s-{{ $g.key }}">{{ $g.label }}</h2>
-      {{- with $g.intro }}<p class="rl-group-intro">{{ . }}{{ with $g.landing }} <a href="{{ . }}">About the series</a>{{ end }}</p>{{ end }}
+      {{- with $g.intro }}<p class="rl-group-intro">{{ . }}</p>{{ end }}
+      {{- /* A series with its own landing page (a subsection of this vault) is
+             entered through that page: it explains the series, its questions and
+             its labels, so it leads the tab, ahead of the articles. */ -}}
+      {{- with $g.landing }}{{ with site.GetPage . }}
+      <a class="series-gateway" href="{{ .RelPermalink }}">
+        <span class="sg-kicker">Start here</span>
+        <span class="sg-title">About {{ .Title }}</span>
+        <span class="sg-text">How the series works: the five questions every article answers, how each case is judged, what the labels mean, and every article with its current position.</span>
+      </a>
+      {{- end }}{{ end }}
       {{- with $g.pages }}
       <ol class="reading-list">
         {{- range . }}

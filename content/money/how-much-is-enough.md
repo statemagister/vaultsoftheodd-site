@@ -42,7 +42,7 @@ Now ask what it pays. If it earned 4% a year, that’s £2,400 a year, or £200 
 
 Notice what’s happened to the difficult question. It’s gone.
 
-You’re no longer asking whether a lifetime of savings will be enough. You’re asking whether one month’s income covers one month’s life. That’s a comparison, not a prediction, and it uses two numbers you already possess.
+You’re no longer asking whether a lifetime of savings will be enough. You’re asking whether 1 month’s income covers 1 month’s life. That’s a comparison, not a prediction, and it uses 2 numbers you already possess.
 
 It’s also available to somebody who’s certain they’re bad with money, because once you know what it pays, there’s nothing to work out. It’s bigger or smaller.
 
@@ -72,12 +72,12 @@ And having a number isn’t the same as having the money. This article can’t h
 
 Don’t start with the whole of your life. That’s the version of this question that has no answer.
 
-Start with what your money does now. Work out what your savings or investments pay you in a month: take the interest or dividends from your last yearly statement and divide by twelve. If they don’t pay anything yet, write zero. That’s a starting point, not a failure.
+Start with what your money does now. Work out what your savings or investments pay you in a month: take the interest or dividends from your last yearly statement and divide by 12. If they don’t pay anything yet, write 0. That’s a starting point, not a failure.
 
 Not what they’re worth. What they pay.
 
-Then decide what you’d like that number to do first. It doesn’t have to be a bill. It might be a night out each month, or two, without having to worry so much about it. It might be your phone, or your energy. Or it might simply be knowing that what you’ve put aside is already working for you, even if it can’t cover everything yet.
+Then decide what you’d like that number to do first. It doesn’t have to be a bill. It might be a night out each month, or 2, without having to worry so much about it. It might be your phone, or your energy. Or it might simply be knowing that what you’ve put aside is already working for you, even if it can’t cover everything yet.
 
-Whatever you choose, give it a figure. Then you have two numbers you can compare: what your money pays, and what you want it to pay for. If the first is bigger, you’re there. If it isn’t, you know exactly how far away you are.
+Whatever you choose, give it a figure. Then you have 2 numbers you can compare: what your money pays, and what you want it to pay for. If the first is bigger, you’re there. If it isn’t, you know exactly how far away you are.
 
 When you reach it, choose the next thing. One day it might be the whole month.

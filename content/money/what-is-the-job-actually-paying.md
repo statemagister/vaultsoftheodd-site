@@ -4,7 +4,7 @@ subtitle: "The salary is one item on a much longer list."
 date: 2026-11-09T07:00:00+00:00
 weight: 16
 draft: false
-description: "Two jobs, two salaries, and the comparison people make is between those two numbers. Often, much of the difference is somewhere else."
+description: "2 jobs, 2 salaries, and the comparison people make is between those 2 numbers. Often, much of the difference is somewhere else."
 tags: ["pay", "getting started"]
 uk_rules: true
 ---
@@ -13,7 +13,7 @@ Somebody once tried to hire me, and I’d already decided to say no.
 
 The salary was better than what I was on, but not by enough to move. I liked where I was, I knew the people, and I’d done the sum everybody does: their salary against my salary, a bit more in my favour, not worth uprooting a working life for.
 
-Then they went through what came with it, and the answer changed in about four minutes.
+Then they went through what came with it, and the answer changed in about 4 minutes.
 
 Not because the salary went up. Because the salary turned out to be one item on a list, and the list contained things my job at the time didn’t have at all. Dental. Optical. Health cover. A scheme for buying shares in the company at a discount, and more shares on top of that.
 
@@ -39,7 +39,7 @@ Once you’re counting the whole thing, some ordinary situations invert.
 
 Keep the salary the same and change one thing, and it can become a rise. A shorter commute buys back hours and stops you paying to travel. Fewer hours is a rise per hour of your life, which may be the more useful unit, because the hours are the thing you can’t get more of. A better employer pension contribution counts too, even though the extra money goes into your pension rather than your bank account.
 
-And a higher salary that takes two hours a day and half your weekends can be a cut. Not metaphorically. Divide the whole package by the hours it genuinely consumes, including the travelling and the recovering, and the bigger number can lose.
+And a higher salary that takes 2 hours a day and half your weekends can be a cut. Not metaphorically. Divide the whole package by the hours it genuinely consumes, including the travelling and the recovering, and the bigger number can lose.
 
 ## What I didn’t know to ask about
 
@@ -69,6 +69,6 @@ Find out what your current job includes beyond the salary. There may be a benefi
 
 Look for the things that match your own life rather than the impressive-sounding ones. Somebody planning a family and somebody planning to retire are looking at completely different halves of the same list.
 
-Then, if you’re ever comparing two jobs, put both whole packages side by side rather than two salaries. Add the hours, the travelling, and the money each one causes you to spend.
+Then, if you’re ever comparing 2 jobs, put both whole packages side by side rather than 2 salaries. Add the hours, the travelling, and the money each one causes you to spend.
 
 The salary is the number we naturally compare. It isn’t always where the biggest differences are.

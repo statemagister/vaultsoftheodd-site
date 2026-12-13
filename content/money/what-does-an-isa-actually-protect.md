@@ -54,13 +54,13 @@ So the useful question isn’t whether you have an ISA. It’s what that ISA is 
 
 *Updated 10 December 2026: The government reversed the planned reduction in the cash ISA limit and its associated anti-circumvention rules at the October 2026 Budget. This section has been revised to reflect that decision.*
 
-At the Autumn Budget in 2025, the government announced that from 6 April 2027, under-65s could put no more than £12,000 of their £20,000 allowance into cash ISAs. The obvious response would have been to hold cash in a stocks and shares ISA instead and leave it sitting there as cash, so rules were written to stop that. The main one was a charge of twenty-two pence in every pound of interest paid on cash held inside a stocks and shares ISA.
+At the Autumn Budget in 2025, the government announced that from 6 April 2027, under-65s could put no more than £12,000 of their £20,000 allowance into cash ISAs. The obvious response would have been to hold cash in a stocks and shares ISA instead and leave it sitting there as cash, so rules were written to stop that. The main one was a charge of 22p in every pound of interest paid on cash held inside a stocks and shares ISA.
 
 At the Budget on 28 October 2026, after this article was first published, the government reversed both. The cash ISA limit stays at £20,000 for everyone aged 18 and over, and HMRC has said the rules that came with the cut won’t take effect. The same Budget increased the tax rates on savings interest outside an ISA from April 2027, making the protection a cash ISA provides potentially more valuable.
 
 So, as things stand, interest on cash in either kind of ISA stays tax free. But for most of a year the plan was otherwise, and the regulations had already been laid before Parliament.
 
-That episode is worth noticing for one reason. A simple thing doesn’t need rules about what it applies to. A wrapper does, and the fact that those rules could be written, and then withdrawn, tells you which of the two you’re dealing with.
+That episode is worth noticing for one reason. A simple thing doesn’t need rules about what it applies to. A wrapper does, and the fact that those rules could be written, and then withdrawn, tells you which of the 2 you’re dealing with.
 
 And notice what the plan would have done to the name.
 

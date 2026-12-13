@@ -51,7 +51,7 @@ That’s worth saying plainly, because the subject attracts a lot of quiet judge
 
 ## Where I actually am with this
 
-I should be honest, since I have spent three articles insisting that honesty is the point.
+I should be honest, since I have spent 3 articles insisting that honesty is the point.
 
 I don’t have as much set aside as I think I should. I know roughly what I want it to be, I know how I intend to get there, and I’m not there yet. It’s the least impressive part of my finances and it’s the part I would fix first if I were starting again.
 

@@ -8,17 +8,17 @@ tags: ["student finance", "getting started", "pay"]
 uk_rules: true
 ---
 
-There are two important numbers in a student loan.
+There are 2 important numbers in a student loan.
 
 One is the balance on the statement. The other is the amount taken from your pay.
 
 Most people assume the second depends on the first. It does not, which is surprising, because that is how almost every other debt works, from car finance to a credit card.
 
-The gap between those two ideas is where families make expensive decisions.
+The gap between those 2 ideas is where families make expensive decisions.
 
 This article covers the whole UK because the answer depends on which repayment plan applies, and that depends on where you normally lived before the course.
 
-## The balance and the payslip are two different questions
+## The balance and the payslip are 2 different questions
 
 How much was borrowed decides the starting balance.
 
@@ -26,11 +26,11 @@ How much is earned decides the deduction.
 
 They are different questions and they mostly do not talk to each other.
 
-Two employees on the same plan, paid the same amount on the same schedule, will normally have the same amount taken out even if one of them borrowed twice as much as the other. Borrowing an extra year of living costs does not make the monthly figure bigger. It makes a balance bigger, and that balance may or may not ever be cleared.
+2 employees on the same plan, paid the same amount on the same schedule, will normally have the same amount taken out even if one of them borrowed twice as much as the other. Borrowing an extra year of living costs does not make the monthly figure bigger. It makes a balance bigger, and that balance may or may not ever be cleared.
 
 That is also why a growing statement can be alarming without being as significant as it looks. Interest is added to the balance, including in years when earnings are too low for anything to be repaid at all, so the number can climb while nothing whatever is leaving the graduate's pay.
 
-And after thirty or forty years, depending on the plan, whatever is left is cancelled. Some borrowers reach that point with part of the balance still outstanding. Others repay the lot. Which one an eighteen year old will turn out to be usually cannot be known.
+And after 30 or 40 years, depending on the plan, whatever is left is cancelled. Some borrowers reach that point with part of the balance still outstanding. Others repay the lot. Which one an 18-year-old will turn out to be usually cannot be known.
 
 ## How the deduction is actually worked out
 
@@ -44,18 +44,18 @@ So the question worth asking is never how much is owed. It is what the graduate 
 
 The rules follow where the student normally lived before the course, not where the university is. Somebody from Cardiff studying in Bristol is funded by Wales. Somebody from Bristol studying in Cardiff is funded by England. They can sit in the same lecture on completely different arrangements.
 
-There are four, and which one you are on depends on where you lived and when you started.
+There are 4, and which one you are on depends on where you lived and when you started.
 
 Everything below is for the 2026/27 tax year. These figures move, so check them rather than trusting any article, this one included.
 
-Each plan has an earnings line. Below it, nothing comes out. Above it, nine pence comes out of every pound above the line.
+Each plan has an earnings line. Below it, nothing comes out. Above it, 9p comes out of every pound above the line.
 
 - **Plan 1**, for students from Northern Ireland, and for England and Wales before 2012: the line is £26,900 a year, or £2,241 a month.
 - **Plan 2**, for students from Wales, and for England between 2012 and 2023: £29,385 a year, or £2,448 a month.
 - **Plan 4**, for students from Scotland: £33,795 a year, or £2,816 a month.
 - **Plan 5**, for students from England starting from August 2023: £25,000 a year, or £2,083 a month.
 
-Now put one salary through all four. Take somebody paid £30,000 evenly across the year, which is £2,500 a month, as an example rather than an average.
+Now put one salary through all 4. Take somebody paid £30,000 evenly across the year, which is £2,500 a month, as an example rather than an average.
 
 - Plan 1: £259 over the monthly line, so about £23 a month.
 - Plan 2: £52 over, so about £4 a month.
@@ -82,19 +82,19 @@ That is the whole vocabulary. If somebody uses a phrase that is not on that list
 
 Saying the loan waits for a pay packet is useful, and it can be pushed too far.
 
-It is a real commitment. Once earnings pass the line, take home pay is smaller for years, possibly decades, and that affects what a household can afford. Anybody telling a nineteen year old not to worry because it is not real debt is being careless with somebody else's future budget.
+It is a real commitment. Once earnings pass the line, take home pay is smaller for years, possibly decades, and that affects what a household can afford. Anybody telling a 19-year-old not to worry because it is not real debt is being careless with somebody else's future budget.
 
 It is not simply a tax either, whatever people say. The balance exists, the interest is real, the plan matters, and for a high earner the total repaid can be very large.
 
-A bigger balance usually does not mean a bigger monthly deduction, but for someone likely to clear the whole thing before cancellation, borrowing less genuinely does mean repaying less. Which of those two people your child turns out to be is not knowable at eighteen.
+A bigger balance usually does not mean a bigger monthly deduction, but for someone likely to clear the whole thing before cancellation, borrowing less genuinely does mean repaying less. Which of those 2 people your child turns out to be is not knowable at 18.
 
 Pay does not arrive evenly either. Because each payslip is measured against its own line, a bonus or a month of overtime can take one month above it even when the whole year ends up below the annual figure. Where that happens, the refund may have to be requested after the tax year ends rather than arriving on its own.
 
 And parents should assume the rules they remember have changed. Thresholds, interest and cancellation periods have all moved more than once, and the arrangement a parent repaid in their twenties may bear little resemblance to what is on the table now.
 
-## Two things to do, one each
+## 2 things to do, one each
 
-**If you are the student:** find out four things before you sign anything. Which body is funding you, which follows where you normally live. Which plan that puts you on. Which part of the money is a grant that never has to be repaid, and which part is a loan. And what has to happen to your future pay before anything starts coming out of it. Write the threshold down. It is the number that actually matters, and it is not the big one on the front.
+**If you are the student:** find out 4 things before you sign anything. Which body is funding you, which follows where you normally live. Which plan that puts you on. Which part of the money is a grant that never has to be repaid, and which part is a loan. And what has to happen to your future pay before anything starts coming out of it. Write the threshold down. It is the number that actually matters, and it is not the big one on the front.
 
 **If you are the parent:** before you offer to pay the fees, reduce the borrowing, or make extra payments later, ask one question. Would that money actually change what comes out of their pay over their working life, or would it only reduce a balance that may be cancelled anyway?
 

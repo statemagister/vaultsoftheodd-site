@@ -66,7 +66,7 @@ When even a small amount is genuinely spare, it can start helping you later.
 
 ## What it looked like for me
 
-I have been doing this with part of my pay for about twenty-five years.
+I have been doing this with part of my pay for about 25 years.
 
 Most of the money left before I saw it.
 
@@ -88,11 +88,11 @@ Most of those small amounts of money left my account a long time ago. What it bo
 
 The income is the part I can see most clearly, but it was not the first way that money helped me.
 
-## The three jobs
+## The 3 jobs
 
-Money can keep helping after it has left your account in three different ways.
+Money can keep helping after it has left your account in 3 different ways.
 
-### It can stop one problem becoming two
+### It can stop one problem becoming 2
 
 Imagine you suddenly have to make a journey you had not planned.
 
@@ -112,7 +112,7 @@ It can buy the tools or the work clothes that let you do a job properly and safe
 
 It can pay for transport that lets you take work you could not otherwise reach.
 
-It can also pay for something that lowers a cost you keep facing. A reliable tool may outlast three cheap ones. Learning to do something yourself may mean no longer paying somebody else every time it needs doing.
+It can also pay for something that lowers a cost you keep facing. A reliable tool may outlast 3 cheap ones. Learning to do something yourself may mean no longer paying somebody else every time it needs doing.
 
 None of that is guaranteed. A course may not lead to a job. Equipment may not repay what it cost.
 

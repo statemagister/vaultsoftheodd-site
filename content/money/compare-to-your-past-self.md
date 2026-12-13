@@ -14,7 +14,7 @@ These days I can walk to the top without stopping. The change happened gradually
 
 Other people walk up that hill too. Some are quicker than me and some are slower, but I don’t know where they started. Watching them doesn’t tell me how far I’ve come. Remembering where I used to stop does.
 
-Money changes just as gradually. A little less owed, a little more put aside, one month fewer that needs the overdraft. None of it feels like much at the time, but over a few years it adds up to a different position. Yet with money, we often look at what somebody else has instead of remembering where we started.
+Money changes just as gradually. A little less owed, a little more put aside, 1 month fewer that needs the overdraft. None of it feels like much at the time, but over a few years it adds up to a different position. Yet with money, we often look at what somebody else has instead of remembering where we started.
 
 ## What other people’s money can’t tell you
 
@@ -68,6 +68,6 @@ Think of one thing that’s different about your money compared with a year ago.
 
 Then ask what made the difference. Some of it may be a decision you made. Some of it may be circumstances: a pay rise, a cost that went away, plain luck. Both count, but only one of them is yours to repeat.
 
-Finally, write down where you are today, with the date: what you owe, what you’ve set aside, and how much is usually left just before payday. Three numbers. Put a reminder in your calendar for a year from now.
+Finally, write down where you are today, with the date: what you owe, what you’ve set aside, and how much is usually left just before payday. 3 numbers. Put a reminder in your calendar for a year from now.
 
 Next year you won’t be comparing yourself with a memory, but with a record: what changed, by how much, and at least some of why. And you’ll have measured yourself against the one person whose starting point you actually know.

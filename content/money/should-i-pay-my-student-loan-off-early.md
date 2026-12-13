@@ -21,7 +21,7 @@ I kept it up for a good while, and the balance came down noticeably. What I didn
 
 Some time later, when I needed to cut what I was spending just to afford to live, I read properly about how student loan repayments actually worked.
 
-Two facts changed the picture.
+2 facts changed the picture.
 
 The first is that money was already coming out of my wages for it, automatically, based on what I earned. The standing order was on top of that, not instead of it.
 
@@ -61,7 +61,7 @@ This is the point where I have to be careful, because the wrong lesson is easy t
 
 **It isn’t "never pay extra".** For somebody who will clear the balance well before it’s written off, usually a higher earner, overpaying can genuinely reduce what they hand over in total. The article that says nobody should ever overpay is as wrong as the one that says everybody should.
 
-**Nobody can know this at twenty-one.** Which of those two people you turn out to be depends on a working life that hasn’t happened yet. Careers change, health changes, hours change. Mine did.
+**Nobody can know this at 21.** Which of those 2 people you turn out to be depends on a working life that hasn’t happened yet. Careers change, health changes, hours change. Mine did.
 
 **Voluntary payments can’t be undone.** A payment you make on top of what comes out of your salary is a voluntary repayment, and a voluntary repayment is non-refundable. If it turns out you were never going to clear the balance, there’s no route back. That asymmetry is the reason to answer the question before paying rather than afterwards.
 
@@ -75,7 +75,7 @@ This is the point where I have to be careful, because the wrong lesson is easy t
 
 ## One thing to do
 
-Before you send the Student Loans Company a penny extra, find out two things.
+Before you send the Student Loans Company a penny extra, find out 2 things.
 
 Which student loan plan you’re on, and when the balance is written off under it. The second follows from the first, and both are published.
 
@@ -83,7 +83,7 @@ Then look at what has actually come out of your pay so far, and ask whether that
 
 If it clearly would, overpaying is worth considering properly. If it clearly wouldn’t, you’ve just saved yourself the money I spent finding this out the slow way.
 
-If it’s genuinely too close to call, do nothing yet. The write-off date isn’t going anywhere, and you can decide again in five years with better information than either of us has now.
+If it’s genuinely too close to call, do nothing yet. The write-off date isn’t going anywhere, and you can decide again in 5 years with better information than either of us has now.
 
 ## Useful links
 

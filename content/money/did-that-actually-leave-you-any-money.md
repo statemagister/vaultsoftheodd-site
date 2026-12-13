@@ -17,7 +17,7 @@ Both leave more water in the tank. Only one of them feels like you’ve done som
 
 That’s worth saying before the next article, which is about where money goes when you set it aside, because a great many people never get to that stage.
 
-## Four things that might have happened
+## 4 things that might have happened
 
 You cancelled a payment. One or more of the following may now be true.
 
@@ -40,7 +40,7 @@ Say £20 now stays in the account, so you move it into savings. But another £20
 
 That is the specific situation this article exists to catch, and only that one. It can look and feel exactly like progress while quietly costing you something every month. It is not an argument against ever holding savings while owing anything, which is a different question with several answers and its own article later.
 
-Which is why all four of those outcomes count. All four mean the cancelled payment helped. Only the first leaves anything visible.
+Which is why all 4 of those outcomes count. All 4 mean the cancelled payment helped. Only the first leaves anything visible.
 
 So the question is not what should I do with the money. It is whether there is any money yet.
 
@@ -54,7 +54,7 @@ Finally, if you looked and found nothing worth stopping, that is not a failure a
 
 ## One small thing before the next one
 
-Say out loud which of the four things happened. That is all.
+Say out loud which of the 4 things happened. That is all.
 
 If stopping the payment closed a gap, reduced what you owe, or kept something from being borrowed, then the money has already done its work and you’ve finished for this month.
 

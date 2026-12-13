@@ -14,7 +14,7 @@ You didn’t buy anything you regret. Nothing broke, nobody was ill, there was n
 
 The instinct afterwards is to think that you overspent or weren’t paying attention. Occasionally that’s true. Much more often, the problem was not how much you spent. It was when the money came in and went out.
 
-## Three ways it has happened to me
+## 3 ways it has happened to me
 
 I went on holiday and forgot about a payment I had set up shortly before. It was new, so I wasn’t used to allowing for it. It went out while I was away, and by the time I got home the month had already gone wrong.
 
@@ -22,23 +22,23 @@ Another time my pay arrived on the wrong side of a large bill. Nothing had chang
 
 The third one is the one I think about most, because both decisions were sensible.
 
-I had set up a credit card with a direct debit to clear the balance in full every month, which is exactly what you are supposed to do. Later I was offered twenty-four months at no interest on that card, and took it, which was also a reasonable thing to do.
+I had set up a credit card with a direct debit to clear the balance in full every month, which is exactly what you are supposed to do. Later I was offered 24 months at no interest on that card, and took it, which was also a reasonable thing to do.
 
 What I didn’t do was go back and change the direct debit.
 
 The card was still set to take the whole balance. But the balance was now a large one that I had deliberately arranged not to pay off quickly, and I didn’t have enough money in my bank account to cover it. What followed was a series of charges and problems that cost real money to sort out.
 
-I hadn’t been extravagant. I had made two sensible decisions, months apart, without noticing that the second one had changed what I needed to do about the first.
+I hadn’t been extravagant. I had made 2 sensible decisions, months apart, without noticing that the second one had changed what I needed to do about the first.
 
 ## A month is not a container
 
-Here is the mistake underneath all three.
+Here is the mistake underneath all 3.
 
 We tend to think about a month as a box. Money comes in, money goes out, and if less goes out than came in, the month should work.
 
 But the order matters too.
 
-Your pay arrives on a particular date. Every bill has a date. Direct debits and standing orders have dates. Annual costs arrive in one month and not in the other eleven. Special offers and interest-free periods start and finish on particular dates.
+Your pay arrives on a particular date. Every bill has a date. Direct debits and standing orders have dates. Annual costs arrive in 1 month and not in the other 11. Special offers and interest-free periods start and finish on particular dates.
 
 That means you can have enough money over the month as a whole and still not have enough money on the day a payment is due.
 
@@ -72,11 +72,11 @@ Moving payment dates can help, but look ahead before changing anything. Fixing a
 
 ## One thing to do
 
-Write down the dates, not the amounts. It takes about ten minutes, and it is not something most of us have ever sat down and done.
+Write down the dates, not the amounts. It takes about 10 minutes, and it is not something most of us have ever sat down and done.
 
 Make one column for money coming in. Make another for money going out. Put every regular payment in it, with the day of the month beside it.
 
-Then look for two things: payments that leave before your pay arrives, and weeks when several payments leave at once.
+Then look for 2 things: payments that leave before your pay arrives, and weeks when several payments leave at once.
 
 You are not making a budget. You are finding out when your money actually moves.
 

@@ -53,9 +53,9 @@ The problem was that I never decided what result I was paying for.
 
 If I was paying to hold a conversation, I should’ve been able to tell whether I was getting closer to one.
 
-If I was paying for an enjoyable ten minutes and a number that goes up, that might be fine too. But it’s a different thing to buy, and it may be worth a different amount.
+If I was paying for an enjoyable 10 minutes and a number that goes up, that might be fine too. But it’s a different thing to buy, and it may be worth a different amount.
 
-I’ve stopped paying for it. Not stopped using it. I still open it every day, I’ve just gone back to the free version, because that was giving me the ten minutes and the streak anyway. The paid part was the bit that couldn’t answer what it was for.
+I’ve stopped paying for it. Not stopped using it. I still open it every day, I’ve just gone back to the free version, because that was giving me the 10 minutes and the streak anyway. The paid part was the bit that couldn’t answer what it was for.
 
 ## The test
 
@@ -89,7 +89,7 @@ I can’t tell you the price of Now TV, Paramount or Disney either.
 
 I could look through old statements and find the figures, but that would make the story tidier than it really was.
 
-I cancelled four services and could not have told you the price of any of them to within a couple of pounds.
+I cancelled 4 services and could not have told you the price of any of them to within a couple of pounds.
 
 That shows how little attention they were receiving from the person paying for them.
 
@@ -129,7 +129,7 @@ A subscription may still be doing something useful even when you rarely notice i
 
 Insurance you never claim on has not necessarily failed. It may be protecting you from a cost you couldn’t manage alone. Cancelling it because nothing has happened can leave you borrowing when something does.
 
-Something used four times a year can also be worth every penny. A service you use rarely and love is different from one you use rarely and have forgotten about.
+Something used 4 times a year can also be worth every penny. A service you use rarely and love is different from one you use rarely and have forgotten about.
 
 Convenience is a real purchase too.
 
@@ -143,9 +143,9 @@ They’re reasons to decide carefully rather than assume that every recurring pa
 
 ## One thing to do before the next article
 
-Take one month of your bank statement.
+Take 1 month of your bank statement.
 
-One month. Not the whole year, not a spreadsheet and not a new project.
+1 month. Not the whole year, not a spreadsheet and not a new project.
 
 Go through it and mark every recurring payment that you’d not start today at what it now costs.
 

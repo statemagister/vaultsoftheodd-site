@@ -4,7 +4,7 @@ subtitle: "Nobody raised the tax rate."
 date: 2026-08-24T07:00:00+01:00
 weight: 17
 draft: false
-description: "Your pay went up but the month felt the same. There are two reasons for that, and only one of them usually ever gets talked about."
+description: "Your pay went up but the month felt the same. There are 2 reasons for that, and only one of them usually ever gets talked about."
 tags: ["pay", "tax"]
 uk_rules: true
 ---
@@ -19,11 +19,11 @@ Something similar has been happening to your pay, even with the pay rises, and i
 
 Over a whole career, almost none of my pay rises felt like one.
 
-The pay went up. The month itself didn’t change. Whatever the increase was, the cost of everything else had moved as well, and the two roughly cancelled out.
+The pay went up. The month itself didn’t change. Whatever the increase was, the cost of everything else had moved as well, and the 2 roughly cancelled out.
 
 There were exceptions, and they were all the same shape: a material change of job role, and the occasional unexpected bonus. Those were noticed, because they were a step rather than an increment. The ordinary annual rise simply disappeared into the ordinary annual rise in everything else.
 
-That experience has two causes. One is prices, which needs no explaining. The other is quieter. It’s a decision rather than a fact of life, and it’s what this article is about.
+That experience has 2 causes. One is prices, which needs no explaining. The other is quieter. It’s a decision rather than a fact of life, and it’s what this article is about.
 
 ## The lines stopped moving
 
@@ -33,7 +33,7 @@ When those lines move with prices, a rise that only keeps pace leaves you roughl
 
 When the lines are held still, that stops being true. Every year your pay grows, a little more of it sits above a line that hasn’t moved, and you pay more tax without any rate being changed. A decision holds them there, and while it stands the extra tax arrives on its own, year after year. That’s what happens whenever the lines are frozen, for however long, by whichever government.
 
-As things stand, they’ve been standing still for a while. The amount you can earn before paying any tax has been the same since April 2021, and so has the point where the higher rate begins. At the Budget in November 2025 the freeze was extended to April 2031, which would make it ten years.
+As things stand, they’ve been standing still for a while. The amount you can earn before paying any tax has been the same since April 2021, and so has the point where the higher rate begins. At the Budget in November 2025 the freeze was extended to April 2031, which would make it 10 years.
 
 So the marks on the doorframe are fixed, and everybody is still growing.
 
@@ -63,7 +63,7 @@ That’s the whole mechanism, and once you’ve seen it you can’t unsee it in 
 
 The doorframe’s a good picture. It’s not a complete one.
 
-The freeze isn’t a secret. It was announced, it’s published, and anybody can read it. What makes it feel hidden is that it does nothing on the day it’s announced. It works slowly, in the gap between two numbers, and by the time it costs you anything the announcement is years old.
+The freeze isn’t a secret. It was announced, it’s published, and anybody can read it. What makes it feel hidden is that it does nothing on the day it’s announced. It works slowly, in the gap between 2 numbers, and by the time it costs you anything the announcement is years old.
 
 It’s also not the only reason a rise disappears. Prices are the other half and often the larger one, and no tax change explains the whole of why the month feels the same or worse.
 
@@ -79,7 +79,7 @@ Finally, there’s nothing you can do to move the line. This article can’t giv
 
 Work out your own version of the number above.
 
-Take what you earn, subtract £12,570, and note the tax on what is left. Then do it again subtracting £15,480 instead. The difference between the two figures is yours, and it’s the cost of the doorframe standing still.
+Take what you earn, subtract £12,570, and note the tax on what is left. Then do it again subtracting £15,480 instead. The difference between the 2 figures is yours, and it’s the cost of the doorframe standing still.
 
 That’s not a number you can recover. It’s a number worth knowing, because the next time somebody says taxes haven’t gone up, you will know exactly which question to ask.
 

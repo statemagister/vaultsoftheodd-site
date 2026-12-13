@@ -13,11 +13,11 @@ Your workplace pension may be working towards a date you didn't choose.
 
 As that date gets closer, it could start changing what your money is invested in. You don't have to ask it to. You don't have to approve the changes. It may already be happening.
 
-Imagine your pension has assumed you'll start taking your money at 65, but you're planning to start at 57. The investments it holds could still be intended for somebody who doesn't need the money for another eight years.
+Imagine your pension has assumed you'll start taking your money at 65, but you're planning to start at 57. The investments it holds could still be intended for somebody who doesn't need the money for another 8 years.
 
 Or perhaps your pension assumes you'll start taking money at 65, but you're planning to work until you're 70. It could start moving your money into more cautious investments years earlier than you'd want.
 
-Those are two quite different plans, and neither matches the one your pension is following.
+Those are 2 quite different plans, and neither matches the one your pension is following.
 
 You can normally start taking money from a workplace or personal pension at 55, rising to 57 in April 2028, depending on your scheme's rules. You don't have to wait until you qualify for your State Pension, and you don't necessarily have to stop working.
 
@@ -43,7 +43,7 @@ Many defaults don't stay the same. They're built around a date, and as that date
 
 The idea is sensible. A large fall shortly before you need the money can do lasting damage. Decades earlier, a fall has more time to recover.
 
-Three things about it are worth knowing.
+3 things about it are worth knowing.
 
 The first is when it starts. That can be many years before the date, and it happens automatically. Your provider may tell you about it, but it's easy to miss, and nothing asks you to agree.
 
@@ -57,7 +57,7 @@ If your date or your destination is different from the one your pension assumes,
 
 When I first paid proper attention to my pension, I decided to choose my own investments rather than leave them in the default.
 
-What I didn't realise at the time was that I'd made two decisions, not one.
+What I didn't realise at the time was that I'd made 2 decisions, not one.
 
 I'd changed what my pension was invested in. But I'd also stepped outside the arrangement that would have changed those investments automatically as I got closer to retirement.
 
@@ -75,7 +75,7 @@ The **default fund** is where your contributions are invested if you haven't cho
 
 **Lifestyling** is the name usually given to moving your money automatically into more cautious investments as a set date approaches. Some schemes do the same thing with target-date funds instead, and some use their own terms. If you log in and see any of these, this is what they're describing.
 
-Three different ages are easy to mix up:
+3 different ages are easy to mix up:
 
 - Your **minimum pension age** is the earliest you can normally take money from a workplace or personal pension. That's 55 at the moment, rising to 57 in April 2028, unless your scheme's rules say otherwise.
 - Your **target retirement date** is the date your pension uses to plan those changes. Your provider may call it your selected retirement age.
@@ -87,13 +87,13 @@ None of them decides when you stop working. You can retire earlier than any of t
 
 **Nothing above is a reason to switch funds.** A default is a reasonable answer for somebody with no strong view, and moving out of one on the strength of an article you read once is a much worse idea than staying in one you've never examined.
 
-**More cautious isn't the same as safe.** Investments that rise and fall less can still fall, and they may not keep up with rising prices. Whether they suit you depends on how and when you'll use the money. When a default becomes more cautious, it's doing so to manage risk, based on assumptions about when and how you'll use the money. Anybody telling a fifty-eight-year-old to move everything into shares isn't giving advice, they're giving an opinion with your money.
+**More cautious isn't the same as safe.** Investments that rise and fall less can still fall, and they may not keep up with rising prices. Whether they suit you depends on how and when you'll use the money. When a default becomes more cautious, it's doing so to manage risk, based on assumptions about when and how you'll use the money. Anybody telling a 58-year-old to move everything into shares isn't giving advice, they're giving an opinion with your money.
 
 **And nobody knows what will do well.** Not me, not the default, not the person on the internet with the chart. What you can know is your own dates and your own plans, which is the one piece of information your scheme doesn't have.
 
 ## One thing to do
 
-Log in to your workplace pension and find out four things.
+Log in to your workplace pension and find out 4 things.
 
 - What is your money currently invested in?
 - What retirement date is your pension using?

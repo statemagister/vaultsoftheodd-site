@@ -10,9 +10,9 @@ tags: ["getting started", "investing"]
 
 Is now a good time to invest?
 
-I couldn’t answer that question when I started twenty-five years ago. I still can’t answer it reliably today.
+I couldn’t answer that question when I started 25 years ago. I still can’t answer it reliably today.
 
-What I could do was put twenty-five pounds a month into stocks and shares. It was what I could afford, and I didn’t need to know what prices would do next to keep doing it.
+What I could do was put £25 a month into stocks and shares. It was what I could afford, and I didn’t need to know what prices would do next to keep doing it.
 
 That didn’t mean I’d made a good investment. It meant I’d found a way to make one decision without having to make it again every month.
 
@@ -32,7 +32,7 @@ The trouble with unanswerable questions isn’t that you get them wrong. It’s 
 
 So the useful move isn’t to get better at answering. It’s to have a default that doesn’t require an answer, especially for a question that keeps coming back.
 
-## Two defaults that don’t need you to be right
+## 2 defaults that don’t need you to be right
 
 **Put in the same amount, on the same day, regardless.**
 
@@ -50,19 +50,19 @@ Your provider might already have a setting for what happens to that money. It’
 
 Both of these save you from answering the same question again and again. Neither tells you whether what you’re buying is any good, whether you can afford it, or whether it suits you. Those questions still need answering, at the start and whenever your circumstances change. And both only work while they match what the money is for.
 
-## What that looked like over twenty-five years
+## What that looked like over 25 years
 
 I’d read enough to know that waiting until I could do it properly meant not doing it. So I started small, and it felt insignificant.
 
-The twenty-five pounds went up as my pay did, in increments small enough that no single one felt like a decision.
+The £25 went up as my pay did, in increments small enough that no single one felt like a decision.
 
-Everything it paid out went back in. Every dividend, for twenty-five years, without my ever considering taking one, because none of it had another job to do.
+Everything it paid out went back in. Every dividend, for 25 years, without my ever considering taking one, because none of it had another job to do.
 
-What that gave me wasn’t a clever result. It was twenty-five years in which I never had to be right about timing, and never had to decide again each month whether this was the moment.
+What that gave me wasn’t a clever result. It was 25 years in which I never had to be right about timing, and never had to decide again each month whether this was the moment.
 
 ## When the money’s job changed
 
-For twenty-five years, I’d been trying to build something. Eventually, I needed it to help me get by rather than keep growing. So instead of putting the dividends back in, I started taking them, and the monthly investing changed too.
+For 25 years, I’d been trying to build something. Eventually, I needed it to help me get by rather than keep growing. So instead of putting the dividends back in, I started taking them, and the monthly investing changed too.
 
 The defaults hadn’t become wrong. They’d stopped being right for what I needed.
 
@@ -76,7 +76,7 @@ There’s one more change, and it’s the part I didn’t expect.
 
 I still put a little money back in, but it’s doing a different job. Prices rise, so the income buys less over time, and dividends can be cut. The amount I put back is small, and it won’t come close to offsetting inflation. But over time, it might help the income keep up with prices a little better.
 
-Same action, three different jobs, and the only thing that changed each time was what the money was for.
+Same action, 3 different jobs, and the only thing that changed each time was what the money was for.
 
 This isn’t only about investing. There are plenty of decisions where you can’t know what will happen next. Having a sensible default means you don’t have to keep guessing. You just need to notice when the reasons for choosing it no longer hold.
 
@@ -86,9 +86,9 @@ This isn’t only about investing. There are plenty of decisions where you can�
 
 **Reinvesting only makes sense while the money has no other job.** If it’s paying your bills, take it. If you have expensive debt, that’s a better use. The default is for money with nowhere else to be. And if any of it is held as cash, check whether that cash earns interest, and at what rate.
 
-**Both defaults assume you aren’t going to need it.** Money you might want in two years shouldn’t be in something that can fall, whatever the standing order says.
+**Both defaults assume you aren’t going to need it.** Money you might want in 2 years shouldn’t be in something that can fall, whatever the standing order says.
 
-**And a default isn’t permanent.** Mine ran for twenty-five years before I adjusted it as my circumstances changed. The thing worth watching isn’t whether you’re still doing it. It’s whether it’s still doing what you set it up to do.
+**And a default isn’t permanent.** Mine ran for 25 years before I adjusted it as my circumstances changed. The thing worth watching isn’t whether you’re still doing it. It’s whether it’s still doing what you set it up to do.
 
 ## One thing to do
 

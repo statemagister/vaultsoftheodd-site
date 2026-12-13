@@ -4,17 +4,17 @@ subtitle: "Most ordinary saving and investing is either lending or owning."
 date: 2026-10-12T07:00:00+01:00
 weight: 57
 draft: false
-description: "Shares, bonds, gilts and funds sound like different things to learn. Underneath them are two arrangements: lending and owning."
+description: "Shares, bonds, gilts and funds sound like different things to learn. Underneath them are 2 arrangements: lending and owning."
 tags: ["getting started", "investing"]
 ---
 
-Two of my friends needed money at various points.
+2 of my friends needed money at various points.
 
-One asked to borrow a hundred pounds until the end of the month. We agreed he’d give me back a hundred, and if he had wanted to make it worth my while he might have offered a bit more on top. The amount he owed was settled from the beginning. Whether his month went well or badly didn’t change that. What I didn’t know was whether he’d actually pay me back.
+One asked to borrow £100 until the end of the month. We agreed he’d give me back £100, and if he had wanted to make it worth my while he might have offered a bit more on top. The amount he owed was settled from the beginning. Whether his month went well or badly didn’t change that. What I didn’t know was whether he’d actually pay me back.
 
 The other was setting up a business and offered me a slice of it instead. There was no amount he promised to return and no date on which he’d return it. If the business did well, my slice might become worth more. If it failed, I might be left with nothing.
 
-I could give both friends the same hundred pounds, but I’d be doing two quite different things with it. Most ordinary saving and investing comes down to the same distinction: lending money to somebody who agrees to repay it, or buying an interest in something whose future value you can’t know.
+I could give both friends the same £100, but I’d be doing 2 quite different things with it. Most ordinary saving and investing comes down to the same distinction: lending money to somebody who agrees to repay it, or buying an interest in something whose future value you can’t know.
 
 ## When you’re lending
 

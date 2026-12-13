@@ -17,7 +17,7 @@ But then the money arrives in the bank less than expected and your first pay sli
 
 It’s not that you have been paid the wrong amount. Just that the offer you accepted was before any tax and other items in your pay that changed what you were expecting. So what actually reached your bank account is what is left after those deductions.
 
-Nobody had really ever explained the difference between the two amounts.
+Nobody had really ever explained the difference between the 2 amounts.
 
 ## What usually comes off before you are paid
 
@@ -37,11 +37,11 @@ I didn’t even look at it. The money went into my bank account and I was happy 
 
 What I didn’t know was that HMRC did not yet know enough about me, so I had been put on an emergency tax code and was being taxed too much.
 
-I eventually found out because two things arrived after the summer job had ended.
+I eventually found out because 2 things arrived after the summer job had ended.
 
 The first was an extra payslip, which I finally looked at as it was unexpected, it had arrived a few weeks after I’d gone back to school. It was for the holiday pay I had accrued and not taken, which I had never thought to ask about and wouldn’t have known to.
 
-The second element arrived about six months later. It was a letter with a cheque attached from HMRC, a refund as I had overpaid my tax. I assume once somebody had looked at the year properly and corrected the tax code.
+The second element arrived about 6 months later. It was a letter with a cheque attached from HMRC, a refund as I had overpaid my tax. I assume once somebody had looked at the year properly and corrected the tax code.
 
 Different elements of my pay with different reasons, both of which I’d not known existed.
 

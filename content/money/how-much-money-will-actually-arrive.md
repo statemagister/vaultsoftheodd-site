@@ -16,9 +16,9 @@ Almost everything written about that number is about paying it back, years from 
 
 That is not the question in front of you this month. This month the question is simpler and nearer. How much money is actually going to turn up, when is it going to turn up, and who is expected to find the difference?
 
-This article is about how maintenance money behaves once it reaches you, not about how much each part of the UK pays. Those systems differ, and the current rules for all four are linked at the end.
+This article is about how maintenance money behaves once it reaches you, not about how much each part of the UK pays. Those systems differ, and the current rules for all 4 are linked at the end.
 
-## Two pots, and only one of them arrives
+## 2 pots, and only one of them arrives
 
 The money for the course and the money to live on are not the same thing and they do not go to the same place.
 
@@ -32,9 +32,9 @@ That is the one worth understanding before the course starts, and it is the one 
 
 Money that arrives a few times a year does not behave like wages.
 
-It behaves like a tank that gets filled and then has to last until the next fill. Depending on which system funds you it may arrive in two or three lumps across the year, or monthly, and the first one for a course starting in the autumn usually turns up around the start of term, once enrolment is confirmed.
+It behaves like a tank that gets filled and then has to last until the next fill. Depending on which system funds you it may arrive in 2 or 3 lumps across the year, or monthly, and the first one for a course starting in the autumn usually turns up around the start of term, once enrolment is confirmed.
 
-To an eighteen year old it looks like more money than they have ever had at once. A great deal of it already belongs to a room they have not slept in yet.
+To an 18-year-old it looks like more money than they have ever had at once. A great deal of it already belongs to a room they have not slept in yet.
 
 Nobody hands you a weekly figure. You have to work it out, and almost nobody does until something has gone wrong.
 
@@ -44,13 +44,13 @@ Every system in the UK looks at household income. What differs is what it does w
 
 In some, household income changes how much of the same total arrives as grant, which is never repaid, rather than as loan, which is. In others it changes how much is offered at all, so a student from a higher earning household is simply given less, on the assumption that the family will make up the difference.
 
-Find out which of those two yours does, because it decides whether there is a gap to be filled at all. It is the single most useful thing a family can establish early, and it is not obvious from the paperwork.
+Find out which of those 2 yours does, because it decides whether there is a gap to be filled at all. It is the single most useful thing a family can establish early, and it is not obvious from the paperwork.
 
 Either way, the form sees what comes in. It does not see what that money is already paying for: the mortgage, the rent, the car that has to be replaced, the younger children, the debts being paid down, or the year when everything needed replacing at once.
 
-Two families with identical income can have entirely different amounts genuinely available, and only one of them knows which is which.
+2 families with identical income can have entirely different amounts genuinely available, and only one of them knows which is which.
 
-So giving the income details is not a promise. A parent who fills in that form has not agreed to provide money that does not exist. If the honest answer is that there is nothing spare, that answer needs saying out loud before the course begins rather than being discovered midway through the first term, when a nineteen year old is quietly not eating properly because they did not want to ask.
+So giving the income details is not a promise. A parent who fills in that form has not agreed to provide money that does not exist. If the honest answer is that there is nothing spare, that answer needs saying out loud before the course begins rather than being discovered midway through the first term, when a 19-year-old is quietly not eating properly because they did not want to ask.
 
 ## What this is called
 

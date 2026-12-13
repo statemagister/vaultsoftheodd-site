@@ -10,7 +10,7 @@ tags: ["getting started", "investing"]
 
 Any food you can think of cost less when you were younger.
 
-The food didn’t change all that much. A tin of beans is still a tin of beans. What changed was what the pound in your pocket could buy, and that can be hard to see from one month to the next and startling across thirty years.
+The food didn’t change all that much. A tin of beans is still a tin of beans. What changed was what the pound in your pocket could buy, and that can be hard to see from one month to the next and startling across 30 years.
 
 The same thing happens to money sitting in a savings account. The number can go up whilst what it buys goes down.
 
@@ -30,7 +30,7 @@ That’s easy to miss. A savings balance that never falls looks like money that 
 
 ## What owning can do differently
 
-Most saving and investing comes down to two arrangements: lending, where somebody owes you under agreed terms, and owning, where you buy a piece of something and take whatever it becomes.
+Most saving and investing comes down to 2 arrangements: lending, where somebody owes you under agreed terms, and owning, where you buy a piece of something and take whatever it becomes.
 
 Here’s what owning can offer that a savings balance doesn’t.
 
@@ -44,7 +44,7 @@ That’s the reason to consider owning something rather than keeping everything 
 
 ## My own version of it
 
-Knowing what to buy has never been certain, and I’ve written about how I chose. Why to own shares at all was always clearer. Some of what I held paid me more in dividends than my savings paid in interest. For most of the last thirty years those dividends were reinvested, and they’ve grown.
+Knowing what to buy has never been certain, and I’ve written about how I chose. Why to own shares at all was always clearer. Some of what I held paid me more in dividends than my savings paid in interest. For most of the last 30 years those dividends were reinvested, and they’ve grown.
 
 I want to be careful with that, because it’s the point where a story like this over-claims. Dividends being larger than savings interest isn’t proof of keeping up with prices. A share can fall in value, dividends can be cut, and I have had one cut sharply. The comparison that matters is the whole return from the investment against the change in prices over years, and that’s a much less flattering calculation than the one that first excited me.
 
@@ -56,11 +56,11 @@ The consequence of a fall depends partly on when you need the money.
 
 Suppose you need the money next month and your investments have fallen. You cannot wait years for them to recover. You have to sell at whatever they’re worth, and do it early enough for the money to reach your bank in time.
 
-But if you won’t need the money for another ten years, you may be able to leave your investments alone. The extra time gives them a chance to recover.
+But if you won’t need the money for another 10 years, you may be able to leave your investments alone. The extra time gives them a chance to recover.
 
-Over very long periods, history favours shares. Worldwide, since 1900, shares have grown by about 5% a year more than prices, while cash has barely kept ahead of them. Even the last twenty-five years, which include the dot-com crash and the financial crisis, ended with shares ahead of both prices and cash. That’s the record for markets as a whole, not for any one company, and it doesn’t mean every shorter period worked out.
+Over very long periods, history favours shares. Worldwide, since 1900, shares have grown by about 5% a year more than prices, while cash has barely kept ahead of them. Even the last 25 years, which include the dot-com crash and the financial crisis, ended with shares ahead of both prices and cash. That’s the record for markets as a whole, not for any one company, and it doesn’t mean every shorter period worked out.
 
-At those long-run rates, £1,000 invested in shares for twenty years would grow to the equivalent of about £2,650 in today’s money. The same amount held in cash would grow to about £1,100. Those are averages, not a forecast.
+At those long-run rates, £1,000 invested in shares for 20 years would grow to the equivalent of about £2,650 in today’s money. The same amount held in cash would grow to about £1,100. Those are averages, not a forecast.
 
 That is why the answer to “should I invest this?” depends more on the date than on your appetite for risk or your nerve.
 

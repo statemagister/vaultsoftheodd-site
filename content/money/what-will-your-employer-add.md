@@ -40,7 +40,7 @@ That's worth knowing even if you decide to do nothing about it this year.
 
 My employer matched what I put in, and the preset wasn't the ceiling.
 
-I found that out on day one. I knew there would be a portal, I assumed there'd be a ceiling somewhere, and I sat and moved my own contribution up and down until I found the point where their side stopped moving with it. Ten minutes, sitting at a desk. I set it there and left it.
+I found that out on day one. I knew there would be a portal, I assumed there'd be a ceiling somewhere, and I sat and moved my own contribution up and down until I found the point where their side stopped moving with it. 10 minutes, sitting at a desk. I set it there and left it.
 
 One screen further in was another default, this time for what the pension bought with the money. That's a different decision.
 
@@ -56,7 +56,7 @@ Your workplace pension is a way of putting money aside for your life after work,
 
 The money your employer puts in is called an employer contribution. It isn't a bonus and it isn't a favour. It's part of the package, in the same way your holiday allowance is part of the package.
 
-That's all the vocabulary this article needs. How the money actually leaves your pay, and how tax is handled on the way, turns out to be three different arrangements with three different sets of rules, and that needs more room than a paragraph here.
+That's all the vocabulary this article needs. How the money actually leaves your pay, and how tax is handled on the way, turns out to be 3 different arrangements with 3 different sets of rules, and that needs more room than a paragraph here.
 
 ## Where the analogy breaks
 
@@ -72,15 +72,15 @@ Your employer's help has an edge to it too. A match usually stops at some point,
 
 And the offer isn't quite as conditional as the picture suggests. If you were enrolled automatically, your employer's minimum contribution is already happening unless you actively opted out, so it isn't that nothing arrives until you act. What's true is that opting out forfeits it entirely, and that anything above the minimum usually has to be triggered by you.
 
-Finally, a pension isn't one thing. Two people using the same word can be describing quite different arrangements with different rules.
+Finally, a pension isn't one thing. 2 people using the same word can be describing quite different arrangements with different rules.
 
 ## One thing to do
 
-No arithmetic this time. Three facts, and they're all on your latest payslip or your employer's benefits page.
+No arithmetic this time. 3 facts, and they're all on your latest payslip or your employer's benefits page.
 
 What are you putting into your pension? What's your employer adding? And would your employer add more if you increased yours?
 
-That third one is the only one that takes any effort, and it's usually a single line in a benefits document or a two-sentence question to whoever runs payroll.
+That third one is the only one that takes any effort, and it's usually a single line in a benefits document or a 2-sentence question to whoever runs payroll.
 
 You aren't committing to anything by finding out. This is the one question in the series where the answer might turn out to be that somebody's been holding a door open for you for years.
 

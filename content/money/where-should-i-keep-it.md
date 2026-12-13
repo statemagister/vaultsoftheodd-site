@@ -8,7 +8,7 @@ tags: ["getting started", "savings"]
 uk_rules: true
 ---
 
-My cash reserve has been in two different accounts. I chose the first because it paid well, but the interest rate wasn’t why I moved it.
+My cash reserve has been in 2 different accounts. I chose the first because it paid well, but the interest rate wasn’t why I moved it.
 
 A reserve is money I keep aside for unexpected expenses, so I need to be able to get to it when something goes wrong. That limits where I’m prepared to keep it.
 
@@ -36,7 +36,7 @@ Check whether the advertised rate includes a temporary bonus, too. An attractive
 
 Money held with an eligible UK bank, building society or credit union is normally protected by the Financial Services Compensation Scheme (FSCS), up to £120,000 per person, per authorised firm.
 
-The distinction is between the banking brand and the firm behind it. Two banks with different names can share the same authorisation, in which case your balances with both count towards a single protection limit.
+The distinction is between the banking brand and the firm behind it. 2 banks with different names can share the same authorisation, in which case your balances with both count towards a single protection limit.
 
 You can check this using the FSCS bank and savings protection checker, linked below. Enter your providers and the amounts you hold with them to see whether their protection is shared. The £120,000 limit has applied since 1 December 2025.
 
@@ -44,7 +44,7 @@ For a first reserve this is comfortably academic. It is worth knowing anyway, be
 
 ## Where this stops working
 
-Insisting that money must be instantly reachable is right for a reserve and wrong for everything else. Money you will not touch for ten years does not need to be available on a Tuesday, and keeping it that way has a cost.
+Insisting that money must be instantly reachable is right for a reserve and wrong for everything else. Money you will not touch for 10 years does not need to be available on a Tuesday, and keeping it that way has a cost.
 
 A better rate isn’t a trick, either. It’s a real thing worth having, as soon as the money it applies to is money that can genuinely be left alone.
 
@@ -54,7 +54,7 @@ And an account paying nothing isn’t the safe choice merely because it’s the 
 
 Look at the interest rate on the account where you currently keep your spare money. Then compare it with an easy-access savings account.
 
-Check three things: how much interest it pays, including whether the rate contains a temporary bonus; whether you can withdraw money whenever you need it without losing interest; and whether it shares its deposit protection with a bank you already use.
+Check 3 things: how much interest it pays, including whether the rate contains a temporary bonus; whether you can withdraw money whenever you need it without losing interest; and whether it shares its deposit protection with a bank you already use.
 
 You may find that the account you have is perfectly suitable. If it isn’t, you now know what to look for in another one.
 

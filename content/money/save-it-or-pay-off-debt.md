@@ -3,87 +3,92 @@ title: "Save It, or Pay Off Debt?"
 date: 2026-12-14T07:00:00+00:00
 weight: 100
 draft: false
-description: "You have found thirty pounds a month. You owe four different people. Splitting it four ways feels fair, and it is the thing to resist."
+description: "You've found thirty pounds a month and you owe four different people. Where you put it can change how much you have to find every month."
 tags: ["getting started", "debt"]
+uk_rules: true
 ---
 
-You have cancelled two subscriptions and freed up about thirty pounds a month.
+You've managed to [cancel two subscriptions](/money/would-you-subscribe-today/), and [after checking](/money/did-that-actually-leave-you-any-money/), you really have thirty pounds a month to spare.
 
-You also have a loan and three credit cards. You pay all four of them every month, on time, without fail. And the balances are still going up.
+You also have a loan and three credit cards. You pay all four every month, on time, without fail. And the balances are barely moving.
 
-So the thirty pounds has two obvious homes. It could go into savings, where at least it would be yours. Or it could go at the debt, and if it does, splitting it four ways feels like the fair thing.
+So the thirty pounds has two obvious homes. It could go into savings, where at least it would be yours. Or it could go towards the debt, and if it does, splitting it four ways feels like the fair thing.
 
-Both of those instincts are reasonable, and both are usually wrong.
-
-## Why paying every month is not the same as paying it off
-
-Start with why the balances are climbing while you are paying them.
-
-A minimum payment is not designed to clear a debt. It is designed to keep the account in good standing, and on some cards it is barely more than the interest being added that month. Pay it, and almost all of it goes on the interest. What comes off the balance is the change left over.
-
-Do that for a year on a card that is also being used occasionally, and the balance is higher at the end of the year than it was at the start, even though you never missed a payment.
-
-That is not a failure of discipline. It is what the arrangement does, and it is why the thirty pounds matters more than it looks.
-
-## Why splitting it four ways does nothing
-
-Thirty pounds divided by four is seven pounds fifty each.
-
-On a card where the minimum is barely covering the interest, seven pounds fifty extra changes the direction of the balance by almost nothing. Do it to four debts at once and you get four almost-nothings. In a year you will have paid out three hundred and sixty pounds and everything will look roughly as it did.
-
-The same thirty pounds aimed at one of them can finish it.
-
-That is the whole difference. Spread money changes nothing you can see. Concentrated money removes a debt, and removing a debt does something that spreading never does.
-
-## What clearing one hands back to you
-
-When a debt disappears, so does its minimum payment.
-
-That payment does not disappear. It becomes yours again, every month, from then on. And the money you can now aim at the next debt is the thirty pounds plus whatever that cleared debt was taking.
-
-Then the next one goes faster. And when that clears, the money grows again.
-
-This is why the order matters, and it is where the advice you will find may not fit your situation. Much of it says to attack the debt charging the highest interest first. That is correct if you are asking which order costs the least in total, and it is the right answer for somebody with room to breathe.
-
-But if you are servicing six or seven payments and you have thirty pounds, the more useful question is different. Which of these can I actually finish, and what does it hand back when I do?
-
-I did this myself, years ago, with more debts than I care to write down. The ones I cleared first were not the expensive ones. They were the ones I could finish in a few months rather than in years, and each one that went released its payment into the next. Getting six or seven down to five, then four, meant the money distributed better every time. The big expensive ones took me nearly four years, and I only reached them with the money that the small ones had handed back.
-
-That gets described as a motivational trick, a way of feeling like you are winning. It is not. It is a cash flow decision, and the money you get back is real.
-
-## So save it or pay the debt?
-
-On the arithmetic alone, paying down expensive debt beats saving, every time. A credit card almost certainly costs you more than a savings account pays you, so money sitting in one while the other charges you is money working against itself.
-
-Real life adds one complication, and it is not a small one. If nothing at all is within reach, the next thing that breaks goes straight back onto a card and undoes months of work. A small amount kept accessible is not a failure of nerve. It is the thing that stops the cycle restarting.
-
-So the honest answer is a first small reserve, then the debt, and both at once if that is what it takes for either to happen at all.
+Both instincts are reasonable. Neither is the whole answer.
 
 ## Before any of this, one thing to check
 
 Not every debt is the same species.
 
-Rent and mortgage arrears, council tax, energy bills, court fines and anything with a court or a bailiff attached behave differently from a credit card. The consequences of falling behind are not extra interest. They can be losing your home, losing a supply, or enforcement.
+Rent and mortgage arrears, council tax, energy bills, court fines and anything with a court or a bailiff attached behave differently from a credit card. Falling behind on these doesn't just cost extra interest. It can mean losing your home, having a supply cut off, or enforcement action.
 
-If anything on your list is one of those, none of what is above applies yet. Those come first, and free help exists to deal with them.
+If anything on your list is one of those, deal with it before anything below. Free help exists for exactly this, and the link is at the end.
 
-## Where the analogy breaks
+## Why paying every month isn't the same as paying it off
 
-Concentrating money on one debt is not always the right move.
+Start with why the balances move so little while you're paying them.
 
-Some borrowing costs nothing for a while. If a card is genuinely charging nothing until a date next year, aiming spare money at it before then makes no sense, though it is worth knowing exactly when that ends and what happens after.
+A minimum payment isn't designed to clear a debt quickly. It's designed to keep the account in good standing, and on many cards it's not much more than the interest being added that month. Pay it, and most of it goes on the interest. What comes off the balance is the change left over.
 
-Some debts charge you for paying them off early. That is rare on cards and not rare on loans, so check before overpaying rather than after.
+So the balance does fall, but slowly, and it can take years to clear. If you're still using the card now and then, the balance can end the year higher than it started, even though you never missed a payment.
 
-And if the total is beyond anything thirty pounds can touch, then this article is the wrong tool and a free debt adviser is the right one. Rearranging small amounts around an unmanageable total is a way of feeling busy while nothing improves.
+That isn't a failure of discipline. It's what the arrangement does, and it's why the thirty pounds matters more than it looks.
 
-## One thing to do before the next article
+## Why concentrating the money can make a difference
 
-Write down what you owe, in one place, with two numbers beside each one. What it costs you a month, and what you would need to clear it.
+Thirty pounds divided by four is seven pounds fifty each.
+
+That still does something. Your total debt falls thirty pounds a month faster than it otherwise would, and you pay a little less interest. But spread across four balances, none of them gets much closer to the end, and all four payments carry on.
+
+The same thirty pounds aimed at one of them can help finish it faster.
+
+## What clearing one hands back to you
+
+When a debt is cleared, you stop having to make its monthly payment.
+
+That money doesn't disappear. It's yours again, every month, from then on. And what you can now aim at the next debt is the thirty pounds plus whatever the cleared one was taking.
+
+Then the next one goes faster. And when that clears, the amount grows again.
+
+Clearing a debt doesn't just reduce what you owe. It reduces what you're obliged to find every month.
+
+That's why the order matters, and it's where a lot of the advice you'll find may not fit your situation. It usually says to clear the debt charging the highest interest first. That's right if you're asking which order costs least overall, and for somebody with room to breathe it's the right answer.
+
+But if you're juggling several payments and have only thirty pounds spare, a more useful question might be: which of these can I actually finish, and what will it hand back when I do?
+
+Credit cards and store cards usually make that easiest, because you can pay extra whenever you like without an early repayment charge. Loans can be less flexible. Although most personal loans let you overpay, that doesn't mean you can do so without a charge. Some lenders offer penalty-free overpayments, while others don't. An overpayment may also shorten the loan rather than lower the monthly payment, so you get nothing back into your monthly budget until it's gone. That's another reason clearing the cards first often makes sense.
+
+I did this myself, years ago, with more debts than I care to write down. The ones I cleared first weren't the expensive ones. They were the ones I could finish in a few months rather than in years, and each one that went released its payment into the next. Getting six or seven down to five, then four, meant the money went further each time. The big expensive ones took me nearly four years, and I only reached them with the money that the small ones had handed back.
+
+That gets described as a motivational trick, a way of feeling like you're winning. It isn't. It's a cash flow decision, and the money you get back is real.
+
+It does have a price. Leaving the most expensive debt until later can mean paying more interest overall. What I got in exchange was fewer payments to find each month, sooner. Whether that's worth it depends on how tight the month is.
+
+## So, save it or pay the debt?
+
+If your debt is costing you more in interest than your savings are earning after tax, putting spare money towards the debt will usually save you more. A credit card almost certainly costs you more than a savings account pays you.
+
+Real life adds one complication, and it isn't a small one. If nothing at all is within reach, the next thing that breaks goes straight back onto a card and undoes months of work. A small amount kept accessible isn't a failure of nerve. It's [the thing that stops the cycle restarting](/money/why-leave-money-doing-nothing/).
+
+So the honest answer is a small reserve first, then the debt, or both at once if that's what it takes to get either started.
+
+## Where this stops working
+
+Concentrating money on one debt isn't always the right move.
+
+Some borrowing costs nothing for a while. If a card is genuinely charging nothing until a date next year, it may not be the first place for spare money. But know exactly when that ends and what it charges afterwards, because you may need to start reducing it well before then to clear it in time.
+
+Before overpaying a loan, or saving up to settle it, check the agreement: what it charges for paying early, and whether an extra payment shortens the loan or lowers the monthly payment.
+
+And if the total is beyond anything thirty pounds can touch, this article is the wrong tool and a free debt adviser is the right one. Rearranging small amounts around an unmanageable total is a way of feeling busy while nothing improves.
+
+## One thing to do
+
+Write down what you owe, in one place, with three numbers beside each one: what's left to pay, what it costs you each month, and the interest rate.
 
 Then ask the question this article is about: which of these could I actually finish, and what would it hand back to me when I did?
 
-You are not committing to anything by knowing. It is easy to carry several debts for years without ever seeing them all on one page, and the page is usually less frightening than the not knowing.
+Knowing doesn't commit you to anything. It's easy to carry several debts for years without ever seeing them all on one page, and the page is usually less frightening than the not knowing.
 
 ## Useful links
 

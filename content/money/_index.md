@@ -117,7 +117,7 @@ schedule:
     date: "2027-01-04"
   - slug: "save-it-or-pay-off-debt"
     title: "Save It, or Pay Off Debt?"
-    teaser: "You have found thirty pounds a month. You owe four different people. Splitting it four ways feels fair, and it is the thing to resist."
+    teaser: "You've found thirty pounds a month and you owe four different people. Where you put it can change how much you have to find every month."
     date: "2026-12-14"
   - slug: "what-if-you-cant-pay-everyone"
     title: "What If You Can't Pay Everyone?"

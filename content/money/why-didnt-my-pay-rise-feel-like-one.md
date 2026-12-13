@@ -4,7 +4,7 @@ subtitle: "Nobody raised the tax rate."
 date: 2026-08-24T07:00:00+01:00
 weight: 17
 draft: false
-description: "Your pay went up but the month felt the same. There are 2 reasons for that, and only one of them usually ever gets talked about."
+description: "Your pay went up but the month felt the same. There are 2 reasons for that, and only 1 of them usually ever gets talked about."
 tags: ["pay", "tax"]
 uk_rules: true
 ---

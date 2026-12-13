@@ -18,7 +18,7 @@ That is not the question in front of you this month. This month the question is 
 
 This article is about how maintenance money behaves once it reaches you, not about how much each part of the UK pays. Those systems differ, and the current rules for all 4 are linked at the end.
 
-## 2 pots, and only one of them arrives
+## 2 pots, and only 1 of them arrives
 
 The money for the course and the money to live on are not the same thing and they do not go to the same place.
 
@@ -48,7 +48,7 @@ Find out which of those 2 yours does, because it decides whether there is a gap 
 
 Either way, the form sees what comes in. It does not see what that money is already paying for: the mortgage, the rent, the car that has to be replaced, the younger children, the debts being paid down, or the year when everything needed replacing at once.
 
-2 families with identical income can have entirely different amounts genuinely available, and only one of them knows which is which.
+2 families with identical income can have entirely different amounts genuinely available, and only 1 of them knows which is which.
 
 So giving the income details is not a promise. A parent who fills in that form has not agreed to provide money that does not exist. If the honest answer is that there is nothing spare, that answer needs saying out loud before the course begins rather than being discovered midway through the first term, when a 19-year-old is quietly not eating properly because they did not want to ask.
 

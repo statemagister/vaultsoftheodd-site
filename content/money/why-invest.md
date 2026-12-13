@@ -92,7 +92,7 @@ The income is the part I can see most clearly, but it was not the first way that
 
 Money can keep helping after it has left your account in 3 different ways.
 
-### It can stop one problem becoming 2
+### It can stop 1 problem becoming 2
 
 Imagine you suddenly have to make a journey you had not planned.
 

@@ -55,7 +55,7 @@ Each plan has an earnings line. Below it, nothing comes out. Above it, 9p comes 
 - **Plan 4**, for students from Scotland: £33,795 a year, or £2,816 a month.
 - **Plan 5**, for students from England starting from August 2023: £25,000 a year, or £2,083 a month.
 
-Now put one salary through all 4. Take somebody paid £30,000 evenly across the year, which is £2,500 a month, as an example rather than an average.
+Now put 1 salary through all 4. Take somebody paid £30,000 evenly across the year, which is £2,500 a month, as an example rather than an average.
 
 - Plan 1: £259 over the monthly line, so about £23 a month.
 - Plan 2: £52 over, so about £4 a month.
@@ -92,7 +92,7 @@ Pay does not arrive evenly either. Because each payslip is measured against its 
 
 And parents should assume the rules they remember have changed. Thresholds, interest and cancellation periods have all moved more than once, and the arrangement a parent repaid in their twenties may bear little resemblance to what is on the table now.
 
-## 2 things to do, one each
+## 2 things to do, 1 each
 
 **If you are the student:** find out 4 things before you sign anything. Which body is funding you, which follows where you normally live. Which plan that puts you on. Which part of the money is a grant that never has to be repaid, and which part is a loan. And what has to happen to your future pay before anything starts coming out of it. Write the threshold down. It is the number that actually matters, and it is not the big one on the front.
 

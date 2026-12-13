@@ -57,7 +57,7 @@ If your date or your destination is different from the one your pension assumes,
 
 When I first paid proper attention to my pension, I decided to choose my own investments rather than leave them in the default.
 
-What I didn't realise at the time was that I'd made 2 decisions, not one.
+What I didn't realise at the time was that I'd made 2 decisions, not 1.
 
 I'd changed what my pension was invested in. But I'd also stepped outside the arrangement that would have changed those investments automatically as I got closer to retirement.
 

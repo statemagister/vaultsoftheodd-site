@@ -122,7 +122,7 @@ schedule:
     date: "2027-01-18"
   - slug: "save-it-or-pay-off-debt"
     title: "Save It, or Pay Off Debt?"
-    teaser: "You've found thirty pounds a month and you owe four different people. Where you put it can change how much you have to find every month."
+    teaser: "You've found £30 a month and you owe 4 different people. Where you put it can change how much you have to find every month."
     date: "2026-12-14"
   - slug: "what-if-you-cant-pay-everyone"
     title: "What If You Can't Pay Everyone?"

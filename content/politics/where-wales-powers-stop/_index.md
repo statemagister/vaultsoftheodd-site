@@ -43,6 +43,4 @@ Positions change. Each article shows the date its position was last checked, and
 
 ## Articles
 
-| Article | Decision | Position checked |
-|---|---|---|
-| [Cynnal Has Westminster's Agreement. Why Did Wales Have to Ask?](cynnal/) | Agreed in principle | 9 December 2026 |
+{{< series-articles >}}

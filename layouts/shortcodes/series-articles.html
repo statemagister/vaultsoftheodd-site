@@ -1,0 +1,16 @@
+{{- /* The articles table on a series landing page (Where Wales's Powers Stop),
+       built from the published articles in this section so it can't fall out of
+       step with them: a row appears only once its article is live, and the
+       Decision and Position checked columns come from each article's own
+       `classification` (the part before any bracketed date) and
+       `position_checked`. Used as {{< series-articles >}} in the landing page. */ -}}
+{{- with .Page.RegularPages.ByWeight }}
+<table>
+<thead><tr><th>Article</th><th>Decision</th><th>Position checked</th></tr></thead>
+<tbody>
+{{- range . }}
+<tr><td><a href="{{ .RelPermalink }}">{{ .Title }}</a></td><td>{{ with .Params.classification }}{{ index (split . " (") 0 }}{{ end }}</td><td>{{ with .Params.position_checked }}{{ (time .).Format "2 January 2006" }}{{ end }}</td></tr>
+{{- end }}
+</tbody>
+</table>
+{{- end }}

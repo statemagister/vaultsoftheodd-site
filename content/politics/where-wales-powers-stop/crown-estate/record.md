@@ -40,6 +40,8 @@ The Crown Estate manages the seabed around Wales, including the Celtic Sea sites
 
 **25 November 2026:** The First Minister [calls for a new alliance](https://www.gov.wales/first-minister-calls-for-new-alliance-to-fight-for-further-devolution) to pursue further devolution.
 
+**1 December 2026:** The Senedd [backs a cross-party motion](https://record.senedd.wales/Plenary/16472?lang=en-GB), by 50 votes to 32, calling for the devolution of rail infrastructure, justice and policing, and the Crown Estate to Wales.
+
 **8 December 2026:** The Welsh Government's [National Energy Strategy](https://www.gov.wales/national-energy-strategy-html) commits to continuing the Crown Estate expert group, completing its final report and then widening it into an energy devolution group. It also proposes a formal economic partnership with the Crown Estate, and acknowledges the Crown Estate's improved Wales-specific reporting.
 
 **8 December 2026:** The Crown Estate [announces](https://www.thecrownestate.co.uk/news/third-round-of-supply-chain-accelerator-funding-awarded) that nine projects across England and Wales, including at Port Talbot and Milford Haven, have been selected to share more than £9 million from its Supply Chain Accelerator, subject to contracts. It projects around 1,500 jobs across the whole programme if the developments go ahead.

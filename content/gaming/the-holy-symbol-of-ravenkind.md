@@ -1,6 +1,5 @@
 ---
 title: "The Holy Symbol of Ravenkind"
-subtitle: "A Source Analysis of I6 Ravenloft and Vampire of the Mists"
 date: 2026-04-18T17:11:13Z
 lastmod: 2026-12-15
 slug: "the-holy-symbol-of-ravenkind"
@@ -13,7 +12,8 @@ tags:
 as_written: true
 # Body is the approved file (Holy Symbol handover, SHA-256 7234294236505a55...) from
 # "## Introduction" on, less its title, subtitle and byline lines and the rule after
-# them (title and subtitle are set above; the byline comes from the site). The cover
+# them (the title is set above, the subtitle is not shown, as on the earlier page, and the
+# byline comes from the site). The cover
 # figure below is carried over unchanged from the earlier page.
 ---
 

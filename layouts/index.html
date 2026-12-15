@@ -12,7 +12,6 @@
 </section>
 
 {{- $vaults := slice
-  (dict "path" "journals" "name" "Journals" "desc" "Journals and notebooks from the Vaults of the ODD imprint.")
   (dict "path" "gaming" "name" "Gaming" "desc" "TSR-era Dungeons & Dragons: research, settings and guides for the table.")
   (dict "path" "stories" "name" "Stories" "desc" "Fantasy fiction, including stories set in Dungeons & Dragons worlds.")
   (dict "path" "mythology" "name" "Mythology" "desc" "Welsh mythology, recovered figure by figure.")
@@ -34,6 +33,14 @@
       </div>
       {{- end }}
     </div>
+    {{- /* Journals are products rather than a body of writing, so they sit in a
+           thin full-width strip under the six vaults instead of a seventh card,
+           which keeps the grid even (3 x 2, 2 x 3, or 1 column). */}}
+    <a class="journals-strip" href="/journals/">
+      <span class="js-name">Journals</span>
+      <span class="js-desc">Journals and notebooks from the Vaults of the ODD imprint.</span>
+      <span class="js-go" aria-hidden="true">&rarr;</span>
+    </a>
   </div>
 </section>
 {{ end }}

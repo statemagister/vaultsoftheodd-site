@@ -1,99 +1,39 @@
 {{ define "main" }}
-<section class="hero">
+{{- /* The home page is a front door, not an about page: the vaults are the first
+       thing under the name, each with a one-line description and its newest
+       piece, so a reader can be on their way within a few seconds. The longer
+       introduction lives on /about/. (content/_index.md is kept for the page's
+       meta description.) */ -}}
+<section class="hero hero-compact">
   <div class="wrap">
     <h1 class="hero-title"><span class="brand-vaults">Vaults of the</span> <span class="brand-odd">ODD</span></h1>
-    <p class="hero-tagline">{{ .Site.Params.tagline }}</p>
-    <div class="hero-intro">
-      {{ .Content }}
-    </div>
+    <p class="hero-tagline">{{ .Site.Params.tagline }} <a class="hero-about" href="/about/">About the site</a></p>
   </div>
 </section>
 
-<section class="journals-teaser">
+{{- $vaults := slice
+  (dict "path" "journals" "name" "Journals" "desc" "Journals and notebooks from the Vaults of the ODD imprint.")
+  (dict "path" "gaming" "name" "Gaming" "desc" "TSR-era Dungeons & Dragons: research, settings and guides for the table.")
+  (dict "path" "stories" "name" "Stories" "desc" "Fantasy fiction, including stories set in Dungeons & Dragons worlds.")
+  (dict "path" "mythology" "name" "Mythology" "desc" "Welsh mythology, recovered figure by figure.")
+  (dict "path" "politics" "name" "Politics" "desc" "Devolution, the constitution and government, with a focus on Wales.")
+  (dict "path" "economics" "name" "Economics" "desc" "Papers on tax, pensions and public finance.")
+  (dict "path" "money" "name" "Money" "desc" "Plain-language writing about money. New every Monday.")
+}}
+<section class="vaults vaults-front" aria-label="The vaults">
   <div class="wrap">
-    <h2 class="section-heading">The Journals</h2>
-    <p class="section-lede">A range of journals published under the Vaults of the ODD imprint, from gaming notebooks to themed lifestyle journals. Each one built to be used and kept.</p>
-    <p class="section-cta"><a class="button" href="/journals/">Browse the journals</a></p>
-  </div>
-</section>
-
-<section class="vaults">
-  <div class="wrap">
-    <h2 class="section-heading">The Vaults</h2>
-    <p class="section-lede">Each vault holds writing of a different kind. Open the one that draws you.</p>
-    <div class="vault-grid">
-
-      <a class="vault-card live" href="/gaming/">
-        <h3 class="vault-name">Gaming</h3>
-        <p class="vault-desc">Research into TSR-era Dungeons &amp; Dragons and its campaign worlds, including source analysis, setting history, artefacts, in-world documents and practical guides for use at the gaming table.</p>
-        <span class="vault-status">Open now</span>
-      </a>
-
-      <a class="vault-card live" href="/stories/">
-        <h3 class="vault-name">Stories</h3>
-        <p class="vault-desc">Long-form fantasy fiction and creative writing, including stories set within the worlds of Dungeons &amp; Dragons.</p>
-        <span class="vault-status">Open now</span>
-      </a>
-
-      <a class="vault-card live" href="/mythology/">
-        <h3 class="vault-name">Mythology</h3>
-        <p class="vault-desc">Welsh mythology recovered figure by figure, beginning with Math, God of Truth, a god the Mabinogion remembered as a king. Each figure told first as a story, with the reconstruction beneath.</p>
-        <span class="vault-status">Open now</span>
-      </a>
-
-      <a class="vault-card live" href="/politics/">
-        <h3 class="vault-name">Politics</h3>
-        <p class="vault-desc">Writing on politics, devolution, independence, constitutional questions and the workings of government, with a focus on Wales.</p>
-        <span class="vault-status">Open now</span>
-      </a>
-
-      <a class="vault-card live" href="/economics/">
-        <h3 class="vault-name">Economics</h3>
-        <p class="vault-desc">Discussion papers on taxation, pensions, public finance and institutional design, supported by research, evidence and stress testing, alongside submissions to Senedd committees. The system-level companion to Money.</p>
-        <span class="vault-status">Open now</span>
-      </a>
-
-      <a class="vault-card live" href="/money/">
-        <h3 class="vault-name">Money</h3>
-        <p class="vault-desc">Plain-language writing about money and personal finance, for people for whom money is often tight. A new article every Monday.</p>
-        <span class="vault-status">Open now</span>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-<section class="recent">
-  <div class="wrap">
-    <h2 class="section-heading">Latest from the Vaults</h2>
-    <ul class="post-list">
-      {{- range slice "gaming" "politics" "stories" "economics" "money" }}
-      {{- with (where $.Site.RegularPages "Section" .).ByDate.Reverse }}
-      {{- $p := index . 0 }}
-      <li class="post-list-item">
-        <a class="post-list-link" href="{{ $p.RelPermalink }}">
-          <span class="post-list-eyebrow">{{ $p.Section | humanize }}</span>
-          <h3 class="post-list-title">{{ $p.Title }}</h3>
-          {{- if not $p.Date.IsZero }}<p class="post-list-date"><time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "2 January 2006" }}</time></p>{{ end }}
-        </a>
-      </li>
+    <div class="vault-grid vault-grid-front">
+      {{- range $vaults }}
+      {{- $latest := index ((where site.RegularPages "Section" .path).ByDate.Reverse) 0 }}
+      <div class="vault-card live">
+        <h2 class="vault-name"><a class="vault-link" href="/{{ .path }}/">{{ .name }}</a></h2>
+        <p class="vault-desc">{{ .desc }}</p>
+        {{- with $latest }}
+        <p class="vault-latest"><span class="vl-label">Latest</span> <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+        {{- end }}
+      </div>
       {{- end }}
-      {{- end }}
-      <li class="post-list-item">
-        <a class="post-list-link" href="/journals/">
-          <span class="post-list-eyebrow">Journals</span>
-          <h3 class="post-list-title">The journal range</h3>
-          <p class="post-list-date">The first journals are available now</p>
-        </a>
-      </li>
-      <li class="post-list-item">
-        <a class="post-list-link" href="/mythology/math/">
-          <span class="post-list-eyebrow">Mythology</span>
-          <h3 class="post-list-title">Math, God of Truth</h3>
-          <p class="post-list-date">A story from the Mabinogion</p>
-        </a>
-      </li>
-    </ul>
+    </div>
   </div>
 </section>
 {{ end }}

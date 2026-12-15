@@ -450,6 +450,32 @@ hr { border: 0; height: 1px; background: var(--rule); margin: 2.4rem auto; max-w
 .vault-status { font-family: var(--display); font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); }
 .vault-card.live .vault-status { color: var(--gold); }
 
+/* ---- Home: the vaults as the front door ---- */
+.hero-compact { padding-block: 1.8rem 1.4rem; }
+.hero-compact .hero-title { font-size: clamp(1.7rem, 4.5vw, 2.6rem); margin-bottom: 0.3rem; }
+.hero-compact .hero-tagline { margin-bottom: 0; }
+.hero-about { font-style: normal; font-family: var(--display); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; margin-left: 0.6rem; white-space: nowrap; }
+.vaults-front { padding-block: 2rem 3rem; }
+.vault-grid-front { max-width: 68rem; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.vault-grid-front > .vault-card:last-child:nth-child(odd) { grid-column: auto; justify-self: stretch; width: auto; }
+.vault-grid-front .vault-card { position: relative; padding: 1.2rem 1.2rem 1.1rem; display: flex; flex-direction: column; }
+.vault-grid-front .vault-name { font-size: 1.3rem; margin-bottom: 0.35rem; }
+.vault-grid-front .vault-link { color: var(--gold); }
+.vault-grid-front .vault-link::after { content: ""; position: absolute; inset: 0; }
+.vault-grid-front .vault-link:hover { text-decoration: none; }
+.vault-grid-front .vault-desc { font-size: 0.95rem; margin-bottom: 0.8rem; }
+.vault-latest { position: relative; z-index: 1; margin: auto 0 0; padding-top: 0.7rem; border-top: 1px solid var(--rule-soft); font-size: 0.9rem; line-height: 1.4; }
+.vault-latest .vl-label { display: block; font-family: var(--display); font-size: 0.64rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.15rem; }
+@media (max-width: 1000px) { .vault-grid-front { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) {
+  .vault-grid-front { grid-template-columns: 1fr; gap: 0.8rem; }
+  .vaults-front { padding-block: 1.2rem 2rem; }
+  .hero-compact { padding-block: 1rem 0.9rem; }
+  /* The header already carries the name on phones; keep the h1 for screen readers only. */
+  .hero-compact .hero-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .hero-compact .hero-tagline { font-size: 1.05rem; }
+}
+
 /* ---- Post lists ---- */
 .list, .post { padding-block: 3rem; }
 .list-header { text-align: center; margin-bottom: 2.4rem; }

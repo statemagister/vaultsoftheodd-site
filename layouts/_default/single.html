@@ -10,7 +10,7 @@
         <h1 class="post-title">{{ .Title }}</h1>
         {{- with .Params.subtitle }}<p class="post-subtitle">{{ . }}</p>{{- end }}
         {{- $byline := .Params.byline | default .Site.Params.author }}
-        <p class="post-meta">By {{ $byline }}{{ if not .Date.IsZero }} &middot; <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>{{ end }}{{ with .Params.updated }} &middot; <span class="post-updated">Updated <time datetime="{{ (time .).Format "2006-01-02" }}">{{ (time .).Format "2 January 2006" }}</time></span>{{ end }}</p>
+        <p class="post-meta">By {{ $byline }}{{ if not .Date.IsZero }} &middot; <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>{{ end }}{{ with .Params.version }} &middot; Version {{ . }}{{ end }}{{ with .Params.updated }} &middot; <span class="post-updated">Updated <time datetime="{{ (time .).Format "2006-01-02" }}">{{ (time .).Format "2 January 2006" }}</time></span>{{ end }}</p>
         {{ partial "listen.html" . }}
       </header>
 
@@ -18,6 +18,9 @@
       {{- if .Params.pdf }}{{- $dl := "paper" }}{{ if eq .Params.format "submission" }}{{ $dl = "submission" }}{{ else if eq .Params.series "evidence" }}{{ $dl = "note" }}{{ end }}<p class="paper-download"><a class="button" href="{{ .Params.pdf }}" download>Download the {{ $dl }} (PDF)</a>{{ with .Params.annexpdf }} <a class="button ghost" href="{{ . }}" download>Download the evidence annex (PDF)</a>{{ end }}</p>{{- end }}
       {{- with .Params.prereq }}<aside class="read-first">{{ . | markdownify }}</aside>{{- end }}
 
+      {{- if .Params.toc }}
+      <nav class="post-toc" aria-label="Contents"><p class="post-toc-title">Contents</p>{{ .TableOfContents | replaceRE "<nav id=\"TableOfContents\">" "<div>" | replaceRE "</nav>$" "</div>" | safeHTML }}</nav>
+      {{- end }}
       <div class="post-body" data-listen-content>
         {{- if .Params.as_written }}
         {{- /* Approved text that must render character for character as its source
@@ -25,6 +28,9 @@
         {{ partial "as-written.html" .Content | replaceRE "<table>" "<div class=\"table-scroll\"><table>" | replaceRE "</table>" "</table></div>" | safeHTML }}
         {{- else if .Params.straight_quotes }}
         {{ partial "straight-quotes.html" .Content | safeHTML }}
+        {{- else if .Params.wide_tables }}
+        {{- /* Wide tables scroll inside their own box, so the page never scrolls sideways. */}}
+        {{ .Content | replaceRE "<table>" "<div class=\"table-scroll\"><table>" | replaceRE "</table>" "</table></div>" | safeHTML }}
         {{- else }}
         {{ .Content }}
         {{- end }}

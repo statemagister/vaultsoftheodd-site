@@ -23,7 +23,7 @@
   <div class="wrap">
     <div class="vault-grid vault-grid-front">
       {{- range $vaults }}
-      {{- $latest := index ((where site.RegularPages "Section" .path).ByDate.Reverse) 0 }}
+      {{- $latest := index ((where (where site.RegularPages "Section" .path) "Params.listed" "ne" false).ByDate.Reverse) 0 }}
       <div class="vault-card live">
         <h2 class="vault-name"><a class="vault-link" href="/{{ .path }}/">{{ .name }}</a></h2>
         <p class="vault-desc">{{ .desc }}</p>

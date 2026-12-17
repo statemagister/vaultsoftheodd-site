@@ -11,18 +11,21 @@
            papers (joined by their `series` key, sorted by weight) or when it
            carries a `note` that holds its place until the first paper lands.
            Any paper whose series matches no declared section falls into Other. */ -}}
+    {{- /* Pages marked `listed: false` (a corrections register) are reached from
+           their section's links, not listed as entries. */ -}}
+    {{- $all := where $.RegularPagesRecursive "Params.listed" "ne" false }}
     {{- $groups := slice }}
     {{- $keys := slice }}
     {{- range .Params.sections }}
       {{- $keys = $keys | append .key }}
-      {{- $pages := where $.RegularPagesRecursive "Params.series" .key }}
+      {{- $pages := where $all "Params.series" .key }}
       {{- if or $pages .note }}
-        {{- $groups = $groups | append (dict "key" .key "label" .label "intro" .intro "landing" .landing "note" .note "pages" $pages) }}
+        {{- $groups = $groups | append (dict "key" .key "label" .label "intro" .intro "landing" .landing "links" .links "note" .note "pages" $pages) }}
       {{- end }}
     {{- end }}
-    {{- $matched := where $.RegularPagesRecursive "Params.series" "in" $keys }}
-    {{- with ($.RegularPagesRecursive | complement $matched) }}
-      {{- $groups = $groups | append (dict "key" "other" "label" "Other" "intro" "" "landing" "" "note" "" "pages" .) }}
+    {{- $matched := where $all "Params.series" "in" $keys }}
+    {{- with ($all | complement $matched) }}
+      {{- $groups = $groups | append (dict "key" "other" "label" "Other" "intro" "" "landing" "" "links" slice "note" "" "pages" .) }}
     {{- end }}
 
     {{- if gt (len $groups) 1 }}
@@ -52,11 +55,20 @@
         {{- range . }}
         <li>
           <h3 class="rl-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ if eq .Params.format "submission" }} <span class="rl-tag">Written Submission</span>{{ else if eq .Params.format "commentary" }} <span class="rl-tag">Commentary</span>{{ else if eq .Params.series "evidence" }} <span class="rl-tag">Evidence Note</span>{{ else if .Params.pdf }} <span class="rl-tag">Policy Paper</span>{{ end }}</h3>
-          {{- with .Params.subtitle }}<p class="rl-sub">{{ . }}</p>{{ end }}
-          {{- with .Params.summary }}<p class="rl-lede">{{ . }}</p>{{ end }}
+          {{- with (.Params.list_meta | default .Params.subtitle) }}<p class="rl-sub">{{ . }}</p>{{ end }}
+          {{- with (.Params.list_lede | default .Params.summary) }}<p class="rl-lede">{{ . }}</p>{{ end }}
         </li>
         {{- end }}
       </ol>
+      {{- /* Extra links under a section's list (its corrections register, a related
+             article), each shown only once the page it points to is live. */ -}}
+      {{- with $g.links }}
+      <ul class="rl-links">
+        {{- range . }}{{ $l := . }}{{ with site.GetPage $l.path }}
+        <li><a href="{{ .RelPermalink }}">{{ $l.label }}</a></li>
+        {{- end }}{{ end }}
+      </ul>
+      {{- end }}
       {{- else }}
       {{- with $g.note }}<p class="rl-group-note">{{ . }}</p>{{ end }}
       {{- end }}

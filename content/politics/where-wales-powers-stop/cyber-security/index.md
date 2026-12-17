@@ -54,7 +54,7 @@ Wales needn't wait to do its own part, starting with finding and closing every a
 
 ## Why everyone should care
 
-In 2024 an attack on a laboratory company used by London hospitals postponed more than 10,000 appointments and almost 1,700 procedures at two hospital trusts.[^11] If that happened here, Welsh patients would wait and the Welsh Government would have to answer for it.
+In 2024 an attack on a laboratory company used by London hospitals postponed more than 10,000 appointments and about 1,700 procedures at two hospital trusts.[^11] If that happened here, Welsh patients would wait and the Welsh Government would have to answer for it.
 
 Patients should be able to hold a government to account for protecting their health service. That government needs enough authority to do the job. That's true anywhere in the UK.
 

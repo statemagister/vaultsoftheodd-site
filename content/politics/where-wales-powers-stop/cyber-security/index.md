@@ -1,7 +1,7 @@
 ---
 title: "Wales Must Defend Its Public Services. It Doesn't Control All the Powers That Protect Them."
 date: 2026-12-23
-description: "Welsh Ministers answer for the cyber security of hospitals and drinking water. A UK minister will be able to change the rules without a specific duty to consult them."
+description: "Welsh Ministers answer for the cyber security of hospitals and drinking water. A new Bill would let a UK minister change the rules without a specific duty to consult them."
 author: "Drew Griffiths"
 series: "wales-powers"
 weight: 3
@@ -9,7 +9,7 @@ classification: "Structural"
 evidence_reviewed: 2026-12-17
 first_published: 2026-12-23
 position_checked: 2026-12-17
-summary: "Welsh Ministers answer for the cyber security of hospitals and drinking water. A UK minister will be able to change the rules without a specific duty to consult them."
+summary: "One bad password let attackers into a company owned by Wales's councils. Who sets the rules meant to prevent that?"
 ---
 
 Welsh Ministers answer for the cyber security of Wales's hospitals and drinking water. A Bill that has just cleared Parliament would let a UK minister change the rules, with no specific duty to consult them. It also adds a power that the Welsh Government says needed the Senedd's consent. The Senedd hasn't voted on it.

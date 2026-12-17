@@ -22,27 +22,23 @@ A change to a shared fact is checked against every piece that uses it.
 
 None yet.
 
-| Date | Publication | Type | What it said | What it says now | Why |
-|---|---|---|---|---|---|
-| | | | | | |
-
 ## Corrections made while preparing the work
 
-These are listed because they changed a conclusion.
+These are listed because they changed a conclusion. All were made on 15 and 16 December 2026, before anything was published.
 
-| Date | What we first thought | What the evidence shows |
-|---|---|---|
-| 15 December 2026 | Investigated cases were less likely to have a recorded size | The difference was an effect of timing. It disappears when year and type of attack are matched |
-| 15 December 2026 | Delays at the Information Commissioner's Office (ICO) were still growing | Its oldest cases had been cleared, though the total waiting stayed high |
-| 16 December 2026 | No evidence that government considers attacks arriving together | It does consider them. What has not been found is a published test of response capacity |
-| 16 December 2026 | Jaguar Land Rover recovered in five to six weeks | That was the restart. Normal production took ten to eleven weeks |
-| 16 December 2026 | Extra ICO staff showed how quickly it could respond to a surge | Their recruitment had been planned before the surge |
-| 16 December 2026 | Tewkesbury council was attacked, and handled it well | It was a false alarm |
-| 16 December 2026 | UK ministers would be able to change the procedure for the code of practice in the Cyber Security and Resilience Bill | That power was removed in the House of Lords. Wider powers over services regulated by Welsh Ministers remain |
-| 16 December 2026 | All Synnovis services were restored by December 2024 | NHS England says so, but one NHS trust was reported to be still without its pathology systems in April 2026 |
-| 16 December 2026 | 70 completed breach cases name a Welsh NHS body | 88. The first search missed names written with an ampersand, and two smaller bodies |
-| 16 December 2026 | The Welsh Government gave the Senedd committee no justification for the UK minister's new powers | It gave a general one. The committee had asked for a justification of each power |
-| 16 December 2026 | ICO fee income rose by about 63% after inflation between 2019/20 and 2025/26 | About 56%. The first calculation used a projection for 2019/20, not the audited figure |
+| What we first thought | What the evidence shows |
+|---|---|
+| Investigated cases were less likely to have a recorded size | The difference was an effect of timing. It disappears when year and type of attack are matched |
+| Delays at the Information Commissioner's Office (ICO) were still growing | Its oldest cases had been cleared, though the total waiting stayed high |
+| No evidence that government considers attacks arriving together | It does consider them. What has not been found is a published test of response capacity |
+| Jaguar Land Rover recovered in five to six weeks | That was the restart. Normal production took ten to eleven weeks |
+| Extra ICO staff showed how quickly it could respond to a surge | Their recruitment had been planned before the surge |
+| Tewkesbury council was attacked, and handled it well | It was a false alarm |
+| UK ministers would be able to change the procedure for the code of practice in the Cyber Security and Resilience Bill | That power was removed in the House of Lords. Wider powers over services regulated by Welsh Ministers remain |
+| All Synnovis services were restored by December 2024 | NHS England says so, but one NHS trust was reported to be still without its pathology systems in April 2026 |
+| 70 completed breach cases name a Welsh NHS body | 88. The first search missed names written with an ampersand, and two smaller bodies |
+| The Welsh Government gave the Senedd committee no justification for the UK minister's new powers | It gave a general one. The committee had asked for a justification of each power |
+| ICO fee income rose by about 63% after inflation between 2019/20 and 2025/26 | About 56%. The first calculation used a projection for 2019/20, not the audited figure |
 
 ## Open questions that may lead to an update
 

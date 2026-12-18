@@ -11,7 +11,7 @@ wide_tables: true
 toc: true
 ---
 
-*Evidence as at 17 December 2026*
+*Evidence as at 18 December 2026*
 
 On 22 March 2023, an attacker got into the computer network of Capita, the outsourcing company that helps run pensions and public services. Within eight minutes its security systems raised a high-priority alert.
 
@@ -71,13 +71,13 @@ The ICO cut cases more than a year old from 745 to 38 within six months. But the
 
 It's also hard to measure the threat. The ICO's public dataset holds 3,480 distinct records for the quarter in which its performance report counts 6,649.[^24] I've asked why. Until that's answered, claims about rising or falling breach numbers need care.
 
+By September 2026 the ICO had received 3,270 cyber breach reports, just 49 short of the annual record set in 2023.[^25] Comparisons with 2025 remain unresolved. Nor can these figures establish how much AI contributed to the increase.
+
 ## Is Britain ready?
 
-There is good news. Nationally significant incidents handled by the NCSC fell from 204 to 80 in the year to August 2026, although that year ended just before the reported rise in AI-assisted attacks.[^25] That's a separate count from the 200 incidents mentioned earlier, so the two can't be compared. The government has published an action plan with more than 40 commitments and run a major exercise with over 200 specialists.[^26]
+There is good news. Nationally significant incidents handled by the NCSC fell from 204 to 80 in the year to August 2026, although that year ended just before the reported rise in AI-assisted attacks.[^26] That's a separate count from the 200 incidents mentioned earlier, so the two can't be compared. The government has published an action plan with more than 40 commitments and run a major exercise with over 200 specialists.[^27]
 
-The warnings are getting louder too. On 14 December the Prime Minister said we were "potentially months, possibly weeks" from "quite a dangerous incident" involving AI. Downing Street later said he was speaking broadly.[^27] One of the Hugging Face investigators wrote, in a personal capacity, that the incident felt "more than 50% of the way" to AI taking over.[^28] I've found no evidence that any of these incidents came close to a global disaster. They do show that containment failed and that the company responsible was slow to notice.
-
-What I haven't found is a published test of whether Britain could cope with several severe attacks at once. A House of Lords committee has asked for more testing of risks that interact.[^29] That doesn't prove Britain is unprepared, and some assessments may rightly be confidential.
+What I haven't found is a published test of whether Britain could cope with several severe attacks at once. A House of Lords committee has asked for more testing of risks that interact.[^28] That doesn't prove Britain is unprepared, and some assessments may rightly be confidential.
 
 ## What would help
 
@@ -141,12 +141,10 @@ Capita's alarm took eight minutes. What followed depended on people, resources a
 
 [^24]: [ICO Data Security Incident Trends CSV](https://ico.org.uk/media2/iivgw0b0/data-security-incidents-trends-download-q1-2019-to-q3-2026.csv), distinct BI references; comparison with note 22.
 
-[^25]: NCSC [Annual Review 2026](https://www.ncsc.gov.uk/sites/default/files/2026-11/ncsc-annual-review-2026.pdf) and [Annual Review 2025](https://www.ncsc.gov.uk/files/ncsc-annual-review-2025.pdf).
+[^25]: [ICO, 2026 set to be record year for cyber attacks involving personal data, 18 December 2026](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/2026-set-to-be-record-year-for-cyber-attacks-involving-personal-data/).
 
-[^26]: [National Cyber Action Plan](https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html); [NCA exercise report](https://www.nationalcrimeagency.gov.uk/news/cyber-exercise-mimicking-real-life-incident-puts-experts-through-their-paces).
+[^26]: NCSC [Annual Review 2026](https://www.ncsc.gov.uk/sites/default/files/2026-11/ncsc-annual-review-2026.pdf) and [Annual Review 2025](https://www.ncsc.gov.uk/files/ncsc-annual-review-2025.pdf).
 
-[^27]: [ITV News, 14 December 2026](https://www.itv.com/news/2026-12-14/burnham-warns-dangerous-ai-incident-could-be-weeks-away). On the later clarification: [SOFX, citing the BBC and others](https://www.sofx.com/u-k-pm-burnham-warns-g20-of-dangerous-ai-incident-within-weeks-urges-guardrails/).
+[^27]: [National Cyber Action Plan](https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html); [NCA exercise report](https://www.nationalcrimeagency.gov.uk/news/cyber-exercise-mimicking-real-life-incident-puts-experts-through-their-paces).
 
-[^28]: [Ajeya Cotra, The Hugging Face attack surprised me](https://www.planned-obsolescence.org/p/the-hugging-face-attack-surprised), August 2026.
-
-[^29]: [National Risk Register 2026](https://www.gov.uk/government/publications/national-risk-register-2026); Lords National Resilience Committee, *Are we ready?*, [interconnected risks](https://publications.parliament.uk/pa/ld5902/ldselect/ldresilience/79/7906.htm) and [resilience and stress testing](https://publications.parliament.uk/pa/ld5902/ldselect/ldresilience/79/7908.htm).
+[^28]: [National Risk Register 2026](https://www.gov.uk/government/publications/national-risk-register-2026); Lords National Resilience Committee, *Are we ready?*, [interconnected risks](https://publications.parliament.uk/pa/ld5902/ldselect/ldresilience/79/7906.htm) and [resilience and stress testing](https://publications.parliament.uk/pa/ld5902/ldselect/ldresilience/79/7908.htm).

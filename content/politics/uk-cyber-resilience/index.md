@@ -6,7 +6,7 @@ description: "A discussion paper testing whether Britain's institutions are size
 series: "cyber"
 weight: 3
 version: "1.0"
-list_meta: "Research paper · 26 pages · PDF"
+list_meta: "Research paper · 27 pages · PDF"
 list_lede: "The evidence, methods, limits and recommendations."
 wide_tables: true
 ---

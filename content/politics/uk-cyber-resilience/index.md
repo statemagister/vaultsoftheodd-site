@@ -11,7 +11,7 @@ list_lede: "The evidence, methods, limits and recommendations."
 wide_tables: true
 ---
 
-*Discussion paper, 26 pages, on evidence published by 17 December 2026. It has not been independently reviewed.*
+*Discussion paper, 27 pages, on evidence published by 18 December 2026. It has not been independently reviewed.*
 
 **[Download the PDF](griffiths-uk-cyber-resilience-january-2027.pdf)**
 

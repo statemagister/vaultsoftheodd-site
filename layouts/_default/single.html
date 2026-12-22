@@ -55,11 +55,12 @@
     </article>
 
     {{- if .Params.fancontent }}
-    <p class="fan-disclaimer">{{ .Title }} is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. &copy;Wizards of the Coast LLC.</p>
-    {{- /* French pages also carry Wizards' official French notice, word for word from
-           https://company.wizards.com/fr/legal/fancontentpolicy */}}
+    {{- /* One notice per page, in the page's language. French pages use Wizards' official
+           French wording, from https://company.wizards.com/fr/legal/fancontentpolicy */}}
     {{- if hasPrefix (lower (.Params.lang | default "")) "fr" }}
-    <p class="fan-disclaimer" lang="fr">{{ .Title }} est un contenu de fan non officiel autorisé dans le cadre de la Politique des contenus de fans. Ni approuvé, ni promu par Wizards. Certaines parties des matériaux utilisés sont la propriété de Wizards of the Coast. &copy;Wizards of the Coast LLC.</p>
+    <p class="fan-disclaimer">{{ .Title }} est un contenu de fan non officiel autorisé dans le cadre de la Politique des contenus de fans. Ni approuvé, ni promu par Wizards. Certaines parties des matériaux utilisés sont la propriété de Wizards of the Coast. &copy;Wizards of the Coast LLC.</p>
+    {{- else }}
+    <p class="fan-disclaimer">{{ .Title }} is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. &copy;Wizards of the Coast LLC.</p>
     {{- end }}
     {{- end }}
 

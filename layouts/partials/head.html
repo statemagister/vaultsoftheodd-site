@@ -15,6 +15,12 @@
   {{- if .Params.straight_quotes }}{{ $desc = partial "straight-quotes.html" $desc | safeHTML }}{{ end -}}
   <meta name="description" content="{{ $desc | plainify | truncate 200 }}">
   <link rel="canonical" href="{{ .Permalink }}">
+  {{- with .Params.translations }}
+  <link rel="alternate" hreflang="{{ $.Params.lang | default site.LanguageCode }}" href="{{ $.Permalink }}">
+  {{- range . }}{{ $t := . }}{{ with site.GetPage $t.path }}
+  <link rel="alternate" hreflang="{{ $t.lang }}" href="{{ .Permalink }}">
+  {{- end }}{{ end }}
+  {{- end }}
 
   <!-- Open Graph / social sharing -->
   <meta property="og:site_name" content="{{ .Site.Title }}">

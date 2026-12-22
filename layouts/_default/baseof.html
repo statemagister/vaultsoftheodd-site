@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.LanguageCode | default "en-gb" }}">
+<html lang="{{ .Params.lang | default .Site.LanguageCode | default "en-gb" }}">
 {{ partial "head.html" . }}
 {{- /* Per-vault theming: each section gets its own palette via a body class,
        and gaming articles add a per-setting class (set-ravenloft, etc.). */ -}}

@@ -497,6 +497,9 @@ hr { border: 0; height: 1px; background: var(--rule); margin: 2.4rem auto; max-w
 .post-toc ul { margin: 0; padding-left: 1.1rem; }
 .post-toc li { margin: 0.15rem 0; }
 
+/* Link to the same piece in another language, under the byline. */
+.post-translations { text-align: center; font-family: var(--display); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; margin: 0.5rem 0 1rem; }
+
 /* ---- Post lists ---- */
 .list, .post { padding-block: 3rem; }
 .list-header { text-align: center; margin-bottom: 2.4rem; }

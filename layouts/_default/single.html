@@ -56,9 +56,10 @@
 
     {{- if .Params.fancontent }}
     <p class="fan-disclaimer">{{ .Title }} is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. &copy;Wizards of the Coast LLC.</p>
-    {{- /* French pages keep the official English notice above and add a translation. */}}
+    {{- /* French pages also carry Wizards' official French notice, word for word from
+           https://company.wizards.com/fr/legal/fancontentpolicy */}}
     {{- if hasPrefix (lower (.Params.lang | default "")) "fr" }}
-    <p class="fan-disclaimer" lang="fr-CA">{{ .Title }} est un contenu de fan non officiel, permis en vertu de la Politique sur le contenu de fan. Il n’est ni approuvé ni cautionné par Wizards. Certaines parties du matériel utilisé sont la propriété de Wizards of the Coast. &copy;Wizards of the Coast LLC.</p>
+    <p class="fan-disclaimer" lang="fr">{{ .Title }} est un contenu de fan non officiel autorisé dans le cadre de la Politique des contenus de fans. Ni approuvé, ni promu par Wizards. Certaines parties des matériaux utilisés sont la propriété de Wizards of the Coast. &copy;Wizards of the Coast LLC.</p>
     {{- end }}
     {{- end }}
 

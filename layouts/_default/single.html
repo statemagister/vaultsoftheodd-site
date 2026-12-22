@@ -10,7 +10,11 @@
         <h1 class="post-title">{{ .Title }}</h1>
         {{- with .Params.subtitle }}<p class="post-subtitle">{{ . }}</p>{{- end }}
         {{- $byline := .Params.byline | default .Site.Params.author }}
-        <p class="post-meta">By {{ $byline }}{{ if not .Date.IsZero }} &middot; <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>{{ end }}{{ with .Params.version }} &middot; Version {{ . }}{{ end }}{{ with .Params.updated }} &middot; <span class="post-updated">Updated <time datetime="{{ (time .).Format "2006-01-02" }}">{{ (time .).Format "2 January 2006" }}</time></span>{{ end }}</p>
+        {{- /* A page in French (front matter lang: "fr-CA") gets a French byline and date. */}}
+        {{- $fr := hasPrefix (lower (.Params.lang | default "")) "fr" }}
+        {{- $when := .Date.Format "2 January 2006" }}
+        {{- if $fr }}{{ $mois := slice "janvier" "février" "mars" "avril" "mai" "juin" "juillet" "août" "septembre" "octobre" "novembre" "décembre" }}{{ $when = printf "%d %s %d" .Date.Day (index $mois (sub (int .Date.Month) 1)) .Date.Year }}{{ end }}
+        <p class="post-meta">{{ if $fr }}Par{{ else }}By{{ end }} {{ $byline }}{{ if not .Date.IsZero }} &middot; <time datetime="{{ .Date.Format "2006-01-02" }}">{{ $when }}</time>{{ end }}{{ with .Params.version }} &middot; Version {{ . }}{{ end }}{{ with .Params.updated }} &middot; <span class="post-updated">Updated <time datetime="{{ (time .).Format "2006-01-02" }}">{{ (time .).Format "2 January 2006" }}</time></span>{{ end }}</p>
         {{- with .Params.translations }}
         <p class="post-translations">{{ range $i, $t := . }}{{ with site.GetPage $t.path }}{{ if $i }} &middot; {{ end }}<a href="{{ .RelPermalink }}" hreflang="{{ $t.lang }}" lang="{{ $t.lang }}">{{ $t.label }}</a>{{ end }}{{ end }}</p>
         {{- end }}
@@ -52,6 +56,10 @@
 
     {{- if .Params.fancontent }}
     <p class="fan-disclaimer">{{ .Title }} is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. &copy;Wizards of the Coast LLC.</p>
+    {{- /* French pages keep the official English notice above and add a translation. */}}
+    {{- if hasPrefix (lower (.Params.lang | default "")) "fr" }}
+    <p class="fan-disclaimer" lang="fr-CA">{{ .Title }} est un contenu de fan non officiel, permis en vertu de la Politique sur le contenu de fan. Il n’est ni approuvé ni cautionné par Wizards. Certaines parties du matériel utilisé sont la propriété de Wizards of the Coast. &copy;Wizards of the Coast LLC.</p>
+    {{- end }}
     {{- end }}
 
     {{- /* A page in a named series navigates by reading order (weight) instead of

@@ -55,3 +55,16 @@ The UK Government has refused to devolve the Crown Estate in Wales or to prepare
 ### Related reading
 
 [Wales-Westminster Constitutional Development](https://www.vaultsoftheodd.com/politics/wales-westminster-constitutional-development/) sets out the longer case, in section 7, for why control of Wales's marine assets matters. This article documents what has happened since.
+
+---
+
+*Added 24 December 2026*
+
+### What you can do
+
+- **Ask your MP** to press the UK Government to publish the comparison it says supports keeping the Crown Estate in Wales under London's control. When asked in Parliament, it supplied none.
+- **Ask your Members of the Senedd** what the Welsh Government will do next, after the Senedd's vote of 1 December and the expert group's final report. You can [find your MSs](https://senedd.wales/members) or [your MP](https://members.parliament.uk/FindYourMP), or write to both through [WriteToThem](https://www.writetothem.com/).
+- **Read the research.** The [Wales Governance Centre](https://www.cardiff.ac.uk/wales-governance-centre/research) at Cardiff University publishes independent work on devolution and Welsh public finances.
+- **Use the right petition.** Transferring the Crown Estate is a decision for Westminster, so a petition asking for it belongs on [UK Parliament petitions](https://petition.parliament.uk/). A petition asking the Welsh Government to act can go to the [Senedd](https://petitions.senedd.wales/): one with more than 250 signatures is considered by its Petitions Committee, and one with more than 10,000 is considered for a debate, though a debate isn't guaranteed.
+
+*The organisations listed work on this issue. They haven't endorsed this article or its conclusions.*

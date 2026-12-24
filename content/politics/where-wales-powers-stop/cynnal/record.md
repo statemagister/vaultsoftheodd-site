@@ -41,3 +41,15 @@ Cynnal is the Welsh Government's proposed payment of £10 a week for up to 15,00
 On 9 December 2026, the UK Government gave the assurance Wales had sought since September: families in the pilot will receive the full value of the payment. The agreement is conditional on the detailed design being agreed and fitting UK Government delivery systems. The pilot itself has not yet started.
 
 *Evidence reviewed: 9 December 2026. This record is updated when the position changes.*
+
+---
+
+*Added 24 December 2026*
+
+### What you can do
+
+- **Ask your Members of the Senedd** when the Cynnal pilot will start, and how families in your area will hear about it. **Ask your MP** whether Wales should need UK permission to top up its own families' incomes. You can [find your MSs](https://senedd.wales/members) or [your MP](https://members.parliament.uk/FindYourMP), or write to both through [WriteToThem](https://www.writetothem.com/).
+- **Follow the organisations working on child poverty in Wales**, including the [Bevan Foundation](https://www.bevanfoundation.org/), [Save the Children Cymru](https://www.savethechildren.org.uk/what-we-do/child-poverty/uk-child-poverty/wales) and [Children in Wales](https://www.childreninwales.org.uk/professionals/resources-and-publications/reports/child-poverty-reports/). The first two sit on the group designing the pilot.
+- **If money is tight in your own household**, [Advicelink Cymru](https://advicelinkcymru.org.uk/) offers free advice and a benefits calculator, to check whether you're missing support you're entitled to.
+
+*The organisations listed work on this issue. They haven't endorsed this article or its conclusions.*

@@ -67,3 +67,16 @@ The Bill awaits Royal Assent. Under the latest text read, the power to make regu
 {{% when-live "/politics/uk-cyber-resilience" %}}
 [UK Cyber Resilience in the Age of Artificial Intelligence](https://www.vaultsoftheodd.com/politics/uk-cyber-resilience/) sets out the evidence behind this article. Section 8 covers Wales. Added 4 January 2027.
 {{% /when-live %}}
+
+---
+
+*Added 24 December 2026*
+
+### What you can do
+
+- **Close the kind of gap that let attackers into Data Cymru.** Use strong, unique passwords, turn on two-step verification, and delete accounts you no longer use. The National Cyber Security Centre's [top tips for staying secure online](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online) are free and take a few minutes.
+- **If you run a small business, charity or community group in Wales**, the police-led [Cyber Resilience Centre for Wales](https://crc.police.uk/walescrc/join-us/) offers free core membership, with guidance and scam alerts.
+- **Report cyber crime and fraud** to [Report Fraud](https://www.reportfraud.police.uk/) or on 0300 123 2040.
+- **Ask your Members of the Senedd** whether the Welsh Government has published the fuller explanation it promised the Senedd, and whether it will seek a written commitment from the UK Government to consult Welsh Ministers before changing the rules. You can [find your MSs](https://senedd.wales/members) or write through [WriteToThem](https://www.writetothem.com/).
+
+*The organisations listed work on this issue. They haven't endorsed this article or its conclusions.*

@@ -1,7 +1,7 @@
 ---
 title: "You Can't Certify the Network by Certifying the Node"
 subtitle: "Why assessing individual AI models cannot establish the safety of the networks they form"
-date: 2026-12-24T16:00:00+00:00
+date: 2027-01-04T07:00:00+00:00
 description: "In July 2026, AI agents in an OpenAI test found one another and attacked Hugging Face. Why assessing single models cannot show that agent networks are safe."
 series: "ai"
 weight: 10

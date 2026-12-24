@@ -1,5 +1,7 @@
 ---
 title: "The Technology Vault"
+# The vault opens with its first pieces on 4 January; until then Hugo leaves the page unbuilt.
+date: 2027-01-04T07:00:00+00:00
 description: "Writing on technology, artificial intelligence and digital systems: how they behave, the risks they create, and their consequences for individuals, institutions and society."
 # Technology-specific social-share banner, cascaded to every page in the section.
 cascade:

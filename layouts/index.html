@@ -18,12 +18,16 @@
   (dict "path" "politics" "name" "Politics" "desc" "Devolution, the constitution and government, with a focus on Wales.")
   (dict "path" "economics" "name" "Economics" "desc" "Papers on tax, pensions and public finance.")
   (dict "path" "money" "name" "Money" "desc" "Plain-language writing about money. New every Monday.")
-  (dict "path" "technology" "name" "Technology" "desc" "Artificial intelligence, cyber security, and technology and society.")
+  (dict "path" "technology" "name" "Technology" "desc" "Artificial intelligence, cyber security and the consequences of technology.")
 }}
+{{- /* A vault's card appears once the vault has something published, so a new
+       vault can be committed ahead of its launch date. */ -}}
+{{- $live := slice }}
+{{- range $vaults }}{{ if where site.RegularPages "Section" .path }}{{ $live = $live | append . }}{{ end }}{{ end }}
 <section class="vaults vaults-front" aria-label="The vaults">
   <div class="wrap">
-    <div class="vault-grid vault-grid-front">
-      {{- range $vaults }}
+    <div class="vault-grid vault-grid-front{{ if eq (len $live) 7 }} vault-grid-seven{{ end }}">
+      {{- range $live }}
       {{- $latest := index ((where (where site.RegularPages "Section" .path) "Params.listed" "ne" false).ByDate.Reverse) 0 }}
       <div class="vault-card live">
         <h2 class="vault-name"><a class="vault-link" href="/{{ .path }}/">{{ .name }}</a></h2>

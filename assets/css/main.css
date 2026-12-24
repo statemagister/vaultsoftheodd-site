@@ -432,12 +432,12 @@ body.theme-technology {
    ink, so no single vault's palette claims the front door; each vault card
    carries its own vault's colour instead (see .vault-card[data-vault]). ---- */
 body.theme-home {
-  --bg: #f3f3f1;
-  --bg-alt: #e9eae7;
+  --bg: #e7e8e4;
+  --bg-alt: #dddfda;
   --bg-card: #ffffff;
   --text-primary: #1d2026;
   --text-body: #2b2f36;
-  --text-muted: #646a73;
+  --text-muted: #5b616a;
   --gold: #3b4a5c;
   --gold-bright: #26323f;
   --rule: rgba(59, 74, 92, 0.28);
@@ -594,7 +594,10 @@ hr { border: 0; height: 1px; background: var(--rule); margin: 2.4rem auto; max-w
 .vault-grid-front { max-width: 60rem; }
 .vault-grid-seven { max-width: 66rem; }
 .vault-grid-seven + .journals-strip { max-width: 66rem; }
+/* Seven vaults: both rows run the full width, four narrower cards above and three
+   wider ones below, so the edges line up and the odd number doesn't show. */
 .vault-grid-seven > .vault-card { flex-basis: calc((100% - 3rem) / 4); }
+.vault-grid-seven > .vault-card:nth-child(n+5) { flex-basis: calc((100% - 2rem) / 3); }
 .vault-grid-front > .vault-card:last-child:nth-child(odd) { grid-column: auto; justify-self: stretch; width: auto; }
 .vault-grid-front .vault-card { position: relative; padding: 1.2rem 1.2rem 1.1rem; display: flex; flex-direction: column; }
 .vault-grid-front .vault-name { font-size: 1.3rem; margin-bottom: 0.35rem; }
@@ -615,10 +618,10 @@ hr { border: 0; height: 1px; background: var(--rule); margin: 2.4rem auto; max-w
   .journals-strip .js-name { flex: 1; }
   .journals-strip .js-desc { order: 3; flex-basis: 100%; text-align: left; }
 }
-@media (max-width: 1000px) { .vault-grid-front > .vault-card, .vault-grid-seven > .vault-card { flex-basis: calc((100% - 1rem) / 2); } }
+@media (max-width: 1000px) { .vault-grid-front > .vault-card, .vault-grid-seven > .vault-card, .vault-grid-seven > .vault-card:nth-child(n+5) { flex-basis: calc((100% - 1rem) / 2); } .vault-grid-seven > .vault-card:nth-child(7) { flex-basis: 100%; } }
 @media (max-width: 560px) {
   .vault-grid-front { gap: 0.8rem; }
-  .vault-grid-front > .vault-card { flex-basis: 100%; }
+  .vault-grid-front > .vault-card, .vault-grid-seven > .vault-card, .vault-grid-seven > .vault-card:nth-child(n+5) { flex-basis: 100%; }
   .vaults-front { padding-block: 1.2rem 2rem; }
   .hero-compact { padding-block: 1rem 0.9rem; }
   /* The header already carries the name on phones; keep the h1 for screen readers only. */

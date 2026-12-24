@@ -428,6 +428,22 @@ body.theme-technology {
   --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 }
 
+/* ---- Home: a neutral gateway rather than a vault of its own. Cool stone and
+   ink, so no single vault's palette claims the front door; each vault card
+   carries its own vault's colour instead (see .vault-card[data-vault]). ---- */
+body.theme-home {
+  --bg: #f3f3f1;
+  --bg-alt: #e9eae7;
+  --bg-card: #ffffff;
+  --text-primary: #1d2026;
+  --text-body: #2b2f36;
+  --text-muted: #646a73;
+  --gold: #3b4a5c;
+  --gold-bright: #26323f;
+  --rule: rgba(59, 74, 92, 0.28);
+  --rule-soft: rgba(29, 32, 38, 0.12);
+}
+
 /* ---- Manual dark/light override (header toggle). Default is the per-vault
    theme; these only apply when the visitor opts in, and win on specificity. ---- */
 html[data-force="dark"] body {
@@ -1243,3 +1259,19 @@ body.theme-technology .reading-list > li::before { font-family: var(--mono); col
 body.theme-technology .reading-list .rl-title { font-family: var(--display); font-weight: 600; }
 body.theme-technology .post-toc { border-radius: 2px; background: rgba(17,26,39,0.85); }
 body.theme-technology .post-body .footnotes::before { font-family: var(--display); }
+
+/* Home: each vault card wears its vault's own accent, as a top edge and in its name. */
+.vault-card[data-vault="gaming"] { --vault-accent: #a8612f; }
+.vault-card[data-vault="stories"] { --vault-accent: #6c7c2b; }
+.vault-card[data-vault="mythology"] { --vault-accent: #4f6a22; }
+.vault-card[data-vault="politics"] { --vault-accent: #34607f; }
+.vault-card[data-vault="economics"] { --vault-accent: #266a5d; }
+.vault-card[data-vault="money"] { --vault-accent: #2f6b53; }
+.vault-card[data-vault="technology"] { --vault-accent: #17788f; }
+body.theme-home .vault-grid-front .vault-card { border-top: 3px solid var(--vault-accent, var(--gold)); }
+body.theme-home .vault-grid-front .vault-card:hover { border-color: var(--vault-accent, var(--gold)); }
+body.theme-home .vault-grid-front .vault-link,
+body.theme-home .vault-grid-front .vault-latest a { color: var(--vault-accent, var(--gold)); }
+html[data-force] body.theme-home .vault-grid-front .vault-card { border-top-color: var(--gold); }
+html[data-force] body.theme-home .vault-grid-front .vault-link,
+html[data-force] body.theme-home .vault-grid-front .vault-latest a { color: var(--gold); }

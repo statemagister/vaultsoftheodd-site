@@ -29,7 +29,7 @@
     <div class="vault-grid vault-grid-front{{ if eq (len $live) 7 }} vault-grid-seven{{ end }}">
       {{- range $live }}
       {{- $latest := index ((where (where site.RegularPages "Section" .path) "Params.listed" "ne" false).ByDate.Reverse) 0 }}
-      <div class="vault-card live">
+      <div class="vault-card live" data-vault="{{ .path }}">
         <h2 class="vault-name"><a class="vault-link" href="/{{ .path }}/">{{ .name }}</a></h2>
         <p class="vault-desc">{{ .desc }}</p>
         {{- with $latest }}

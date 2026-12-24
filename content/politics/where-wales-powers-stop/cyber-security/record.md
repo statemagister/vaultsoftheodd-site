@@ -75,7 +75,7 @@ The Bill awaits Royal Assent. Under the latest text read, the power to make regu
 ### What you can do
 
 - **Close the kind of gap that let attackers into Data Cymru.** Use strong, unique passwords, turn on two-step verification, and delete accounts you no longer use. The National Cyber Security Centre's [top tips for staying secure online](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online) are free and take a few minutes.
-- **If you run a small business, charity or community group in Wales**, the police-led [Cyber Resilience Centre for Wales](https://crc.police.uk/walescrc/join-us/) offers free core membership, with guidance and scam alerts.
+- **If you run a small business, charity or community group in Wales**, you can [sign up free](https://crc.police.uk/walescrc/join-us/) to the police-led Cyber Resilience Centre for Wales for guidance and scam alerts.
 - **Report cyber crime and fraud** to [Report Fraud](https://www.reportfraud.police.uk/) or on 0300 123 2040.
 - **Ask your Members of the Senedd** whether the Welsh Government has published the fuller explanation it promised the Senedd, and whether it will seek a written commitment from the UK Government to consult Welsh Ministers before changing the rules. You can [find your MSs](https://senedd.wales/members) or write through [WriteToThem](https://www.writetothem.com/).
 

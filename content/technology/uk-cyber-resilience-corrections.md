@@ -1,7 +1,9 @@
 ---
 title: "Register of corrections and updates"
 date: 2027-01-04T07:00:00+00:00
-url: "/politics/uk-cyber-resilience/corrections/"
+url: "/technology/uk-cyber-resilience/corrections/"
+# The paper's PDF prints the old Politics address, so it must keep working.
+aliases: ["/politics/uk-cyber-resilience/corrections/"]
 description: "Corrections and updates to the UK cyber resilience articles and paper."
 listed: false
 wide_tables: true

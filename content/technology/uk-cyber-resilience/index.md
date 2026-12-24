@@ -9,6 +9,7 @@ version: "1.0"
 list_meta: "Research paper · 27 pages · PDF"
 list_lede: "The evidence, methods, limits and recommendations."
 wide_tables: true
+aliases: ["/politics/uk-cyber-resilience/"]
 ---
 
 *Discussion paper, 27 pages, on evidence published by 18 December 2026. It has not been independently reviewed.*
@@ -55,12 +56,12 @@ The paper uses public documents only, and classified planning may answer some of
 
 ## Corrections and updates
 
-Anything found to be wrong, and anything new that changes the picture, is recorded in the [register of corrections and updates](https://www.vaultsoftheodd.com/politics/uk-cyber-resilience/corrections/).
+Anything found to be wrong, and anything new that changes the picture, is recorded in the [register of corrections and updates](https://www.vaultsoftheodd.com/technology/uk-cyber-resilience/corrections/).
 
 ## Related reading
 
-[AI Is Changing Cybercrime. Can Britain Manage the Consequences?](https://www.vaultsoftheodd.com/politics/ai-changing-cybercrime/) is the short article.
+[AI Is Changing Cybercrime. Can Britain Manage the Consequences?](https://www.vaultsoftheodd.com/technology/ai-changing-cybercrime/) is the short article.
 
-[When AI Becomes the Attacker. Is Britain Ready?](https://www.vaultsoftheodd.com/politics/when-ai-becomes-the-attacker/) is the extended article.
+[When AI Becomes the Attacker. Is Britain Ready?](https://www.vaultsoftheodd.com/technology/when-ai-becomes-the-attacker/) is the extended article.
 
 [Wales Must Defend Its Public Services. It Doesn't Control All the Powers That Protect Them.](https://www.vaultsoftheodd.com/politics/where-wales-powers-stop/cyber-security/) looks at who holds the powers in Wales.

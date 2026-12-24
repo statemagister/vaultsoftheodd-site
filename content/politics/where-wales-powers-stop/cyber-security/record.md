@@ -68,8 +68,8 @@ The Bill awaits Royal Assent. Under the latest text read, the power to make regu
 
 [Comparative Fiscal Capacity](https://www.vaultsoftheodd.com/politics/comparative-fiscal-capacity/) shows how decisions reserved to Westminster can still become costs for Wales.
 
-{{% when-live "/politics/uk-cyber-resilience" %}}
-[UK Cyber Resilience in the Age of Artificial Intelligence](https://www.vaultsoftheodd.com/politics/uk-cyber-resilience/) sets out the evidence behind this article. Section 8 covers Wales. Added 4 January 2027.
+{{% when-live "/technology/uk-cyber-resilience" %}}
+[UK Cyber Resilience in the Age of Artificial Intelligence](https://www.vaultsoftheodd.com/technology/uk-cyber-resilience/) sets out the evidence behind this article. Section 8 covers Wales. Added 4 January 2027.
 {{% /when-live %}}
 
 ---

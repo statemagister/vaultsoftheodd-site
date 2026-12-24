@@ -8,6 +8,7 @@ weight: 1
 list_meta: "Article · 3 minute read"
 list_lede: "Attackers, defenders and regulators are working to different clocks."
 wide_tables: true
+aliases: ["/politics/ai-changing-cybercrime/"]
 ---
 
 *Evidence as at 17 December 2026*
@@ -56,7 +57,7 @@ The question is whether Britain's institutions can adapt at the same pace.
 
 ## Further reading
 
-[Read the extended article](https://www.vaultsoftheodd.com/politics/when-ai-becomes-the-attacker/), which examines what happens when AI itself becomes the attacker, the effectiveness of existing safeguards and Britain's capacity to respond.
+[Read the extended article](https://www.vaultsoftheodd.com/technology/when-ai-becomes-the-attacker/), which examines what happens when AI itself becomes the attacker, the effectiveness of existing safeguards and Britain's capacity to respond.
 
 ---
 

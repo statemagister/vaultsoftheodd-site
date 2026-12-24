@@ -3,7 +3,7 @@
        Scoped to politics single pages; built as a dict and jsonify'd. safeJS
        stops html/template re-escaping the JSON inside the <script>. No prose is
        touched — this is metadata only. */ -}}
-{{- if and .IsPage (eq .Section "politics") -}}
+{{- if and .IsPage (in (slice "politics" "technology") .Section) -}}
   {{- $desc := or .Description .Summary .Site.Params.description -}}
   {{- if .Params.straight_quotes }}{{ $desc = partial "straight-quotes.html" $desc | safeHTML }}{{ end -}}
   {{- $desc = $desc | plainify | truncate 200 -}}

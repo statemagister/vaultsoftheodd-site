@@ -27,6 +27,7 @@
 {{- if eq $sec "stories" }}{{ $themeFile = "giscus/vaults-stories.css" }}{{ end }}
 {{- if eq $sec "mythology" }}{{ $themeFile = "giscus/vaults-mythology.css" }}{{ end }}
 {{- if eq $sec "politics" }}{{ $themeFile = "giscus/vaults-politics.css" }}{{ end }}
+{{- if eq $sec "technology" }}{{ $themeFile = "giscus/vaults-technology.css" }}{{ $dark = true }}{{ end }}
 <section class="comments" id="comments" data-giscus-theme="{{ $themeFile }}">
   <h2 class="comments-title">Comments</h2>
   <script src="https://giscus.app/client.js"

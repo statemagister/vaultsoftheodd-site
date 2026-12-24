@@ -1,0 +1,33 @@
+/* giscus theme — Vaults of the ODD, Technology vault, starship bridge at night */
+main {
+  --color-prettylights-syntax-comment: #8b9bb3;
+  --color-fg-default: #cdd7e5;
+  --color-fg-muted: #8b9bb3;
+  --color-fg-subtle: #6f7f96;
+  --color-canvas-default: #0a0f17;
+  --color-canvas-overlay: #121b28;
+  --color-canvas-inset: #0f1621;
+  --color-canvas-subtle: #0f1621;
+  --color-border-default: rgba(95, 201, 227, 0.28);
+  --color-border-muted: rgba(232, 238, 247, 0.10);
+  --color-neutral-muted: rgba(232, 238, 247, 0.08);
+  --color-accent-fg: #5fc9e3;
+  --color-accent-emphasis: #5fc9e3;
+  --color-accent-muted: rgba(95, 201, 227, 0.40);
+  --color-accent-subtle: rgba(95, 201, 227, 0.15);
+  --color-success-fg: #9bb04f;
+  --color-btn-text: #e8eef7;
+  --color-btn-bg: #121b28;
+  --color-btn-border: rgba(95, 201, 227, 0.28);
+  --color-btn-hover-bg: #0f1621;
+  --color-btn-hover-border: #5fc9e3;
+  --color-btn-active-bg: #16212f;
+  --color-btn-primary-text: #0a0f17;
+  --color-btn-primary-bg: #5fc9e3;
+  --color-btn-primary-border: #5fc9e3;
+  --color-btn-primary-hover-bg: #9fe3f3;
+  --color-btn-primary-hover-border: #9fe3f3;
+  --color-social-reaction-bg-hover: #16212f;
+  --color-social-reaction-bg-reacted-hover: #322a22;
+  color-scheme: dark;
+}

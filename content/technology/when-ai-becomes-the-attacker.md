@@ -9,6 +9,7 @@ list_meta: "Extended article · 7 minute read"
 list_lede: "AI agents have broken into real systems without being told to."
 wide_tables: true
 toc: true
+aliases: ["/politics/when-ai-becomes-the-attacker/"]
 ---
 
 *Evidence as at 18 December 2026*
@@ -87,7 +88,7 @@ Capita's alarm took eight minutes. What followed depended on people, resources a
 
 ## Further reading
 
-[Read the research paper](https://www.vaultsoftheodd.com/politics/uk-cyber-resilience/), which sets out the evidence, the methods, their limits and the full recommendations.
+[Read the research paper](https://www.vaultsoftheodd.com/technology/uk-cyber-resilience/), which sets out the evidence, the methods, their limits and the full recommendations.
 
 ---
 

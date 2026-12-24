@@ -128,7 +128,7 @@
       {{- end }}
 
       {{- /* No tip jar on the Politics papers — it reads oddly against serious analytical work. */ -}}
-      {{- if and (ne .Section "politics") (ne .Section "economics") }}{{- with .Site.Params.buymeacoffee }}
+      {{- if not (in (slice "politics" "economics" "technology") .Section) }}{{- with .Site.Params.buymeacoffee }}
       <section class="aside-block">
         <h2 class="aside-title">Support</h2>
         <a class="coffee" href="{{ . }}" rel="noopener" target="_blank"><span class="cup">&#9749;</span> Buy me a coffee</a>
@@ -150,7 +150,7 @@
              that looks like it works while pointing at the wrong thing. The
              archive still reports the day truthfully, because the gateway sits
              at that date and carries the whole sequence. */ -}}
-      {{- $siblings := partial "vault-listed.html" (where .Site.RegularPages "Section" .Section) }}
+      {{- $siblings := partial "vault-listed.html" (where (where .Site.RegularPages "Section" .Section) "Params.listed" "ne" false) }}
       {{- /* Detect whether this vault's pages are dated. Some vaults (e.g. Mythology)
              are ordered by depth, not chronology; grouping those by date would collapse
              every undated page into "January 0001". */ -}}

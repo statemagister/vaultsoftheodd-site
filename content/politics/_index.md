@@ -26,14 +26,6 @@ sections:
     label: "Where Wales's Powers Stop"
     intro: "Each article in this series takes one problem affecting people in Wales and traces it to the decision behind it. Some of those decisions are made in Westminster. Some are made in Cardiff. The point is to show which government had the power to act, what it did with it, and what could be different."
     landing: /politics/where-wales-powers-stop/
-  - key: cyber
-    label: "UK Cyber Resilience"
-    intro: "Can Britain cope with faster cyber attacks? Start with the short article, read on for the fuller story, or go straight to the evidence."
-    links:
-      - path: /politics/uk-cyber-resilience-corrections
-        label: "Corrections and updates"
-      - path: /politics/where-wales-powers-stop/cyber-security
-        label: "Related: Wales Must Defend Its Public Services"
 ---
 
 Writing on politics, devolution, independence, constitutional development and the workings of government, with a focus on Wales. Examining where power rests, how it’s exercised, and what that means for the people of Wales.

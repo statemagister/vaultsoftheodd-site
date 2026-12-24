@@ -31,5 +31,5 @@ sections:
 Writing on politics, devolution, independence, constitutional development and the workings of government, with a focus on Wales. Examining where power rests, how it’s exercised, and what that means for the people of Wales.
 
 {{% when-live "/technology/uk-cyber-resilience" %}}
-For cyber security, including the UK cyber resilience series, see the [Technology vault](/technology/).
+For writing on artificial intelligence and cyber security, including the UK Cyber Resilience series, see the [Technology vault](/technology/).
 {{% /when-live %}}

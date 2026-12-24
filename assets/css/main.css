@@ -428,20 +428,21 @@ body.theme-technology {
   --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 }
 
-/* ---- Home: a neutral gateway rather than a vault of its own. Cool stone and
-   ink, so no single vault's palette claims the front door; each vault card
-   carries its own vault's colour instead (see .vault-card[data-vault]). ---- */
+/* ---- Home: the front door, a night sky. Deep blue with a faint band of the
+   Milky Way and dim stars, so no single vault's palette claims it; the vault
+   cards are soft off-white and each wears its own vault's colour (see
+   .vault-card[data-vault]). ---- */
 body.theme-home {
-  --bg: #e7e8e4;
-  --bg-alt: #dddfda;
-  --bg-card: #ffffff;
-  --text-primary: #1d2026;
-  --text-body: #2b2f36;
-  --text-muted: #5b616a;
-  --gold: #3b4a5c;
-  --gold-bright: #26323f;
-  --rule: rgba(59, 74, 92, 0.28);
-  --rule-soft: rgba(29, 32, 38, 0.12);
+  --bg: #0e1526;
+  --bg-alt: #141c30;
+  --bg-card: #e9ebef;
+  --text-primary: #eef1f6;
+  --text-body: #d3d9e3;
+  --text-muted: #a6b0c0;
+  --gold: #c8d2e0;
+  --gold-bright: #e6ebf2;
+  --rule: rgba(200, 210, 224, 0.28);
+  --rule-soft: rgba(238, 241, 246, 0.12);
 }
 
 /* ---- Manual dark/light override (header toggle). Default is the per-vault
@@ -1263,14 +1264,47 @@ body.theme-technology .reading-list .rl-title { font-family: var(--display); fon
 body.theme-technology .post-toc { border-radius: 2px; background: rgba(17,26,39,0.85); }
 body.theme-technology .post-body .footnotes::before { font-family: var(--display); }
 
+/* Home: the night sky. A soft diagonal band of light for the Milky Way, and
+   dim stars at three scales so the pattern doesn't visibly repeat. Off when a
+   reader forces the light or dark theme. */
+html:not([data-force]) body.theme-home {
+  background-color: #0e1526;
+  background-image:
+    radial-gradient(1px 1px at 8% 12%, rgba(255,255,255,0.32) 50%, transparent 51%),
+    radial-gradient(1px 1px at 27% 61%, rgba(255,255,255,0.22) 50%, transparent 51%),
+    radial-gradient(1.2px 1.2px at 46% 23%, rgba(220,230,255,0.28) 50%, transparent 51%),
+    radial-gradient(1px 1px at 63% 77%, rgba(255,255,255,0.20) 50%, transparent 51%),
+    radial-gradient(1px 1px at 81% 38%, rgba(255,255,255,0.26) 50%, transparent 51%),
+    radial-gradient(1px 1px at 93% 88%, rgba(255,255,255,0.18) 50%, transparent 51%),
+    radial-gradient(1px 1px at 15% 84%, rgba(255,255,255,0.16) 50%, transparent 51%),
+    radial-gradient(1px 1px at 52% 49%, rgba(255,255,255,0.14) 50%, transparent 51%),
+    radial-gradient(1px 1px at 72% 14%, rgba(255,255,255,0.16) 50%, transparent 51%),
+    radial-gradient(1px 1px at 36% 33%, rgba(255,255,255,0.12) 50%, transparent 51%),
+    linear-gradient(118deg, transparent 22%, rgba(120,145,200,0.05) 38%, rgba(165,185,230,0.09) 47%, rgba(190,205,240,0.11) 50%, rgba(165,185,230,0.09) 53%, rgba(120,145,200,0.05) 62%, transparent 78%),
+    radial-gradient(ellipse at 70% 0%, #17213a 0%, #0e1526 60%);
+  background-size: 310px 310px, 310px 310px, 310px 310px, 310px 310px, 310px 310px, 310px 310px, 530px 530px, 530px 530px, 170px 170px, 170px 170px, 100% 100%, 100% 100%;
+  background-attachment: fixed;
+}
+/* The cards and the Journals strip are soft off-white panels with dark text. */
+html:not([data-force]) body.theme-home .vault-card,
+html:not([data-force]) body.theme-home .journals-strip {
+  --text-primary: #1d2026;
+  --text-body: #2b2f36;
+  --text-muted: #535962;
+  --rule-soft: rgba(29, 32, 38, 0.12);
+  --gold: #3b4a5c;
+  border-color: transparent;
+}
+html:not([data-force]) body.theme-home .vault-grid-front .vault-card { border-top-color: var(--vault-accent, var(--gold)); }
+
 /* Home: each vault card wears its vault's own accent, as a top edge and in its name. */
-.vault-card[data-vault="gaming"] { --vault-accent: #a8612f; }
-.vault-card[data-vault="stories"] { --vault-accent: #6c7c2b; }
+.vault-card[data-vault="gaming"] { --vault-accent: #95542a; }
+.vault-card[data-vault="stories"] { --vault-accent: #5c6b22; }
 .vault-card[data-vault="mythology"] { --vault-accent: #4f6a22; }
 .vault-card[data-vault="politics"] { --vault-accent: #34607f; }
 .vault-card[data-vault="economics"] { --vault-accent: #266a5d; }
 .vault-card[data-vault="money"] { --vault-accent: #2f6b53; }
-.vault-card[data-vault="technology"] { --vault-accent: #17788f; }
+.vault-card[data-vault="technology"] { --vault-accent: #136c80; }
 body.theme-home .vault-grid-front .vault-card { border-top: 3px solid var(--vault-accent, var(--gold)); }
 body.theme-home .vault-grid-front .vault-card:hover { border-color: var(--vault-accent, var(--gold)); }
 body.theme-home .vault-grid-front .vault-link,

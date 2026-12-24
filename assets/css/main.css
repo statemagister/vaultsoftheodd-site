@@ -431,8 +431,9 @@ body.theme-technology {
 /* ---- Home: the front door, a night sky. Deep blue with a faint band of the
    Milky Way and dim stars, so no single vault's palette claims it; the vault
    cards are soft off-white and each wears its own vault's colour (see
-   .vault-card[data-vault]). ---- */
-body.theme-home {
+   .vault-card[data-vault]). The same night sky is the default for every page
+   without a vault scheme of its own: About, Contact, Privacy, Journals, 404. ---- */
+body.theme-home, body.theme-page, body.theme-journals {
   --bg: #0e1526;
   --bg-alt: #141c30;
   --bg-card: #e9ebef;
@@ -1267,7 +1268,9 @@ body.theme-technology .post-body .footnotes::before { font-family: var(--display
 /* Home: the night sky. A soft diagonal band of light for the Milky Way, and
    dim stars at three scales so the pattern doesn't visibly repeat. Off when a
    reader forces the light or dark theme. */
-html:not([data-force]) body.theme-home {
+html:not([data-force]) body.theme-home,
+html:not([data-force]) body.theme-page,
+html:not([data-force]) body.theme-journals {
   background-color: #0e1526;
   background-image:
     radial-gradient(1px 1px at 8% 12%, rgba(255,255,255,0.32) 50%, transparent 51%),
@@ -1287,7 +1290,8 @@ html:not([data-force]) body.theme-home {
 }
 /* The cards and the Journals strip are soft off-white panels with dark text. */
 html:not([data-force]) body.theme-home .vault-card,
-html:not([data-force]) body.theme-home .journals-strip {
+html:not([data-force]) body.theme-home .journals-strip,
+html:not([data-force]) body.theme-journals .product-card {
   --text-primary: #1d2026;
   --text-body: #2b2f36;
   --text-muted: #535962;

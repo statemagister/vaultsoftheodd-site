@@ -246,7 +246,7 @@ body.theme-gaming {
 /* Greyhawk: the old site's heraldic parchment theme — light parchment,
    deep-blue titles, crimson links and labels, gold rules. A deliberate light
    counterpoint to Ravenloft's dark gothic. */
-body.theme-gaming.set-greyhawk {
+html:not([data-force]) body.theme-gaming.set-greyhawk {
   --bg: #ecdfb6;            /* aged gold parchment — distinctly warmer than the cream default */
   --bg-alt: #e3d29e;
   --bg-card: #f6efce;
@@ -258,28 +258,28 @@ body.theme-gaming.set-greyhawk {
   --rule: rgba(147, 107, 21, 0.48);
   --rule-soft: rgba(33, 26, 16, 0.14);
 }
-body.theme-gaming.set-greyhawk .post-title,
-body.theme-gaming.set-greyhawk .list-title { color: #142748; }
-body.theme-gaming.set-greyhawk .post-subtitle,
-body.theme-gaming.set-greyhawk .post-setting,
-body.theme-gaming.set-greyhawk .post-body h2,
-body.theme-gaming.set-greyhawk .post-body h3 { color: #1e3a6f; }
-body.theme-gaming.set-greyhawk .post-body a { color: #8b1d2b; text-decoration-color: #a88333; }
-body.theme-gaming.set-greyhawk .post-body a:hover { color: #1e3a6f; }
-body.theme-gaming.set-greyhawk .post-body strong,
-body.theme-gaming.set-greyhawk .cat-label { color: #8b1d2b; }
+html:not([data-force]) body.theme-gaming.set-greyhawk .post-title,
+html:not([data-force]) body.theme-gaming.set-greyhawk .list-title { color: #142748; }
+html:not([data-force]) body.theme-gaming.set-greyhawk .post-subtitle,
+html:not([data-force]) body.theme-gaming.set-greyhawk .post-setting,
+html:not([data-force]) body.theme-gaming.set-greyhawk .post-body h2,
+html:not([data-force]) body.theme-gaming.set-greyhawk .post-body h3 { color: #1e3a6f; }
+html:not([data-force]) body.theme-gaming.set-greyhawk .post-body a { color: #8b1d2b; text-decoration-color: #a88333; }
+html:not([data-force]) body.theme-gaming.set-greyhawk .post-body a:hover { color: #1e3a6f; }
+html:not([data-force]) body.theme-gaming.set-greyhawk .post-body strong,
+html:not([data-force]) body.theme-gaming.set-greyhawk .cat-label { color: #8b1d2b; }
 /* Greyhawk flourishes from the old theme: parchment grain, illuminated
    drop cap, and a heraldic-lozenge section divider. */
-body.theme-gaming.set-greyhawk { background-image: url("/img/greyhawk-parchment.svg"); }
+html:not([data-force]) body.theme-gaming.set-greyhawk { background-image: url("/img/greyhawk-parchment.svg"); }
 /* A gilt initial on the centred article title, as in the gold box. The matching
    versal on section headings has been removed: floating an enlarged first letter
    out of an h2 splits the word it belongs to, so "What It Inherited" reads as a
    block W followed by "hat It Inherited". It went unnoticed because no Greyhawk
    article carried an h2 until now. */
-body.theme-gaming.set-greyhawk .post-title::first-letter {
+html:not([data-force]) body.theme-gaming.set-greyhawk .post-title::first-letter {
   font-size: 1.5em; color: #9a7216;
 }
-body.theme-gaming.set-greyhawk .post-body hr {
+html:not([data-force]) body.theme-gaming.set-greyhawk .post-body hr {
   border: 0; height: 24px; max-width: 300px; margin: 2.8rem auto;
   background: url("/img/greyhawk-divider.svg") center / contain no-repeat;
 }
@@ -289,7 +289,7 @@ body.theme-gaming.set-greyhawk .post-body hr {
    Greyhawk is heraldic blue, so the two light settings cannot be mistaken for
    each other at a glance. Athas has no gilt and no gothic, so it borrows neither
    Greyhawk's illuminated initial nor Ravenloft's dark ground. */
-body.theme-gaming.set-dark-sun {
+html:not([data-force]) body.theme-gaming.set-dark-sun {
   --bg: #d9bd93;            /* sun-scoured sand */
   --bg-alt: #cdad7f;
   --bg-card: #e6d0ac;
@@ -301,20 +301,20 @@ body.theme-gaming.set-dark-sun {
   --rule: rgba(158, 51, 17, 0.45);
   --rule-soft: rgba(36, 19, 9, 0.16);
 }
-body.theme-gaming.set-dark-sun .post-title,
-body.theme-gaming.set-dark-sun .list-title { color: #8c2a10; }
-body.theme-gaming.set-dark-sun .post-subtitle,
-body.theme-gaming.set-dark-sun .post-setting,
-body.theme-gaming.set-dark-sun .post-body h2,
-body.theme-gaming.set-dark-sun .post-body h3 { color: #6d3512; }
-body.theme-gaming.set-dark-sun .post-body a { color: #9e3311; text-decoration-color: #b07a3c; }
-body.theme-gaming.set-dark-sun .post-body a:hover { color: #3f2a12; }
-body.theme-gaming.set-dark-sun .post-body strong,
-body.theme-gaming.set-dark-sun .cat-label { color: #8c2a10; }
+html:not([data-force]) body.theme-gaming.set-dark-sun .post-title,
+html:not([data-force]) body.theme-gaming.set-dark-sun .list-title { color: #8c2a10; }
+html:not([data-force]) body.theme-gaming.set-dark-sun .post-subtitle,
+html:not([data-force]) body.theme-gaming.set-dark-sun .post-setting,
+html:not([data-force]) body.theme-gaming.set-dark-sun .post-body h2,
+html:not([data-force]) body.theme-gaming.set-dark-sun .post-body h3 { color: #6d3512; }
+html:not([data-force]) body.theme-gaming.set-dark-sun .post-body a { color: #9e3311; text-decoration-color: #b07a3c; }
+html:not([data-force]) body.theme-gaming.set-dark-sun .post-body a:hover { color: #3f2a12; }
+html:not([data-force]) body.theme-gaming.set-dark-sun .post-body strong,
+html:not([data-force]) body.theme-gaming.set-dark-sun .cat-label { color: #8c2a10; }
 /* Windblown grit rather than Greyhawk's parchment grain: coarser and redder. */
-body.theme-gaming.set-dark-sun { background-image: url("/img/darksun-sand.svg"); }
+html:not([data-force]) body.theme-gaming.set-dark-sun { background-image: url("/img/darksun-sand.svg"); }
 /* The dark sun itself as the section divider, in place of Greyhawk's lozenge. */
-body.theme-gaming.set-dark-sun .post-body hr {
+html:not([data-force]) body.theme-gaming.set-dark-sun .post-body hr {
   border: 0; height: 34px; max-width: 300px; margin: 2.8rem auto;
   background: url("/img/darksun-divider.svg") center / contain no-repeat;
 }

@@ -11,6 +11,27 @@
   </div>
 </section>
 
+{{- /* A featured piece: any page with `home_feature_until` in the future gets a
+       linked banner above the vaults. The page is built without it once that time
+       has passed, and the script hides it in the meantime, so it never outstays
+       its date even if no deploy happens on the day. */ -}}
+{{- range where site.RegularPages "Params.home_feature_until" "!=" nil }}
+{{- $until := time .Params.home_feature_until }}
+{{- if lt now $until }}
+<section class="home-feature" data-until="{{ $until.Format "2006-01-02T15:04:05Z07:00" }}" aria-label="Featured">
+  <div class="wrap">
+    <a class="home-feature-card" href="{{ .RelPermalink }}">
+      {{- with .Params.home_feature_kicker }}<span class="hf-kicker">{{ . }}</span>{{ end }}
+      <span class="hf-title">{{ .Title }}</span>
+      {{- with .Description }}<span class="hf-text">{{ . }}</span>{{ end }}
+      <span class="hf-go">Read it <span aria-hidden="true">&rarr;</span></span>
+    </a>
+  </div>
+</section>
+<script>(function(){var s=document.currentScript.previousElementSibling;if(s&&Date.now()>=Date.parse(s.getAttribute('data-until')))s.hidden=true;})();</script>
+{{- end }}
+{{- end }}
+
 {{- $vaults := slice
   (dict "path" "gaming" "name" "Gaming" "desc" "TSR-era Dungeons & Dragons: research, settings and guides for the table.")
   (dict "path" "stories" "name" "Stories" "desc" "Fantasy fiction, including stories set in Dungeons & Dragons worlds.")

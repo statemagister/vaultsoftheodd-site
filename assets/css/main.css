@@ -1316,3 +1316,20 @@ body.theme-home .vault-grid-front .vault-latest a { color: var(--vault-accent, v
 html[data-force] body.theme-home .vault-grid-front .vault-card { border-top-color: var(--gold); }
 html[data-force] body.theme-home .vault-grid-front .vault-link,
 html[data-force] body.theme-home .vault-grid-front .vault-latest a { color: var(--gold); }
+
+/* Home: a featured piece above the vaults (front matter `home_feature_until`). */
+.home-feature { padding-top: 2rem; }
+.home-feature[hidden] { display: none; }
+.home-feature-card {
+  display: block; max-width: 60rem; margin: 0 auto; padding: 1.3rem 1.5rem 1.2rem;
+  background: #e9ebef; border-radius: 4px; border-left: 4px solid #936b15; color: #2b2f36;
+  box-shadow: 0 0 0 1px rgba(201, 162, 75, 0.35), 0 0 24px rgba(201, 162, 75, 0.18);
+  transition: box-shadow 0.15s ease;
+}
+.home-feature-card:hover { text-decoration: none; box-shadow: 0 0 0 1px rgba(201, 162, 75, 0.7), 0 0 28px rgba(201, 162, 75, 0.28); }
+.home-feature .hf-kicker { display: block; font-family: var(--display); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: #7a5a12; margin-bottom: 0.3rem; }
+.home-feature .hf-title { display: block; font-family: var(--display); font-size: 1.45rem; color: #1d2026; line-height: 1.25; }
+.home-feature .hf-text { display: block; margin-top: 0.4rem; color: #3a3f47; font-size: 1rem; }
+.home-feature .hf-go { display: inline-block; margin-top: 0.6rem; font-family: var(--display); font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; color: #7a5a12; }
+@media (max-width: 560px) { .home-feature { padding-top: 1.2rem; } .home-feature .hf-title { font-size: 1.2rem; } }
+

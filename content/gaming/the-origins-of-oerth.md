@@ -42,7 +42,7 @@ The wording isn’t copied, and parallel worlds were common in science fiction. 
 
 The Great Kingdom is older than Dungeons & Dragons. It began as a shared medieval setting for the wargamers of the Castle & Crusade Society, whose newsletter was the *Domesday Book*. Issue #6, dated August 1970, told members about the kingdom and its neighbours, among them “the ‘Dry Steppes’ of the nomads”.[^3] A map followed in issue #9, in 1971.[^4]
 
-Dave Arneson put Blackmoor on that map and used it for a new kind of game. In the winter of 1972–73 he and David Megarry brought the game to Lake Geneva, and Gygax soon had a castle and dungeon of his own. Rob Kuntz linked the two groups. He headed the Society, published Arneson’s “Facts about Black Moor” in July 1972,[^5] and played that first night.[^6] So the world came first, Arneson’s way of playing came second, and Greyhawk is where they met. That is why I regard D&D as the work of both men.
+Dave Arneson put Blackmoor on that map and used it for a new kind of game.[^36] In the winter of 1972–73 he and David Megarry brought the game to Lake Geneva, and Gygax soon had a castle and dungeon of his own. Rob Kuntz linked the two groups. He headed the Society, published Arneson’s “Facts about Black Moor” in July 1972,[^5] and played that first night.[^6] So the world came first, Arneson’s way of playing came second, and Greyhawk is where they met. That is why I regard D&D as the work of both men.
 
 ## A disguised North America
 
@@ -72,7 +72,7 @@ Matching the steppes and the Sea of Dust to real places is my own reading. The f
 
 Gygax’s own territory on it was Walworth, which is also the name of the Wisconsin county where he lived. He had been named Earl of Walworth in *Domesday Book* #2, according to the historian Jon Peterson.[^17]
 
-“The Gnome Cache”, which Gygax later called “loosely based on the world of Greyhawk”,[^18] is set in the Great Kingdom. Its layout matches the map: islands to the east, steppes far to the west, and Blackmoor on the northern frontier. The country around Blackmoor is called Nehron, and the map has a Neron March, though further south. D. H. Boggs found a “near identical” Blackmoor on Arneson’s own map.[^33] The story also shares a name with Gygax’s campaign: Baron Teric was Terry Kuntz’s character.[^34] Rob has said that his own Robilar was named from the novel too, though no printed chapter mentions him. The prelude names both Europe and North America, but doesn’t say where the story takes place.[^19] In October 1976, while the serial was running, Gygax put Blackmoor “far up on the northeast coast” of what corresponds to North America.[^7]
+“The Gnome Cache”, which Gygax later called “loosely based on the world of Greyhawk”,[^18] is set in the Great Kingdom. Its layout matches the map: islands to the east, steppes far to the west, and Blackmoor on the northern frontier. The country around Blackmoor is called Nehron, and the map has a Neron March, though further south. D. H. Boggs found a “near identical” Blackmoor on Arneson’s own map.[^33] The story also shares a name with Gygax’s campaign: Baron Teric was Terry Kuntz’s character.[^34] Rob has said that his own Robilar was named from the novel too, though no printed chapter mentions him. The prelude names both Europe and North America, but doesn’t say where the story takes place.[^19] In October 1976, while the serial was running, Gygax put Blackmoor “far up on the northeast coast” of what corresponds to North America.[^7] Megarry’s map shows it further west, between the Great Kingdom and the Egg of Coot, which is where Gygax had described it in 1973.[^35]
 
 ## What Gygax had read
 
@@ -204,3 +204,7 @@ Forum posts, web pages and sources quoted through websites are in the footnotes.
 [^33]: D. H. Boggs, [“The Gnome Cache and the Sketch Map of Blackmoor”](https://boggswood.blogspot.com/2020/07/the-gnome-cache-and-sketch-map-of.html) (2020).
 
 [^34]: Robert J. Kuntz with Douglas J. Behringer, [“Robilar Remembered: Lord Robilar & Co.”](https://greyhawkstories.com/wp-content/uploads/2019/01/robilar-remembered_lord-robilar-and-company.pdf), *Oerth Journal* #7, p. 41.
+
+[^35]: Gary Gygax, foreword dated 1 November 1973, *Dungeons & Dragons*, Book I: *Men & Magic* (1974).
+
+[^36]: Gary Gygax, “Gary Gygax on Dungeons & Dragons: Origins of the Game”, *The Dragon* #7 (June 1977), p. 7.

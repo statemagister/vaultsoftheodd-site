@@ -115,8 +115,6 @@ I am most interested in documents from the time and in firsthand memories, inclu
 
 **A note to David Megarry:** if you ever read this, thank you for sharing your copy of the map. I would love to show it here beside North America. If you would be happy to allow that, or can tell us who else to ask, please get in touch.
 
-*Correction, 25 December 2026: an earlier version said that “The Gnome Cache” sounded like a story set in Europe, and that its prelude supported that reading. It does not. The story is set in the Great Kingdom, which Gygax placed in North America. The prelude names Europe only once, when comparing the sizes of the continents. The passages have been corrected and the evidence added.*
-
 ## Sources
 
 **In print**

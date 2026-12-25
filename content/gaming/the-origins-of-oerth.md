@@ -72,7 +72,7 @@ Matching the steppes and the Sea of Dust to real places is my own reading. The f
 
 Gygax’s own territory on it was Walworth, which is also the name of the Wisconsin county where he lived. He had been named Earl of Walworth in *Domesday Book* #2, according to the historian Jon Peterson.[^17]
 
-“The Gnome Cache”, which Gygax later called “loosely based on the world of Greyhawk”,[^18] is harder to place. As on the map, islands lie to the east, with a great forest and then steppes to the west, and Blackmoor stands on the northern frontier. But the prelude says that Oerth’s Europe and North America are both “a trifle larger” than ours, and that what lies in Africa “or across the Western Ocean” is known only through myth.[^19] That sounds like a story set in Europe.
+“The Gnome Cache”, which Gygax later called “loosely based on the world of Greyhawk”,[^18] is set in the Great Kingdom. Its layout matches the map: islands to the east, steppes far to the west, and Blackmoor on the northern frontier. The country around Blackmoor is called Nehron, and the map has a Neron March, though further south. D. H. Boggs found a “near identical” Blackmoor on Arneson’s own map.[^33] The story also shares a name with Gygax’s campaign: Baron Teric was Terry Kuntz’s character.[^34] Rob has said that his own Robilar was named from the novel too, though no printed chapter mentions him. The prelude names both Europe and North America, but doesn’t say where the story takes place.[^19] In October 1976, while the serial was running, Gygax put Blackmoor “far up on the northeast coast” of what corresponds to North America.[^7]
 
 ## What Gygax had read
 
@@ -101,7 +101,7 @@ So I think Piper’s influence on “The Gnome Cache” is likely. His influence
 
 Some readers will say “well, obviously”, and they may be right. But I have found no published account that makes the connection. Piper’s world and Gygax’s don’t match, but they rhyme.
 
-I hope this adds to Roger E. Moore’s recent work. In “Oerthly Parallels” (*Greyhawk Journal* #3, December 2026) he showed that the world of “The Gnome Cache” is a parallel Earth, and not the published World of Greyhawk. He pictured it as a changed and mirrored Europe, and the prelude gives him real support. My case for North America rests on the home campaign, and on what Gygax himself said about it. Either way, the first Oerth was another version of our own world.
+I hope this adds to Roger E. Moore’s recent work. In “Oerthly Parallels” (*Greyhawk Journal* #3, December 2026) he showed that the world of “The Gnome Cache” is a parallel Earth, and not the published World of Greyhawk. He pictured it as a changed and mirrored Europe. But the story is set in the Great Kingdom, and Gygax himself placed the Great Kingdom in North America. Either way, the first Oerth was another version of our own world.
 
 ## Open questions
 
@@ -114,6 +114,8 @@ I hope this adds to Roger E. Moore’s recent work. In “Oerthly Parallels” (
 I am most interested in documents from the time and in firsthand memories, including any that contradict me. Please get in touch through this website.
 
 **A note to David Megarry:** if you ever read this, thank you for sharing your copy of the map. I would love to show it here beside North America. If you would be happy to allow that, or can tell us who else to ask, please get in touch.
+
+*Correction, 25 December 2026: an earlier version said that “The Gnome Cache” sounded like a story set in Europe, and that its prelude supported that reading. It does not. The story is set in the Great Kingdom, which Gygax placed in North America. The prelude names Europe only once, when comparing the sizes of the continents. The passages have been corrected and the evidence added.*
 
 ## Sources
 
@@ -198,3 +200,7 @@ Forum posts, web pages and sources quoted through websites are in the footnotes.
 [^31]: Gary Gygax, “The Battle of Brown Hills”, *Wargamer’s Newsletter* #116 (November 1971), p. 8.
 
 [^32]: Paul Stormberg, [Reddit AMA, 9 January 2019](https://www.reddit.com/r/rpg/comments/ae9ef5/the_lost_treasures_of_gygax_ask_me_anything/).
+
+[^33]: D. H. Boggs, [“The Gnome Cache and the Sketch Map of Blackmoor”](https://boggswood.blogspot.com/2020/07/the-gnome-cache-and-sketch-map-of.html) (2020).
+
+[^34]: Robert J. Kuntz with Douglas J. Behringer, [“Robilar Remembered: Lord Robilar & Co.”](https://greyhawkstories.com/wp-content/uploads/2019/01/robilar-remembered_lord-robilar-and-company.pdf), *Oerth Journal* #7, p. 41.

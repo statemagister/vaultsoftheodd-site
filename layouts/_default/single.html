@@ -36,8 +36,14 @@
         {{- else if .Params.straight_quotes }}
         {{ partial "straight-quotes.html" .Content | safeHTML }}
         {{- else if .Params.wide_tables }}
-        {{- /* Wide tables scroll inside their own box, so the page never scrolls sideways. */}}
-        {{ .Content | replaceRE "<table>" "<div class=\"table-scroll\"><table>" | replaceRE "</table>" "</table></div>" | safeHTML }}
+        {{- /* Wide tables scroll inside their own box, so the page never scrolls sideways.
+               With `even_columns`, columns share the width equally instead of by how much
+               text they hold; a short first column (a label such as "Idea") stays narrow. */}}
+        {{- $c := .Content }}
+        {{- if .Params.even_columns }}
+        {{- $c = $c | replaceRE "<table>(\\s*<thead>\\s*<tr>\\s*<th[^>]*>[^<]{1,10}</th>)" "<table class=\"even lead-narrow\">$1" | replaceRE "<table>" "<table class=\"even\">" }}
+        {{- end }}
+        {{ $c | replaceRE "<table" "<div class=\"table-scroll\"><table" | replaceRE "</table>" "</table></div>" | safeHTML }}
         {{- else }}
         {{ .Content }}
         {{- end }}

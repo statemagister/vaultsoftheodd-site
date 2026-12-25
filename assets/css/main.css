@@ -1333,3 +1333,10 @@ html[data-force] body.theme-home .vault-grid-front .vault-latest a { color: var(
 .home-feature .hf-go { display: inline-block; margin-top: 0.6rem; font-family: var(--display); font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; color: #7a5a12; }
 @media (max-width: 560px) { .home-feature { padding-top: 1.2rem; } .home-feature .hf-title { font-size: 1.2rem; } }
 
+/* Tables with even columns (front matter `even_columns`): equal shares of the width,
+   with a short label column kept narrow. On phones they keep a readable width and
+   scroll inside their box. */
+.post-body table.even { table-layout: fixed; }
+.post-body table.even.lead-narrow:has(th:nth-child(3)) th:first-child { width: 16%; }
+@media (max-width: 560px) { .post-body .table-scroll table.even:has(th:nth-child(3)) { min-width: 34rem; } }
+

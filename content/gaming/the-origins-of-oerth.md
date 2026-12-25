@@ -6,6 +6,7 @@ settings: ["Greyhawk"]
 tags: ["Greyhawk", "Source Analysis"]
 description: "Gary Gygax said Greyhawk began on a disguised North America. H. Beam Piper's Lord Kalvan of Otherwhen had already put Great Kingdoms there in 1965."
 wide_tables: true
+even_columns: true
 # Featured on the home page until the end of 2 January 2027 (London).
 home_feature_until: 2027-01-03T00:00:00+00:00
 home_feature_kicker: "A Christmas piece · Greyhawk"

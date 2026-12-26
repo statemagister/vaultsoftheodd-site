@@ -1,6 +1,6 @@
 ---
 title: "Register of corrections and updates"
-date: 2027-01-04T07:00:00+00:00
+date: 2027-01-08T07:00:00+00:00
 url: "/technology/uk-cyber-resilience/corrections/"
 # The paper's PDF prints the old Politics address, so it must keep working.
 aliases: ["/politics/uk-cyber-resilience/corrections/"]
@@ -11,10 +11,10 @@ wide_tables: true
 
 One register for all the publications from this research:
 
-- **Short UK article:** AI Is Changing Cybercrime. Can Britain Manage the Consequences? Published 4 January 2027
-- **Extended UK article:** When AI Becomes the Attacker. Is Britain Ready? Published 4 January 2027
+- **Short UK article:** AI Is Changing Cybercrime. Can Britain Manage the Consequences? Published 8 January 2027
+- **Extended UK article:** When AI Becomes the Attacker. Is Britain Ready? Published 8 January 2027
 - **Welsh article:** Wales Must Defend Its Public Services. It Doesn't Control All the Powers That Protect Them. Published 23 December 2026
-- **Research paper:** UK Cyber Resilience in the Age of Artificial Intelligence. Version 1.0, published 4 January 2027
+- **Research paper:** UK Cyber Resilience in the Age of Artificial Intelligence. Version 1.0, published 8 January 2027
 
 A change to a shared fact is checked against every piece that uses it.
 

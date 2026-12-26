@@ -1,7 +1,7 @@
 ---
 title: "AI Is Changing Cybercrime. Can Britain Manage the Consequences?"
 subtitle: "Attackers, defenders and regulators are working to different clocks."
-date: 2027-01-04T07:00:02+00:00
+date: 2027-01-08T07:00:02+00:00
 description: "Attackers are getting faster. Can Britain's defenders, regulators and public services keep up?"
 series: "cyber"
 weight: 1

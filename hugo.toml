@@ -95,7 +95,7 @@ timeZone = "Europe/London"
     name = "Technology"
     url = "/technology/"
     weight = 9
-    # Shown only once the section has a published page (it launches on 4 January 2027).
+    # Shown only once the section has a published page (it launches on Friday 8 January 2027).
     [menus.main.params]
       section = "technology"
   [[menus.main]]

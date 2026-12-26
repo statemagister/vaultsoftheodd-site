@@ -1,7 +1,7 @@
 ---
 title: "When AI Becomes the Attacker. Is Britain Ready?"
 subtitle: "AI agents have broken into real systems without being told to. Britain's defences still depend on people, time and the authority to act."
-date: 2027-01-04T07:00:01+00:00
+date: 2027-01-08T07:00:01+00:00
 description: "AI agents have broken into real systems without being told to. What that means for Britain, and what would help."
 series: "cyber"
 weight: 2

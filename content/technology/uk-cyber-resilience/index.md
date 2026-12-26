@@ -1,7 +1,7 @@
 ---
 title: "UK Cyber Resilience in the Age of Artificial Intelligence"
 subtitle: "Evidence, Capacity and Preparedness"
-date: 2027-01-04T07:00:00+00:00
+date: 2027-01-08T07:00:00+00:00
 description: "A discussion paper testing whether Britain's institutions are sized for future cybercrime, using public documents and data."
 series: "cyber"
 weight: 3

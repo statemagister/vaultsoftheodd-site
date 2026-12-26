@@ -1,67 +1,77 @@
 ---
 title: "Will My Future Self Really Care?"
-subtitle: "The decision that never sends you a signal."
+subtitle: "You can see what opting out gives you, but not what it costs you."
 date: 2027-01-04T07:00:00+00:00
 weight: 93
 draft: true
-description: "Opting out of a pension gives you something now and takes something from later, but only one side is easy to see. That is what makes the decision hard to judge."
+description: "Leaving a workplace pension can give you more money today, but cost you even more in pension contributions. It's worth finding out how much."
 tags: ["getting started", "workplace pension"]
 uk_rules: true
 ---
 
-Skip one training session and nothing happens.
+Say you leave your workplace pension, or already have, and your take-home pay is £40 a month higher as a result.
 
-You get the time back immediately. The cost, if there is one, arrives much later and cannot be traced to the session you missed.
+That can make a real difference, particularly if money's tight. You'll notice it every payday.
 
-Skip enough of them and eventually you can see the difference. But there was never one session that made it.
+Now look at what stops. In a typical minimum-contribution arrangement, if you pay basic-rate tax, staying in could put £80 a month into your pension: £40 from you, £10 in tax relief and £30 from your employer. If your employer pays more than the minimum, the gap is bigger.
 
-A pension is like that, with even less feedback.
+So you aren't choosing between £40 now and £40 later. You're choosing between £40 now and £80 put aside for later.
 
-## The decision that reports nothing back
+Over a year, that's £480 more in your bank account and £960 that hasn't gone into your pension.
 
-When you are put into a workplace pension automatically, you can choose to leave. You may already have done it, months or years ago. And the striking thing about opting out is how little happens afterwards.
+And you'll only see one of those numbers arrive.
 
-Your pay changes because you stop contributing. Your pension changes too, because your own contribution stops and you may also lose money your employer was putting in. Tax can affect the difference as well. However it lands, you can see the change in what reaches your bank. What you cannot see is what the decision has taken away from later.
+These are example figures. Yours depend on what you earn, how your scheme handles tax relief and what your employer adds. But if you were enrolled automatically, your employer has to pay in too. By leaving, you gain less in take-home pay than you lose in pension contributions.
 
-Nothing arrives to tell you what that is. No statement, no moment, no worse week you can point to. If you opted out years ago, nothing may have happened since to make you look at the decision again. Neither choice sends you a signal afterwards. Without one, it is easy for the decision to disappear from view. So it gets a shrug instead of a second thought.
+## Why the bigger number is the one you don't notice
 
-That shrug is not a mistake of character. The problem is the question. *Will my future self really care?* asks you to know how somebody decades from now will feel. You cannot know that today.
+Your pay changes the month you leave, and you see the difference every payday after that. You're unlikely to receive anything showing how much you've missed out on. A pension statement might tell you what you've saved, but not what you could've saved, and there's no later week you can point to and say that's where it went.
 
-## The question you can actually answer
+So it's easy for the decision to drop out of view, especially if you made it years ago. That isn't a failing of character. The question in the title asks you to know how somebody decades from now will feel about money you never saw, and nobody can know that today.
 
-So do not answer that one. Whether you are thinking of opting out or did it years ago, there is a question you can answer today: what am I giving up while I am out?
-
-That is why the useful comparison is not a percentage or a rule. It is two numbers from your own scheme: what staying in costs you in take-home pay, and what reaches your pension when you stay in. Both are on your payslip or your pension's benefits page.
-
-Put those two numbers beside each other. One tells you what staying in costs you today. The other tells you what is being built for later. You do not have to work out why they differ, or predict what the pension will be worth one day. You only have to see, in this month's actual figures, what being out costs you and what staying in would put away.
-
-You can answer that today. You cannot know how your future self will feel.
+What you can know today is the 2 monthly figures. That's the part of the decision you can actually answer.
 
 ## What this is called
 
-Choosing to leave a pension you were automatically put into is called opting out. You can opt back in later.
+When you're automatically enrolled, you normally have a month to opt out. Your enrolment information should explain the deadline. If you opt out within that period, you get back what you paid in.
 
-The money your employer puts in is an employer contribution, and for eligible workers it is money you give up entirely by opting out. Pension contributions also receive tax relief. How that happens depends on the scheme: sometimes it changes the tax taken from your pay, sometimes the pension provider adds money claimed from HMRC. You do not need to work that out for this article.
+After that, you can still leave, but it's usually called stopping contributions. Money already paid in will normally remain in your pension.
 
-## When stopping can make sense
+Either way, you can ask to rejoin later. And roughly every 3 years your employer has to check whether staff who've left should be put back in. If you still qualify, you'll usually be re-enrolled automatically, and you can leave again if you choose.
 
-What you missed while you were out does not come back, and money paid in earlier had longer to grow. Missing some time does not mean you have missed it for good.
+The tax relief mentioned above is the tax you'd otherwise have paid on the money you put in. How it reaches your pension depends on the scheme, and you don't need to work that out for this article.
 
-And sometimes stopping is the right decision, in the same way skipping training is right when you are injured, because training through an injury is how you make it worse. If your month does not currently reach payday, money you can reach in an emergency may matter more urgently than money locked away for later, and opting out may be the sensible thing to do for exactly as long as that is true. The article that comes before the pension is [Why Leave Money Doing Nothing?](/money/why-leave-money-doing-nothing/), and it is the one to read first, because something you can reach in a bad week has to exist before something you cannot reach for thirty years. Opting out while you steady the present is not the mistake. Opting out and never looking again is where the cost hides.
+## When leaving can make sense
 
-If you are dealing with debt you cannot manage, the arithmetic can come out differently again, and that is a conversation for a [free debt adviser](https://www.moneyhelper.org.uk/en/money-troubles/dealing-with-debt/debt-advice-locator) rather than for an article.
+Sometimes leaving is the right decision. If your month doesn't currently reach payday, money you can reach in an emergency may matter more than money locked away for decades, and leaving may be the sensible thing to do for as long as that's true. Something you can reach in a bad week has to exist before something you can't reach for 30 years, which is why [Why Leave Money Doing Nothing?](/money/why-leave-money-doing-nothing/) comes first.
 
-Nothing here is about what your pension is invested in, or whether the default it came with is the right one. That is a separate decision, and it has [its own article](/money/who-chose-your-pension-investments/). This one is only about whether you are in at all.
+Leaving while you steady the present isn't the mistake. The cost hides in leaving and never looking again, so a decision made to get through a difficult few months quietly carries on for years after the reason for it has gone.
+
+What you miss while you're out doesn't come back, and money paid in earlier has longer to grow. That doesn't mean a gap can't be recovered from. It means nothing recovers it for you.
+
+## Where this stops working
+
+The £80 isn't a forecast of what your pension will be worth. It's only what goes in. What it grows to depends on how it's invested and how long it stays there, and nobody can tell you that in advance.
+
+The split between the 2 numbers also varies. Your employer might pay more than the minimum, and the way your pension contributions are taken from your pay can affect what staying in costs you. Your own figures are the only ones that matter.
+
+If you're dealing with debt you can't manage, the arithmetic can come out differently again, and that's a conversation for a [free debt adviser](https://www.moneyhelper.org.uk/en/money-troubles/dealing-with-debt/debt-advice-locator) rather than for an article.
+
+Nothing here is about what your pension is invested in, or whether the default it came with is the right one. That's a separate decision, and it has [its own article](/money/who-chose-your-pension-investments/). This one is only about whether you're in at all.
 
 ## One thing to do
 
-No arithmetic. Two numbers.
+Find out how much more you'd take home each month by leaving your workplace pension, and how much would stop going into it as a result.
 
-Find out two things: how much staying in changes what reaches your bank, and how much goes into your pension while you stay in. Both are on your most recent payslip or your pension information.
+If you've already left, find out what those 2 amounts would be if you rejoined today. Your payroll team or your pension provider should be able to tell you, and the MoneyHelper calculator below can give you an estimate.
 
-Put them next to each other. You do not have to calculate a return or imagine yourself at retirement. You only need to see what being out costs you and what staying in would put away.
+Put the 2 numbers side by side.
 
-Will your future self really care? You cannot ask them. But you can find out what being out gives you now and what staying in would put away for later. That is enough to make the decision with your eyes open, whether you are about to make it or made it long ago.
+You might still decide you need the money now. That's an understandable decision.
+
+But if that's your decision, put a date in your calendar to look at it again. Your circumstances can change. Don't rely on automatic re-enrolment to remind you.
+
+You don't need to know how your future self will feel. You only need to make sure today's decision doesn't become a permanent one by accident.
 
 ## Useful links
 

@@ -46,15 +46,19 @@ The Crown Estate manages the seabed around Wales, including the Celtic Sea sites
 
 **8 December 2026:** The Crown Estate [announces](https://www.thecrownestate.co.uk/news/third-round-of-supply-chain-accelerator-funding-awarded) that nine projects across England and Wales, including at Port Talbot and Milford Haven, have been selected to share more than £9 million from its Supply Chain Accelerator, subject to contracts. It projects around 1,500 jobs across the whole programme if the developments go ahead.
 
+**22 December 2026:** The Prime Minister, Andy Burnham, tells BBC Wales he will "carry on the conversation" and "consider those issues again very carefully" on the powers the Welsh Government has asked for ([BBC, 22 December 2026](https://www.bbc.co.uk/news/articles/c6qjjrd8qw05o)). He has not withdrawn his November refusal.
+
+**26 December 2026:** Professor Laura McAllister, writing in the Western Mail, calls on the UK Government to show its evidence for rejecting the devolution of justice and policing, the Crown Estate and rail infrastructure, and describes its objection as "ideological". The UK Government says the Prime Minister made a "positive offer" to Welsh ministers on employment support, reindustrialisation and regional empowerment ([BBC, 26 December 2026](https://www.bbc.co.uk/news/articles/c6799neqzpylo)).
+
 ### Where things stand
 
-The UK Government has refused to devolve the Crown Estate in Wales or to prepare for a future transfer, giving reasons but publishing no comparison with the alternatives, and supplied no modelling of a transfer when asked for it in Parliament. The Welsh Government is continuing the expert group, whose final report has not yet been published, and is seeking a formal partnership with the Crown Estate within its existing powers. The Crown Estate continues to invest in Welsh projects under the current arrangements, but no Welsh community has a defined share of seabed revenue as Scotland's coastal councils do.
+The UK Government has refused to devolve the Crown Estate in Wales or to prepare for a future transfer, giving reasons but publishing no comparison with the alternatives, and supplied no modelling of a transfer when asked for it in Parliament. On 22 December the Prime Minister said he would consider the issues again, but he has not withdrawn the refusal. The Welsh Government is continuing the expert group, whose final report has not yet been published, and is seeking a formal partnership with the Crown Estate within its existing powers. The Crown Estate continues to invest in Welsh projects under the current arrangements, but no Welsh community has a defined share of seabed revenue as Scotland's coastal councils do.
 
 *Added 24 December 2026*
 
 **Where devolution stands.** The Senedd's powers come from Acts of the UK Parliament. Parliament can still make laws for Wales on devolved matters ([Government of Wales Act 2006, section 107(5)](https://www.legislation.gov.uk/ukpga/2006/32/section/107)). Since the Wales Act 2017, the law recognises that Parliament will ‘not normally’ do so without the Senedd's consent (section 107(6)), but the Supreme Court has held that this convention is a political restriction, not one the courts can enforce ([*R (Miller) v Secretary of State for Exiting the European Union* [2017] UKSC 5](https://supremecourt.uk/uploads/uksc_2016_0196_judgment_ce390bd976.pdf), paragraphs 141 to 151). The Act also declares the Senedd permanent and says it can't be abolished without a referendum in Wales ([section A1](https://www.legislation.gov.uk/ukpga/2006/32/section/A1)), but Parliament could repeal that protection too. On 9 December 2020 the Senedd [refused consent](https://record.senedd.wales/Plenary/11042) to the UK Internal Market Bill by 36 votes to 15; it became law nine days later. Safeguards that Westminster couldn't set aside on its own would be a reform, not something the current system provides. The case for stronger safeguards is set out in [Wales-Westminster Constitutional Development](https://www.vaultsoftheodd.com/politics/wales-westminster-constitutional-development/), sections 3 and 4.
 
-*Evidence reviewed: 13 December 2026. This record is updated when the position changes.*
+*Evidence reviewed: 26 December 2026. This record is updated when the position changes.*
 
 ### Related reading
 

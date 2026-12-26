@@ -18,7 +18,7 @@ I once, a long time ago, emailed Gary Gygax with what might be considered an ina
 
 He didn’t elaborate. I took it to mean that I had made the right connection, though he may only have meant that I had spotted a likeness. That was around 2002/3, and I no longer have the email.
 
-The similarity that matters most is the Great Kingdom. Piper’s novel, published in 1965, put feuding Great Kingdoms on the eastern side of North America, in a parallel world where history took a different turn. By 1970 Gygax and his fellow wargamers had a Great Kingdom of their own, and he later placed it on the same side of the same continent. It was the foundation of what became Greyhawk, and I believe that Piper inspired it.
+The similarity that matters most is the Great Kingdom. Piper’s novel, published in 1965, put feuding Great Kingdoms on the eastern side of North America, in a parallel world where history took a different turn. By 1970 Gygax and his fellow wargamers had a Great Kingdom of their own, on the same side of the same continent. It was the foundation of what became Greyhawk, and I believe that Piper inspired it.
 
 ## Piper’s Great Kingdoms
 

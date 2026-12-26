@@ -12,7 +12,10 @@ toc: true
 tags: ["artificial intelligence", "AI governance", "AI safety", "multi-agent systems", "accountability", "regulation", "institutional design"]
 ---
 
-*Discussion paper, version 1.0, 21 pages, on evidence published by 23 December 2026. It has not been independently reviewed.*
+*Discussion paper. Version 1.0, 21 pages.\
+Evidence published up to 23 December 2026.\
+Completed 26 December 2026. Published 8 January 2027.\
+This paper has not been independently reviewed.*
 
 **[Download the PDF](griffiths-certify-the-network-december-2026.pdf)**
 

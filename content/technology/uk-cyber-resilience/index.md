@@ -12,7 +12,10 @@ wide_tables: true
 aliases: ["/politics/uk-cyber-resilience/"]
 ---
 
-*Discussion paper, 27 pages, on evidence published by 18 December 2026. It has not been independently reviewed.*
+*Research paper. Version 1.0, 27 pages.\
+Evidence published up to 18 December 2026.\
+Completed 20 December 2026. Published 8 January 2027.\
+This paper has not been independently reviewed.*
 
 **[Download the PDF](griffiths-uk-cyber-resilience-january-2027.pdf)**
 

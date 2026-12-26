@@ -237,3 +237,37 @@ page, the Journals product descriptions, and the titles, subtitles, summaries
 and descriptions of published pages. Article bodies and published PDFs were not
 changed. The I6 Encounter Guides and Playability Guide Parts render their
 approved source exactly (`as_written`), and their sources contain no dashes.
+
+## Dates on publications (Drew's editorial rule, 26 December 2026)
+
+This rule is reproduced from Drew's AI Notes (`corpus_writing_discipline.md`,
+section 7), which is authoritative; this copy must stay consistent with it.
+
+Applies to everything published on vaultsoftheodd.com, including future research
+papers, and to economics, constitutional and technology papers alike. Each date
+has one meaning:
+
+| Date | Meaning |
+|---|---|
+| Evidence date | Research cut-off |
+| Completion date | Last substantive amendment before publication |
+| Publication date | First public availability |
+| Updated date | Subsequent substantive change |
+| Correction date | Subsequent correction of an error |
+
+- A production correction, such as changing a web address, does not change the
+  completion date.
+- "Updated" is used only after publication. Material added between the evidence
+  date and publication is described as added before publication, for example:
+  "Evidence as at 17 December 2026. One later report, of 26 December 2026, was
+  added before publication."
+- A paper's title page gives the dates on separate lines, for example:
+  "Discussion paper. Version 1.0." / "Evidence published up to 23 December
+  2026." / "Completed 26 December 2026. Published 8 January 2027." / "This paper
+  has not been independently reviewed." The paper's web page repeats the block,
+  adding the page count. On the website the byline date is the publication date.
+- If a publication date moves, every PDF that prints it is rebuilt.
+
+Applied on 26 December 2026 to the Technology launch of 8 January 2027: both
+paper PDFs and their web pages carry the dated block, and both UK cyber articles
+say the 26 December report was added before publication.

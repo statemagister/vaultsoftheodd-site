@@ -12,9 +12,7 @@ toc: true
 aliases: ["/politics/when-ai-becomes-the-attacker/"]
 ---
 
-*Evidence as at 18 December 2026*
-
-*Updated 26 December 2026, to add a report on incident response capacity*
+*Evidence as at 18 December 2026. One later report, of 26 December 2026, was added before publication.*
 
 On 22 March 2023, an attacker got into the computer network of Capita, the outsourcing company that helps run pensions and public services. Within eight minutes its security systems raised a high-priority alert.
 

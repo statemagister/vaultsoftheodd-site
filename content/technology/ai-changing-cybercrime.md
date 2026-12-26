@@ -11,9 +11,7 @@ wide_tables: true
 aliases: ["/politics/ai-changing-cybercrime/"]
 ---
 
-*Evidence as at 17 December 2026*
-
-*Updated 26 December 2026, to add a report on incident response capacity*
+*Evidence as at 17 December 2026. One later report, of 26 December 2026, was added before publication.*
 
 On 22 March 2023, an attacker gained access to Capita's computer network. Eight minutes later, its security systems raised an alert. The affected computer wasn't isolated until 58 hours after the initial intrusion, despite an internal target of one hour.
 

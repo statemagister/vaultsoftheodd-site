@@ -1,6 +1,6 @@
 ---
 title: "Wales Still Taxes Homes on 2003 Prices. That's Cardiff's Choice."
-date: 2027-01-06
+date: 2027-01-06T08:00:00+00:00
 description: "Council tax in Wales still rests on what homes were worth in April 2003. The Senedd already has the legislative power to bring that up to date. For the second time, it has chosen not to."
 author: "Drew Griffiths"
 series: "wales-powers"

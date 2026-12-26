@@ -76,16 +76,7 @@
     {{- if .Params.series }}
     {{ partial "series-nav.html" . }}
     {{- else }}
-    {{- /* Previous / next within the vault, ordered by date so labels are right */ -}}
-    {{- $earlier := false }}{{- $later := false }}
-    {{- with .PrevInSection }}{{ if lt .Date $.Date }}{{ $earlier = . }}{{ else }}{{ $later = . }}{{ end }}{{ end }}
-    {{- with .NextInSection }}{{ if lt .Date $.Date }}{{ $earlier = . }}{{ else }}{{ $later = . }}{{ end }}{{ end }}
-    {{- if or $earlier $later }}
-    <nav class="post-nav" aria-label="More in this vault">
-      {{- if $earlier }}<a class="post-nav-link prev" href="{{ $earlier.RelPermalink }}"><span class="post-nav-dir">&larr; Earlier</span><span class="post-nav-title">{{ $earlier.Title }}</span></a>{{ else }}<span></span>{{ end }}
-      {{- if $later }}<a class="post-nav-link next" href="{{ $later.RelPermalink }}"><span class="post-nav-dir">Later &rarr;</span><span class="post-nav-title">{{ $later.Title }}</span></a>{{ else }}<span></span>{{ end }}
-    </nav>
-    {{- end }}
+    {{ partial "vault-nav.html" . }}
     {{- end }}
 
     <div class="post-actions">

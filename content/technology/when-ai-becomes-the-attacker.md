@@ -14,6 +14,8 @@ aliases: ["/politics/when-ai-becomes-the-attacker/"]
 
 *Evidence as at 18 December 2026*
 
+*Updated 26 December 2026, to add a report on incident response capacity*
+
 On 22 March 2023, an attacker got into the computer network of Capita, the outsourcing company that helps run pensions and public services. Within eight minutes its security systems raised a high-priority alert.
 
 The computer where the intrusion began wasn't isolated until 58 hours after the attacker first got in. Capita's own target was one hour. Data relating to 6.6 million people was stolen. Capita said its software had automatically stopped the suspicious process. The Information Commissioner's Office (ICO) nevertheless found the response inadequate, and concluded that earlier isolation would probably have prevented the theft.[^1]
@@ -79,6 +81,8 @@ By September 2026 the ICO had received 3,270 cyber breach reports, just 49 short
 There is good news. Nationally significant incidents handled by the NCSC fell from 204 to 80 in the year to August 2026, although that year ended just before the reported rise in AI-assisted attacks.[^26] That's a separate count from the 200 incidents mentioned earlier, so the two can't be compared. The government has published an action plan with more than 40 commitments and run a major exercise with over 200 specialists.[^27]
 
 What I haven't found is a published test of whether Britain could cope with several severe attacks at once. A House of Lords committee has asked for more testing of risks that interact.[^28] That doesn't prove Britain is unprepared, and some assessments may rightly be confidential.
+
+On 26 December, The Sunday Times reported that incident response specialists were turning businesses away.[^29] We don't know how widespread the shortage was, or whether other providers could take the work. But a business's recovery plan may depend on specialists who are already helping somebody else.
 
 ## What would help
 
@@ -149,3 +153,5 @@ Capita's alarm took eight minutes. What followed depended on people, resources a
 [^27]: [National Cyber Action Plan](https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html); [NCA exercise report](https://www.nationalcrimeagency.gov.uk/news/cyber-exercise-mimicking-real-life-incident-puts-experts-through-their-paces).
 
 [^28]: [National Risk Register 2026](https://www.gov.uk/government/publications/national-risk-register-2026); Lords National Resilience Committee, *Are we ready?*, [interconnected risks](https://publications.parliament.uk/pa/ld5902/ldselect/ldresilience/79/7906.htm) and [resilience and stress testing](https://publications.parliament.uk/pa/ld5902/ldselect/ldresilience/79/7908.htm).
+
+[^29]: [The Sunday Times, Hackers overwhelm emergency cyber-squads](https://www.thetimes.com/business/technology/article/hackers-overwhelm-emergency-cyber-squads-6s85nfplk), 26 December 2026.

@@ -13,6 +13,8 @@ aliases: ["/politics/ai-changing-cybercrime/"]
 
 *Evidence as at 17 December 2026*
 
+*Updated 26 December 2026, to add a report on incident response capacity*
+
 On 22 March 2023, an attacker gained access to Capita's computer network. Eight minutes later, its security systems raised an alert. The affected computer wasn't isolated until 58 hours after the initial intrusion, despite an internal target of one hour.
 
 Capita said its software had automatically stopped the suspicious process. The Information Commissioner's Office (ICO) nevertheless found the response inadequate. Data relating to 6.6 million people was stolen. I've found no evidence that AI was involved.[^1]
@@ -49,6 +51,8 @@ The UK Government has published a National Cyber Action Plan and conducted a maj
 
 That doesn't mean Britain is unprepared. Some assessments may rightly be confidential.
 
+On 26 December, The Sunday Times reported that some British incident response specialists were already turning businesses away.[^12]
+
 Three changes would help. Organisations should establish in advance who can safely isolate compromised systems. Regulators should link notifications arising from the same incident, while counting affected organisations and people separately. National exercises should test a second serious incident arriving before the first has been resolved, including the capacity of the institutions receiving the reports.
 
 Capita's alarm took eight minutes. What followed depended on people, resources and the authority to act. AI may help defenders move faster, but it may also shorten the time available to them.
@@ -84,3 +88,5 @@ The question is whether Britain's institutions can adapt at the same pace.
 [^10]: [NCSC Annual Review 2026](https://www.ncsc.gov.uk/sites/default/files/2026-11/ncsc-annual-review-2026.pdf) and [2025](https://www.ncsc.gov.uk/files/ncsc-annual-review-2025.pdf).
 
 [^11]: [National Cyber Action Plan](https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html); [NCA exercise report](https://www.nationalcrimeagency.gov.uk/news/cyber-exercise-mimicking-real-life-incident-puts-experts-through-their-paces); [National Risk Register 2026](https://www.gov.uk/government/publications/national-risk-register-2026); [Lords National Resilience Committee report](https://publications.parliament.uk/pa/ld5902/ldselect/ldresilience/79/7906.htm).
+
+[^12]: [The Sunday Times, Hackers overwhelm emergency cyber-squads](https://www.thetimes.com/business/technology/article/hackers-overwhelm-emergency-cyber-squads-6s85nfplk), 26 December 2026.

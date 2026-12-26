@@ -20,9 +20,13 @@ A change to a shared fact is checked against every piece that uses it.
 
 **How it works.** Nothing waits for a reply or a new set of figures. Each piece is published on the evidence available, with its date. When something changes, the text is corrected, the change is recorded here, and the old position is stated. A correction means that something was wrong. An update means that something new has arrived.
 
-## Corrections and updates since publication
+## Corrections and updates since the evidence date
 
-None yet.
+**26 December 2026. Update: incident response capacity.** The Sunday Times reported that UK incident response specialists were turning away businesses seeking assistance following cyberattacks. This provides evidence of pressure on part of the UK's private response capacity. It does not establish the extent of any national shortfall, whether other providers had capacity available, or the contribution of AI to demand. It reinforces the case for testing whether several serious incidents can be managed simultaneously.
+
+Bears on both UK articles and the paper (main finding 8, and sections 9.5 and 12). Both UK articles were updated before publication to report it, keeping their original evidence dates. The paper, version 1.0, is unchanged.
+
+Source: William Turvill, Jill Treanor and Hannah Prevett, "Hackers overwhelm emergency cyber-squads", The Sunday Times, 26 December 2026. https://www.thetimes.com/business/technology/article/hackers-overwhelm-emergency-cyber-squads-6s85nfplk
 
 ## Corrections made while preparing the work
 

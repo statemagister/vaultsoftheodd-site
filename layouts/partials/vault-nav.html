@@ -2,10 +2,17 @@
        weighted pages first, so a series' last part was wrongly treated as the
        neighbour of the newest article.) A named series counts as one piece and is
        represented by its opening part, so a link into a series lands where the
-       series begins. Pages with `listed: false` are skipped. Used by single.html
+       series begins. Pages with `listed: false` are skipped.
+       In Gaming, within a setting only. Used by single.html
        for pages outside a series, and by the encounter guides. */ -}}
+{{- $pool := where site.RegularPages "Section" .Section }}
+{{- /* In Gaming, a page with a setting (Greyhawk, Ravenloft, Dark Sun ...) links
+       only to pages in the same setting, never across settings. If it is the only
+       one in its setting, it has no Earlier / Later links. Stories still link to
+       each other whatever their setting. */ -}}
+{{- if eq .Section "gaming" }}{{ with .Params.settings }}{{ $pool = where $pool "Params.settings" "intersect" . }}{{ end }}{{ end }}
 {{- $entries := slice }}{{- $seen := slice }}
-{{- range where site.RegularPages "Section" .Section }}
+{{- range $pool }}
   {{- if or (ne .Params.listed false) (eq .RelPermalink $.RelPermalink) }}
     {{- $p := . }}
     {{- if reflect.IsSlice .Params.series }}

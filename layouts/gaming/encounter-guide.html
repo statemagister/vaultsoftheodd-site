@@ -44,6 +44,7 @@
     {{ partial "vault-nav.html" . }}
 
     <div class="post-actions">
+      {{ partial "share.html" (dict "page" . "variant" "end") }}
       <a class="button ghost" href="/gaming/">Back to Gaming</a>
       <a class="button ghost" href="/">Home</a>
     </div>

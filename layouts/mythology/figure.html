@@ -12,7 +12,10 @@
         {{- with .Params.subtitle }}<p class="post-subtitle">{{ . }}</p>{{- end }}
         {{- $byline := .Params.byline | default .Site.Params.author }}
         <p class="post-meta">By {{ $byline }}</p>
-        {{ partial "listen.html" . }}
+        <div class="post-tools">
+          {{ partial "listen.html" . }}
+          {{ partial "share.html" (dict "page" . "variant" "top") }}
+        </div>
       </header>
 
       <div class="post-body" data-listen-content>

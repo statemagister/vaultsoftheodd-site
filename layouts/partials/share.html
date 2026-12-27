@@ -1,0 +1,83 @@
+{{- /* A plain "Share" button for article pages. Called with
+       (dict "page" . "variant" "top") beside "Listen to this" in the header, or
+       (dict "page" . "variant" "end") in the row of buttons after the article.
+       Where the browser has a share sheet (phones, tablets, some desktops) it
+       opens that with the title and canonical address; elsewhere it copies the
+       address and says so, and if copying fails it shows the address in a box to
+       copy by hand. No third-party scripts, widgets or tracking parameters.
+       Rendered hidden: the script reveals it, so with JavaScript off it never
+       appears as a button that does nothing. The script is printed once a page. */ -}}
+{{- $p := .page }}
+{{- $top := eq .variant "top" }}
+<span class="share share-{{ .variant }}" data-share data-share-title="{{ $p.Title }}" data-share-url="{{ $p.Permalink }}" hidden>
+  <button class="share-btn {{ if $top }}share-pill{{ else }}button ghost{{ end }}" type="button">
+    <svg class="share-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16" width="12" height="12"><path d="M8 1.5v8.5M4.8 4.6 8 1.4l3.2 3.2M3 7.5v6.5h10V7.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span class="share-label">Share</span>
+  </button>
+  <span class="share-status" aria-live="polite"></span>
+  <input class="share-url" type="text" value="{{ $p.Permalink }}" readonly aria-label="Link to this article" hidden>
+</span>
+{{- if not ($p.Store.Get "shareScript") }}{{ $p.Store.Set "shareScript" true }}
+<script>
+(function () {
+  function setup(root) {
+    var btn = root.querySelector('.share-btn');
+    var label = root.querySelector('.share-label');
+    var status = root.querySelector('.share-status');
+    var field = root.querySelector('.share-url');
+    var url = root.getAttribute('data-share-url');
+    var title = root.getAttribute('data-share-title');
+    var timer = null;
+    root.hidden = false;
+
+    function copied() {
+      label.textContent = 'Link copied';
+      status.textContent = 'Link copied';
+      clearTimeout(timer);
+      timer = setTimeout(function () { label.textContent = 'Share'; status.textContent = ''; }, 2000);
+    }
+    function showField() {
+      field.hidden = false;
+      field.focus();
+      field.select();
+      status.textContent = 'Copy the link from the box.';
+    }
+    function oldCopy() {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        return ok;
+      } catch (e) { return false; }
+    }
+    function copy() {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(url).then(copied, function () { if (oldCopy()) copied(); else showField(); });
+      } else if (oldCopy()) { copied(); } else { showField(); }
+    }
+    btn.addEventListener('click', function () {
+      if (navigator.share) {
+        // Cancelling the share sheet rejects with AbortError: do nothing then.
+        // Any other failure falls back to copying the link.
+        navigator.share({ title: title, url: url }).catch(function (err) {
+          if (err && err.name === 'AbortError') return;
+          copy();
+        });
+      } else {
+        copy();
+      }
+    });
+    field.addEventListener('focus', function () { field.select(); });
+  }
+  function init() {
+    var roots = document.querySelectorAll('[data-share]');
+    for (var i = 0; i < roots.length; i++) setup(roots[i]);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+{{- end }}

@@ -11,7 +11,10 @@
                date — i.e. only when a real, dated update has been made (a moved figure, a
                corrected fact), never on day one. lastmod also feeds the sitemap. */ -}}
         <p class="post-meta">By {{ $byline }}{{ if not .Date.IsZero }} &middot; <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>{{ end }}{{ if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }} &middot; <span class="post-updated">Last updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "2 January 2006" }}</time></span>{{ end }}</p>
-        {{ partial "listen.html" . }}
+        <div class="post-tools">
+          {{ partial "listen.html" . }}
+          {{ partial "share.html" (dict "page" . "variant" "top") }}
+        </div>
       </header>
 
       {{- /* UK-rules note for articles whose substance depends on UK schemes or
@@ -58,6 +61,7 @@
     {{- end }}
 
     <div class="post-actions">
+      {{ partial "share.html" (dict "page" . "variant" "end") }}
       {{- with .Site.GetPage "/money" }}<a class="button ghost" href="{{ .RelPermalink }}">Back to {{ .Title }}</a>{{ end }}
       <a class="button ghost" href="/">Home</a>
     </div>

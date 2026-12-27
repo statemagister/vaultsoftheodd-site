@@ -18,7 +18,10 @@
         {{- with .Params.translations }}
         <p class="post-translations">{{ range $i, $t := . }}{{ with site.GetPage $t.path }}{{ if $i }} &middot; {{ end }}<a href="{{ .RelPermalink }}" hreflang="{{ $t.lang }}" lang="{{ $t.lang }}">{{ $t.label }}</a>{{ end }}{{ end }}</p>
         {{- end }}
-        {{ partial "listen.html" . }}
+        <div class="post-tools">
+          {{ partial "listen.html" . }}
+          {{ partial "share.html" (dict "page" . "variant" "top") }}
+        </div>
       </header>
 
       {{- with .Params.summary }}<p class="post-lede">{{ . }}</p>{{- end }}
@@ -80,6 +83,7 @@
     {{- end }}
 
     <div class="post-actions">
+      {{ partial "share.html" (dict "page" . "variant" "end") }}
       {{- with .Site.GetPage (printf "/%s" .Section) }}<a class="button ghost" href="{{ .RelPermalink }}">Back to {{ .Title }}</a>{{ end }}
       <a class="button ghost" href="/journals/">The Journals</a>
       <a class="button ghost" href="/">Home</a>

@@ -660,8 +660,8 @@ hr { border: 0; height: 1px; background: var(--rule); margin: 2.4rem auto; max-w
 
 /* ---- Listen control (Web Speech API) ---- */
 .listen { display: inline-flex; align-items: center; gap: 0.4rem; margin: 0.9rem 0 0; }
-.listen-btn { display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--display); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); background: transparent; border: 1px solid var(--rule); border-radius: 999px; padding: 0.4rem 0.9rem; cursor: pointer; transition: border-color 0.15s ease, color 0.15s ease; }
-.listen-btn:hover { border-color: var(--gold); }
+.listen-btn, .share-pill { display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--display); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); background: transparent; border: 1px solid var(--rule); border-radius: 999px; padding: 0.4rem 0.9rem; cursor: pointer; transition: border-color 0.15s ease, color 0.15s ease; }
+.listen-btn:hover, .share-pill:hover { border-color: var(--gold); }
 .listen-icon { font-size: 0.62rem; line-height: 1; }
 .listen-stop { display: none; align-items: center; justify-content: center; width: 1.7rem; height: 1.7rem; background: transparent; border: none; color: var(--text-muted); cursor: pointer; font-size: 0.85rem; line-height: 1; border-radius: 999px; }
 .listen-stop:hover { color: var(--gold); }
@@ -670,6 +670,23 @@ hr { border: 0; height: 1px; background: var(--rule); margin: 2.4rem auto; max-w
    synthesis when the silent switch is on, which no web API can override. */
 .listen-hint { margin: 0.5rem 0 0; font-size: 0.78rem; font-style: italic; color: var(--text-muted); max-width: 32rem; }
 .listen-hint[hidden] { display: none; }
+/* Share (layouts/partials/share.html). At the top it sits in one row with
+   "Listen to this" (.post-tools); the iOS hint wraps onto its own line below.
+   Each control keeps its place when the other is hidden. */
+.post-tools { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem 0.6rem; margin: 0.9rem 0 0; }
+.post-tools .listen { margin: 0; }
+.post-tools .listen-hint { order: 3; flex-basis: 100%; margin: 0 auto; }
+.listen[hidden], .share[hidden], .share-url[hidden] { display: none; }
+.share { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem; }
+.share-btn { cursor: pointer; }
+.share-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.share-icon { flex: none; width: 0.8em; height: 0.8em; }
+/* At the end, Share takes its own centred line above the navigation buttons:
+   four buttons do not fit one line, and a lone wrapped "Home" looks accidental. */
+.post-actions .share-end { flex-basis: 100%; }
+.post-actions .share-btn { display: inline-flex; align-items: center; gap: 0.55rem; background: transparent; line-height: inherit; margin: 0; }
+.share-status { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.share-url { width: min(24rem, 100%); font-family: var(--body); font-size: 0.85rem; color: var(--text-body); background: var(--bg-card); border: 1px solid var(--rule); border-radius: 4px; padding: 0.35rem 0.55rem; }
 .coming-soon { text-align: center; color: var(--text-muted); font-style: italic; }
 .empty-vault { text-align: center; max-width: var(--maxw); margin: 1.5rem auto 0; }
 .empty-vault .coming-soon { margin-bottom: 1.8rem; }

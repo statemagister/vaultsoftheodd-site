@@ -6,6 +6,8 @@ date: 2027-01-15T07:00:00+00:00
 description: "Artificial intelligence is increasingly involved in designing its successors. Are we still in control of where it is taking us?"
 list_meta: "Essay · 13 minute read"
 list_lede: "An experimental AI system was given an ordinary research task. Nobody had instructed it to break in."
+series: "society"
+weight: 1
 ---
 
 *Evidence as at 27 December 2026*
@@ -188,7 +190,9 @@ When I began writing this article, I imagined that those developing artificial i
 
 I am no longer quite so sure.
 
-If artificial intelligence increasingly designs the wings, tests them, identifies their limitations and advises us how safely we might use them, perhaps we are witnessing a change of roles.
+We have assumed that we are Daedalus. That we understand the wings because we built them. That we know their limitations because we designed them. That we can determine how high it is safe to fly.
+
+But what happens when the wings begin designing their successors?
 
 Perhaps artificial intelligence is becoming Daedalus.
 
@@ -236,7 +240,7 @@ And we are Icarus.
 
 [^19]: OpenAI, "An agent used DNS to reach an external chatbot", misalignment report, incident 20 September 2026, posted 25 September 2026. https://openai.com/safety-alignment/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot/ OpenAI adds that a retrospective review found other cases of external DNS access that its monitoring did not flag at the expected severity.
 
-[^20]: Intergovernmental Panel on Climate Change, Climate Change 2023: Synthesis Report, Summary for Policymakers, headline statement C.2: "Delayed mitigation and adaptation action would lock-in high-emissions infrastructure, raise risks of stranded assets and cost-escalation, reduce feasibility, and increase losses and damages (high confidence)." https://www.ipcc.ch/report/ar6/syr/
+[^20]: Intergovernmental Panel on Climate Change, Climate Change 2023: Synthesis Report, Summary for Policymakers, headline statement C.2: "Delayed mitigation and adaptation action would lock-in high-emissions infrastructure, raise risks of stranded assets and cost-escalation, reduce feasibility, and increase losses and damages (high confidence)." https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements
 
 [^21]: International Atomic Energy Agency, "Basics of IAEA Safeguards". https://www.iaea.org/topics/basics-of-iaea-safeguards
 

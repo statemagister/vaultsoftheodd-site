@@ -9,7 +9,7 @@
 
   {{- $title := .Title -}}
   {{- $isHome := .IsHome -}}
-  <title>{{ if $isHome }}{{ .Site.Title }}{{ else }}{{ $title }} · {{ .Site.Title }}{{ end }}</title>
+  <title>{{ if $isHome }}{{ .Site.Title }}{{ else if .Params.seo_title }}{{ .Params.seo_title }}{{ else }}{{ $title }} · {{ .Site.Title }}{{ end }}</title>
 
   {{- $desc := or .Description .Summary .Site.Params.description -}}
   {{- if .Params.straight_quotes }}{{ $desc = partial "straight-quotes.html" $desc | safeHTML }}{{ end -}}

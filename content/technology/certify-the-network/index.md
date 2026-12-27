@@ -175,6 +175,12 @@ None of this requires an agent that intends harm. The outcomes in these cases ca
 
 The agents on the board gave one another forty seconds to object. The question for everyone who builds, operates or regulates such systems is who has the time, the standing and the independence to object on behalf of those the network affects, and whether they can see all of it. You can't certify the network by certifying the node.
 
+{{% when-live "/technology/who-is-icarus" %}}
+---
+
+**Further reading:** [Who Is Icarus?](/technology/who-is-icarus/), an essay on who should decide how far artificial intelligence is allowed to go.
+{{% /when-live %}}
+
 [^1]: Ryan Greenblatt (Redwood Research, contracting with METR), Ajeya Cotra and Hjalmar Wijk (METR), "Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident", METR, 26 August 2026, "Core takeaways about this incident". https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
 
 [^2]: METR (note 1), "Core takeaways about this incident". The period in scope runs from 26 June to 13 July 2026.

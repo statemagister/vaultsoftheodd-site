@@ -117,6 +117,18 @@ This trips up every newcomer. Keep the two ideas separate:
   site emits `ScholarlyArticle` JSON-LD for it via `layouts/partials/schema.html`
   (note: `jsonify` inside a `<script>` needs `| safeJS`, not `safeHTML`).
 
+### Search titles (optional `seo_title`)
+
+- A page's browser and search-result title is normally its `title` followed by
+  " · Vaults of the ODD". A page that sets **`seo_title`** in its front matter
+  uses that text instead, on its own, without the site name. Use it when the
+  title alone would not tell a searcher what the piece is about (first used for
+  Who Is Icarus?, 15 January 2027).
+- `seo_title` changes only the `<title>` element. The social-sharing title
+  (`og:title`) and the page's own heading stay as `title`. Pages without the
+  field are unaffected. The logic is the `<title>` line in
+  `layouts/partials/head.html`.
+
 ## What is deliberately **not** in this repository
 
 The editorial control documents — **SERIES.md, HANDOVER.md, PRINCIPLES.md** — are

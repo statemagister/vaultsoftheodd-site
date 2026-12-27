@@ -8,9 +8,6 @@ description: "Gary Gygax said Greyhawk began on a disguised North America. H. Be
 wide_tables: true
 revised: 2026-12-25
 even_columns: true
-# Featured on the home page until the end of 2 January 2027 (London).
-home_feature_until: 2027-01-03T00:00:00+00:00
-home_feature_kicker: "A Christmas piece · Greyhawk"
 draft: false
 ---
 

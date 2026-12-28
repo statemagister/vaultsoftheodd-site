@@ -3,7 +3,7 @@ title: "Will My Future Self Really Care?"
 subtitle: "You can see what opting out gives you, but not what it costs you."
 date: 2027-01-04T07:00:00+00:00
 weight: 93
-draft: true
+draft: false
 description: "Leaving a workplace pension can give you more money today, but cost you even more in pension contributions. It's worth finding out how much."
 tags: ["getting started", "workplace pension"]
 uk_rules: true

@@ -58,7 +58,7 @@ When Gygax was forced out of TSR, Frank followed him, leaving in 1986 for New In
 
 He returned to publishing in 2010, when he formed Eldritch Enterprises with his fellow TSR veterans Tim Kask and Jim Ward and with Chris Clark. For some 35 years he was also an auctioneer at the Gen Con game auction,[^21] and he has spent many hours answering players' questions online. His own collection runs, he reckons, to at least 12,000 games, and he hopes to see much of it go to a museum.[^19] In 2025, in his seventies, he announced one more company, Temporal Studios, to record the history of the hobby.[^22]
 
-He and Gygax stayed friends. In March 2005 they spent several hours on Gygax's front porch.[^23] The next year, on Gygax's birthday thread, Frank wrote, "Happy Birthday, old chum," and signed himself "Frnak". "Ciao Fronk," Gygax replied.[^24]
+He and Gygax stayed friends. In 1992 Gygax dedicated *The Necropolis* to him: "For my friend, Frank Mentzer. The proof of the pudding is with us, comrade." In March 2005 they spent several hours on Gygax's front porch.[^23] The next year, on Gygax's birthday thread, Frank wrote, "Happy Birthday, old chum," and signed himself "Frnak". "Ciao Fronk," Gygax replied.[^24]
 
 The last time they saw each other was early in 2008, watching the Super Bowl. Frank had finally beaten him at *Ticket to Ride*, a game Gygax usually won, and Gygax was still going over the move he should have made.[^25]
 
@@ -114,7 +114,7 @@ Get well, Frank. And thank you. We'll keep on gaming.
 
 [^22]: Havard, ["Frank Mentzer Announces New Company Temporal Studios"](http://blackmoormystara.blogspot.com/2025/07/frank-mentzer-announces-new-company.html), 7 July 2025.
 
-[^23]: Gary Gygax, "Q&A with Gary Gygax", EN World, 29 March 2005.
+[^23]: Dedication: Gary Gygax, *The Necropolis and the Land of Ægypt* (GDW, 1992), title page. Front porch: Gary Gygax, "Q&A with Gary Gygax", EN World, 29 March 2005.
 
 [^24]: Frank Mentzer and Gary Gygax, "Q&A with Gary Gygax", EN World, 23 July 2006.
 

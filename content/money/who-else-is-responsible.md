@@ -1,6 +1,6 @@
 ---
 title: "Who Else Is Responsible If a Purchase Goes Wrong?"
-date: 2027-02-01T07:00:00+00:00
+date: 2027-01-25T07:00:00+00:00
 weight: 120
 draft: true
 description: "The airline went bust while we were abroad. It turned out the flights weren't only between us and them."

@@ -35,7 +35,8 @@ Each article carries a label describing the decision it examines:
 
 - **Refused:** the UK Government has explicitly said no.
 - **Pending:** Wales has asked, and the UK Government has not yet decided.
-- **Structural:** a standing rule or classification that treats Wales differently.
+- **Agreed in principle:** the UK Government has said yes after Wales had to ask, with conditions still to be met.
+- **Structural:** an established legal, constitutional, financial or institutional arrangement that limits Wales's ability to act in its own interests.
 - **Overridden:** Westminster legislated without the Senedd's consent.
 - **Cardiff's decision:** the responsibility lies with the Welsh Government.
 

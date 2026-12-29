@@ -40,7 +40,7 @@ Cynnal is the Welsh Government's proposed payment of £10 a week for up to 15,00
 
 On 9 December 2026, the UK Government gave the assurance Wales had sought since September: families in the pilot will receive the full value of the payment. The agreement is conditional on the detailed design being agreed and fitting UK Government delivery systems. The pilot itself has not yet started.
 
-*Evidence reviewed: 9 December 2026. This record is updated when the position changes.*
+*Evidence reviewed: 29 December 2026. This record is updated when the position changes.*
 
 ---
 

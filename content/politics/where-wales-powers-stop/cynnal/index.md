@@ -6,9 +6,9 @@ author: "Drew Griffiths"
 series: "wales-powers"
 weight: 1
 classification: "Agreed in principle (9 December 2026)"
-evidence_reviewed: 2026-12-09
+evidence_reviewed: 2026-12-29
 first_published: 2026-12-09
-position_checked: 2026-12-09
+position_checked: 2026-12-29
 summary: "The UK Government has agreed to protect Wales's Cynnal child payment from tax and benefit deductions. Why did a Welsh-funded payment need its permission?"
 ---
 
@@ -42,11 +42,9 @@ The Welsh Government's own Cabinet paper, published on 3 December, says a fuller
 
 ## Why everyone should care
 
-The UK Government did not say no. It said yes. The problem is that Wales had to ask, and there was no published deadline for an answer.
+Families experiencing poverty shouldn't have to wait because governments can't coordinate their responsibilities. Cynnal shows how help funded by one government can depend on tax and benefit rules controlled by another. Westminster eventually agreed in principle,[^1] but Wales had spent three months seeking an answer without a published deadline. Where governments share responsibility for addressing hardship, there should be a duty to cooperate, a deadline for decisions and clear accountability for delays. Families shouldn't bear the consequences of a system that fails to join up the help governments provide.
 
-Wales identified a problem, designed a response and found the money. Whether families received that money in full depended on ministers who don't answer to the Senedd and faced no deadline. This time the answer was yes. Next time it may be no, or simply nothing.
-
-Governments should cooperate. But when one government pays and another decides, accountability breaks down. Welsh ministers will answer for Cynnal. UK ministers decided whether it could work. That imbalance deserves attention long after the first payment is made.
+*Updated 29 December 2026: closing section rewritten to explain why this matters beyond Wales.*
 
 [^1]: Stephen Kinnock, Secretary of State for Wales, written ministerial statement HCWS559, 9 December 2026, <https://questions-statements.parliament.uk/written-statements/detail/2026-12-09/hcws559>; and UK Government, "Exemption secured by UK Government to support child payment pilot in Wales", 9 December 2026, https://www.gov.uk/government/news/exemption-secured-by-uk-government-to-support-child-payment-pilot-in-wales
 

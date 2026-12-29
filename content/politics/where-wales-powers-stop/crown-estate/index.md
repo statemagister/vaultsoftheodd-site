@@ -6,9 +6,9 @@ author: "Drew Griffiths"
 series: "wales-powers"
 weight: 2
 classification: "Refused (20 November 2026)"
-evidence_reviewed: 2026-12-13
+evidence_reviewed: 2026-12-26
 first_published: 2026-12-16
-position_checked: 2026-12-13
+position_checked: 2026-12-26
 summary: "Wales's seabed earns the Crown Estate millions, but the Senedd can't decide how it's managed. Scotland can, and the UK Government has refused even to prepare for change."
 ---
 
@@ -40,9 +40,9 @@ But the prize was never mainly the money. It is the power to decide. A Welsh bod
 
 ## Why everyone should care
 
-Public assets should be managed by someone the public can hold to account. In Scotland, coastal towns can see what their seabed earns and what their council does with it. In Wales, a UK committee has found that even Parliament cannot easily see how the Crown Estate weighs profit against public benefit.[^7]
+Natural resources generate wealth, but how that wealth is distributed is a political choice. Scotland allocates revenue from marine assets within 12 nautical miles to coastal communities.[^9] Wales has no equivalent guaranteed share. Neither arrangement should be accepted without examining who benefits, what communities gain and how decisions are made. Public assets should be managed in the public interest, and the governments responsible should demonstrate how they serve it.[^7] Westminster owes Wales the evidence for refusing a power Scotland already exercises.[^5][^13]
 
-When the UK Government refuses a nation a power already exercised by its neighbour, and refuses even to prepare for how it might work, it owes the public its evidence. The Prime Minister cites the Crown Estate's scale, financial capacity and expertise as reasons for keeping the current model.[^5] But where is the published comparison showing that this arrangement benefits Wales more than the alternatives?[^13] And even a good case for the current model would not explain why the decision belongs in London rather than the Senedd.
+*Updated 29 December 2026: closing section rewritten to explain why this matters beyond Wales.*
 
 [^1]: Government of Wales Act 2006, Schedule 7A, Part 1, paragraph 2(2), preserving the reservation of the management of the Crown Estate. https://www.legislation.gov.uk/ukpga/2006/32/schedule/7A
 

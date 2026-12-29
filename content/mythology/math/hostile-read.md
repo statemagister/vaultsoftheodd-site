@@ -17,7 +17,7 @@ D1: Math's magic is materially efficacious rather than illusory. This is a commo
 
 D2: nobody successfully lies to Math. But this may be an artefact of the plot rather than a fact about the figure. Math is stationary and almost the entire action happens away from him. The cast that addresses him at all is tiny: a nephew who is being granted everything he asks for and therefore has no need to lie, a victim reporting truthfully, two culprits submitting, messengers relaying terms, and Aranrhod. Absence of successful falsehood may simply be absence of occasion.
 
-On that account the directional symmetry is real but idle: two habits that happen to point in opposite directions, unified by our choice of a word.
+On that account the directional symmetry is real but idle: two habits that happen to point in opposite directions, unified by my choice of a word.
 
 **This is the strongest attack in the set and it cannot be dismissed cheaply.** The move that gives it teeth is the claim that Aranrhod collapses into D1, which would leave the speech-strand with no positive instance at all, only a bounded absence. Two distributions would become one distribution and one silence.
 
@@ -124,3 +124,5 @@ The core survives the compression attack because the deflationary alternative mu
 ---
 
 *Outcome: one evidential strand withdrawn. One apparent falsifier raised and defeated by internal textual evidence. Three lesser claims narrowed or corrected. Central reconstruction survives.*
+
+*Updated 29 December 2026: in Attack 1, "our choice of a word" now reads "my choice of a word".*

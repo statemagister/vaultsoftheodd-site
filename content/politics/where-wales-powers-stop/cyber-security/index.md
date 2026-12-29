@@ -42,13 +42,13 @@ Wales has built its own defences, including CymruSOC, which watches over council
 
 On the main Bill, Wales wasn't overruled. The Senedd consented in October without objection. Adam Price, for the Welsh Government, said one UK law was the most coherent protection.
 
-But in July his own government had said powers like these should go to Welsh Ministers alone, unless circumstances were exceptional.[^8] Price's letter recommending consent gave its reason in one sentence: "ongoing engagement" with London.[^9] The Senedd's Legislation Committee asked him to justify each power, and for details of those talks. It said it got neither.[^10] So we can't tell whether Cardiff asked for what Scotland got. That's for Cardiff to explain, not Westminster.
+But in July his own government had said powers like these should go to Welsh Ministers alone, unless circumstances were exceptional.[^8] Price's letter recommending consent gave its reason in one sentence: "ongoing engagement" with London.[^9] The Senedd's Legislation Committee asked him to justify each power, and for details of those talks. It said it got neither.[^10] So the published record doesn't show whether Cardiff asked for what Scotland got. That's for Cardiff to explain, not Westminster.
 
 ## What Wales could gain
 
 A say before the rules change, not an explanation afterwards.
 
-The UK Government could promise now, in writing, to obtain Welsh Ministers' agreement before changing the rules for services they regulate. Parliament could put that into law later. Welsh hospitals would get earlier warning of what's coming, and Wales could plan the money and staff to meet it.
+The UK Government could promise now, in writing, to obtain Welsh Ministers' agreement before changing the rules for services they regulate. Parliament could put that into law later. Westminster retains the power to legislate even in devolved areas. Any further devolution needs safeguards that Westminster cannot set aside on its own. Welsh hospitals would get earlier warning of what's coming, and Wales could plan the money and staff to meet it.
 
 Wales needn't wait to do its own part, starting with finding and closing every account like that one.
 
@@ -57,6 +57,8 @@ Wales needn't wait to do its own part, starting with finding and closing every a
 In 2024 an attack on a laboratory company used by London hospitals postponed more than 10,000 appointments and about 1,700 procedures at two hospital trusts.[^11] If that happened here, Welsh patients would wait and the Welsh Government would have to answer for it.
 
 Patients should be able to hold a government to account for protecting their health service. That government needs enough authority to do the job. That's true anywhere in the UK.
+
+*Updated 29 December 2026: added a sentence on the limits of devolved powers, and "So we can't tell whether Cardiff asked for what Scotland got" now reads "So the published record doesn't show whether Cardiff asked for what Scotland got".*
 
 [^1]: Information Commissioner's Office (ICO), 20 October 2026, <https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/10/password1-is-not-an-appropriate-password/> and reprimand to Data Cymru, 14 October 2026, <https://ico.org.uk/action-weve-taken/enforcement/2026/10/local-government-data-unit-wales> Paragraph 3 of the reprimand says Data Cymru was funded and wholly owned by local government in Wales. It has since become part of the Welsh Local Government Association.
 

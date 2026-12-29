@@ -113,7 +113,9 @@ I hope this adds to Roger E. Moore’s recent work. In “Oerthly Parallels” (
 
 I am most interested in documents from the time and in firsthand memories, including any that contradict me. Please get in touch through this website.
 
-**A note to David Megarry:** if you ever read this, thank you for sharing your copy of the map. I would love to show it here beside North America. If you would be happy to allow that, or can tell us who else to ask, please get in touch.
+**A note to David Megarry:** if you ever read this, thank you for sharing your copy of the map. I would love to show it here beside North America. If you would be happy to allow that, or can tell me who else to ask, please get in touch.
+
+*Updated 29 December 2026: “tell us who else to ask” now reads “tell me who else to ask”.*
 
 ## Sources
 

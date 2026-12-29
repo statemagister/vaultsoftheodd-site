@@ -3,7 +3,7 @@ title: "Should You Wait for a Bigger Pension?"
 subtitle: "Only if what you get is worth what you give up."
 date: 2027-02-01T07:00:00+00:00
 weight: 98
-draft: true
+draft: false
 description: "Delaying your State Pension makes every payment bigger. Whether it makes the total bigger depends on something nobody can tell you."
 tags: ["state pension"]
 uk_rules: true

@@ -30,7 +30,7 @@ That is exactly the kind of choice Wales should make. Weighing a line's cost aga
 
 ## What Cardiff has done
 
-The Welsh Government hasn't yet said which route it wants. Asked in the Senedd on 8 December whether it supported the mid Wales route, the Cabinet Minister, Adam Price, described almost daily contact with the planners but gave no answer.[^12] In August, officials undertook to find out what each route would mean for the local network, and whether existing lines could carry more.[^13] We found no published Welsh economic case for either route. The National Infrastructure Commission for Wales has warned that without clear strategic guidance from ministers, there is a risk of a policy vacuum.[^14]
+The Welsh Government hasn't yet said which route it wants. Asked in the Senedd on 8 December whether it supported the mid Wales route, the Cabinet Minister, Adam Price, described almost daily contact with the planners but gave no answer.[^12] In August, officials undertook to find out what each route would mean for the local network, and whether existing lines could carry more.[^13] I found no published Welsh economic case for either route. The National Infrastructure Commission for Wales has warned that without clear strategic guidance from ministers, there is a risk of a policy vacuum.[^14]
 
 That doesn't excuse the system. Even a strong Welsh case would only be one input to a decision taken elsewhere.
 

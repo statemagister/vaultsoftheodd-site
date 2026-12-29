@@ -50,7 +50,7 @@ The difference, about £547 million (47%), is the cost of building the line. The
 
 ### Where things stand
 
-NESO hasn't chosen a route. It plans to consult on its draft national energy plan early in 2027, with the network plan to follow in 2028. The Welsh Government hasn't published a preferred route or an economic case for either option. NESO's June appraisal compares the routes on several grounds, but we found no published comparison of their whole-system costs: the cost to consumers, the effect on the local distribution network, and the value of what each would connect. Unpublished work may exist; NESO says it is doing that analysis now.
+NESO hasn't chosen a route. It plans to consult on its draft national energy plan early in 2027, with the network plan to follow in 2028. The Welsh Government hasn't published a preferred route or an economic case for either option. NESO's June appraisal compares the routes on several grounds, but I found no published comparison of their whole-system costs: the cost to consumers, the effect on the local distribution network, and the value of what each would connect. Unpublished work may exist; NESO says it is doing that analysis now.
 
 Whichever route is chosen, the decision won't be Wales's. That is the structural point, and it holds even if the choice goes Wales's way.
 

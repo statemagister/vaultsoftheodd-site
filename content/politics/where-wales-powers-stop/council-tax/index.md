@@ -38,7 +38,7 @@ The published Cabinet minutes record the decision and its reasons, but contain n
 
 ## Where Westminster fits
 
-Cardiff points to "less funding coming from the UK government".[^9] That pressure is real. The Welsh block grant for day-to-day spending in 2027-28 is 0.6% higher in cash terms, a cut of 1.5% after inflation.[^10] But relief would have started in 2028-29, when the IFS forecasts funding growing again by 1.8% in real terms, subject to the UK's next Spending Review.[^11] Westminster determines much of Wales's funding, but we found no request to it for money to fund this revaluation. Choosing postponement over a scheme costing £1m in its first year was Cardiff's decision.
+Cardiff points to "less funding coming from the UK government".[^9] That pressure is real. The Welsh block grant for day-to-day spending in 2027-28 is 0.6% higher in cash terms, a cut of 1.5% after inflation.[^10] But relief would have started in 2028-29, when the IFS forecasts funding growing again by 1.8% in real terms, subject to the UK's next Spending Review.[^11] Westminster determines much of Wales's funding, but I found no request to it for money to fund this revaluation. Choosing postponement over a scheme costing £1m in its first year was Cardiff's decision.
 
 ## What Wales could gain
 
@@ -50,7 +50,7 @@ Wales has done this before. In 2005 it revalued council tax, moving beyond the 1
 
 ## Why everyone should care
 
-This series asks where Wales's powers stop. In this case, Westminster hasn't prevented Wales from acting. When Cardiff holds the power it needs and still delays, voters are entitled to what we ask of Westminster: the published evidence for the choice.
+This series asks where Wales's powers stop. In this case, Westminster hasn't prevented Wales from acting. When Cardiff holds the power it needs and still delays, voters are entitled to what this series asks of Westminster: the published evidence for the choice.
 
 [^1]: IFS, *Postponing Wales's council tax revaluation would mean over 300,000 households continue to pay 'too much' tax*, 8 December 2026, <https://ifs.org.uk/articles/postponing-waless-council-tax-revaluation-would-mean-over-300000-households-continue-pay>
 

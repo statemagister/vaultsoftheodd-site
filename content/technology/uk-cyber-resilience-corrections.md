@@ -32,7 +32,7 @@ Source: William Turvill, Jill Treanor and Hannah Prevett, "Hackers overwhelm eme
 
 These are listed because they changed a conclusion. All were made on 15 and 16 December 2026, before anything was published.
 
-| What we first thought | What the evidence shows |
+| What I first thought | What the evidence shows |
 |---|---|
 | Investigated cases were less likely to have a recorded size | The difference was an effect of timing. It disappears when year and type of attack are matched |
 | Delays at the Information Commissioner's Office (ICO) were still growing | Its oldest cases had been cleared, though the total waiting stayed high |
@@ -51,12 +51,12 @@ These are listed because they changed a conclusion. All were made on 15 and 16 D
 | Question | Who can answer | Expected | What would change |
 |---|---|---|---|
 | Why do two ICO totals for July to September 2025 differ, 6,649 against 3,480? | ICO | No fixed date | Both UK articles. Paper, section 3.4 |
-| What was the ICO's response to our freedom of information request? | ICO | About 15 to 18 January 2027 | Paper, sections 3 and 4 |
-| How many breach reports were received in July to September 2026? We predict 5,800 to 6,200 | ICO performance report | Not announced | Paper, section 9.4 |
+| What was the ICO's response to my freedom of information request? | ICO | About 15 to 18 January 2027 | Paper, sections 3 and 4 |
+| How many breach reports were received in July to September 2026? I predict 5,800 to 6,200 | ICO performance report | Not announced | Paper, section 9.4 |
 | Was the rise in reported cyber incidents sustained in October to December 2026? | ICO trends file | About late February to March 2027 | Paper, sections 3.5 and 9.4 |
 | Will the Cyber Monitoring Centre revise its £1.9bn estimate? | Cyber Monitoring Centre | Not known | Paper, section 7.3 |
 | Will lessons from the December 2026 exercise be published? | National Crime Agency, Home Office | Not known | Both UK articles. Paper, section 6.3 |
-| When will the Cyber Security and Resilience Bill become an Act, and does the final text change what we say about Wales? | Parliament | Soon. Final text agreed 14 December 2026 | Welsh article. Paper, section 8.2 |
+| When will the Cyber Security and Resilience Bill become an Act, and does the final text change what I say about Wales? | Parliament | Soon. Final text agreed 14 December 2026 | Welsh article. Paper, section 8.2 |
 | Will the Welsh Government publish the fuller explanation it promised the Senedd? | Welsh Government | Not known | Welsh article. Paper, section 8.2 |
 | Will policing be devolved to Wales? | UK and Welsh governments | Not known | Paper, section 8.4 |
 | How will the government answer the House of Lords resilience committee? | Government | Not known | Paper, section 6.3 |

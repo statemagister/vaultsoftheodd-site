@@ -81,7 +81,7 @@ There is good news. Nationally significant incidents handled by the NCSC fell fr
 
 What I haven't found is a published test of whether Britain could cope with several severe attacks at once. A House of Lords committee has asked for more testing of risks that interact.[^28] That doesn't prove Britain is unprepared, and some assessments may rightly be confidential.
 
-On 26 December, The Sunday Times reported that incident response specialists were turning businesses away.[^29] We don't know how widespread the shortage was, or whether other providers could take the work. But a business's recovery plan may depend on specialists who are already helping somebody else.
+On 26 December, The Sunday Times reported that incident response specialists were turning businesses away.[^29] I don't know how widespread the shortage was, or whether other providers could take the work. But a business's recovery plan may depend on specialists who are already helping somebody else.
 
 ## What would help
 

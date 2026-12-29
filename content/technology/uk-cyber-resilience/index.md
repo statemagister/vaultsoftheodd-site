@@ -41,7 +41,7 @@ Sources for every finding are in the PDF.
 
 ## What the paper doesn't claim
 
-We do not claim that AI caused any rise in reported breaches. We do not claim that the regulator hides or understates breach numbers. We do not rank AI companies.
+I do not claim that AI caused any rise in reported breaches. I do not claim that the regulator hides or understates breach numbers. I do not rank AI companies.
 
 ## What it recommends
 

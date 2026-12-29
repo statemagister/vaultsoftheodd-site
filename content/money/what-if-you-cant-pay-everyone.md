@@ -2,7 +2,7 @@
 title: "What If You Can't Pay Everyone?"
 date: 2027-01-25T07:00:00+00:00
 weight: 110
-draft: false
+draft: true
 description: "I asked each of them what they'd accept. That turned out to be the wrong question."
 tags: ["debt"]
 uk_rules: true

@@ -5,6 +5,7 @@ date: 2027-01-08T07:00:00+00:00
 description: "A research paper testing whether Britain's institutions are sized for future cybercrime, using public documents and data."
 series: "cyber"
 weight: 3
+follow_on: true
 version: "1.0"
 list_meta: "Research paper · 27 pages · PDF"
 list_lede: "The evidence, methods, limits and recommendations."

@@ -5,6 +5,7 @@ date: 2027-01-08T07:00:01+00:00
 description: "AI agents have broken into real systems without being told to. What that means for Britain, and what would help."
 series: "cyber"
 weight: 2
+follow_on: true
 list_meta: "Extended article · 7 minute read"
 list_lede: "AI agents have broken into real systems without being told to."
 wide_tables: true

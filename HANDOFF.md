@@ -129,23 +129,37 @@ This trips up every newcomer. Keep the two ideas separate:
   field are unaffected. The logic is the `<title>` line in
   `layouts/partials/head.html`.
 
-### Home page banner (the newest article)
+### Home page banner (the newest lead article)
 
-- The banner above the vaults on the home page always shows the newest
-  published article in any vault (Drew's decision, 29 December 2026). Because
-  every publish is a deploy, the article that has just gone live takes the
-  banner in the same deploy and keeps it until the next article goes live.
-  Nothing has to be set per article.
+- The banner above the vaults on the home page shows the newest published
+  **lead** article in any vault (Drew's decision, 29 December 2026). Because
+  every publish is a deploy, the lead article that has just gone live takes the
+  banner in the same deploy and keeps it until the next one goes live. Nothing
+  has to be set for an ordinary article.
+- **Follow-on pieces** in a set (the second and third parts) never take the
+  banner. They still appear in their own section in the usual order. Mark one
+  with `follow_on: true` in its front matter. Where the file is not ours to
+  edit (the Encounter Guides, checked against Drew's copies), list it in
+  `banner_follow_ons` in `hugo.toml` instead. Marked now: When AI Becomes the
+  Attacker and the UK cyber resilience paper (`follow_on: true`); Encounter
+  Guides II and III (`hugo.toml`). Money articles, the weekly Where Wales's
+  Powers Stop articles, Who Is Icarus? and the network paper are lead articles.
+- **Several lead articles on the same morning** (within 12 hours of the newest):
+  the one marked `home_feature_first: true` takes the banner, whatever the
+  times; otherwise the latest time, to the second, does. The short article
+  AI Is Changing Cybercrime carries the mark, so it takes the 8 January launch
+  banner rather than the network paper.
 - The line above the title reads "Latest · <vault>". A page can set its own
-  with **`home_feature_kicker`** (the Frank Mentzer tribute uses "A tribute ·
+  with `home_feature_kicker` (the Frank Mentzer tribute uses "A tribute ·
   Dungeons & Dragons").
-- Left out: pages with `noindex: true` or `listed: false` (such as the
-  corrections register), and any page that sets **`home_feature: false`**.
-- Pages published the same morning are ordered by their time to the second,
-  as the Technology launch pages are (07:00:00, 07:00:01, 07:00:02); the latest
-  time takes the banner. On an exact tie the banner went to Money 93 over
-  Encounter Guide II in a test build, but give the one you want a later second
-  rather than rely on that.
+- Also left out: pages with `noindex: true` or `listed: false` (such as the
+  corrections register), and any page with `home_feature: false`.
+- Test builds on 29 December 2026: Frank Mentzer tribute until 4 January;
+  Money 93 on 4 January (also with Encounter Guide II cleared and timed later);
+  council tax on 6 January; AI Is Changing Cybercrime on 8 January (also with
+  the network paper and the other cyber pieces timed later); Who Is Icarus? on
+  15 January; the Money article of 1 February on 4 February (also with
+  Encounter Guide III cleared).
 - The logic is at the top of `layouts/index.html`. It replaced the earlier
   `home_feature_until` dates, which are no longer read.
 

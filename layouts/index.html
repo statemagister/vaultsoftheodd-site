@@ -11,23 +11,37 @@
   </div>
 </section>
 
-{{- /* The banner above the vaults shows the newest published article in any
-       vault. Future-dated pages and drafts are not built, and every publish is
-       a deploy, so the article that has just gone live takes the banner in the
-       same deploy and keeps it until the next one. Same-morning pages are
-       ordered by their time, to the second, as the Technology launch pages are.
-       Left out: pages marked `noindex: true` or `listed: false`, and any page
-       with `home_feature: false`. A page can set its own `home_feature_kicker`;
-       otherwise the line above the title reads "Latest · <vault>". */ -}}
+{{- /* The banner above the vaults shows the newest published lead article in
+       any vault. Future-dated pages and drafts are not built, and every publish
+       is a deploy, so the lead article that has just gone live takes the banner
+       in the same deploy and keeps it until the next one.
+       Follow-on pieces in a set (the second and third parts) never take it; they
+       still appear in their own section in the usual order. A follow-on carries
+       `follow_on: true`, or is listed in `banner_follow_ons` in hugo.toml when
+       its file is not ours to edit.
+       When several lead articles go live the same morning (within 12 hours of
+       the newest), one marked `home_feature_first: true` takes the banner,
+       whatever their times; otherwise the latest time, to the second, does.
+       Also left out: pages marked `noindex: true` or `listed: false`, and any
+       page with `home_feature: false`. A page can set its own
+       `home_feature_kicker`; otherwise the line above the title reads
+       "Latest · <vault>". */ -}}
 {{- $vaultNames := dict "gaming" "Gaming" "stories" "Stories" "mythology" "Mythology" "politics" "Politics" "economics" "Economics" "money" "Money" "technology" "Technology" }}
+{{- $followOns := site.Params.banner_follow_ons | default slice }}
 {{- $candidates := slice }}
 {{- range site.RegularPages }}
-  {{- if and (index $vaultNames .Section) (ne .Params.noindex true) (ne .Params.listed false) (ne .Params.home_feature false) }}
+  {{- $file := "" }}{{ with .File }}{{ $file = .Path }}{{ end }}
+  {{- if and (index $vaultNames .Section) (ne .Params.noindex true) (ne .Params.listed false) (ne .Params.home_feature false) (ne .Params.follow_on true) (not (in $followOns $file)) }}
     {{- $candidates = $candidates | append . }}
   {{- end }}
 {{- end }}
 {{- with $candidates }}
-{{- with index (sort . "Date" "desc") 0 }}
+{{- $newest := index (sort . "Date" "desc") 0 }}
+{{- $pick := $newest }}
+{{- range . }}
+  {{- if and (eq .Params.home_feature_first true) (lt ($newest.Date.Sub .Date).Hours 12.0) }}{{ $pick = . }}{{ end }}
+{{- end }}
+{{- with $pick }}
 <section class="home-feature" aria-label="Latest article">
   <div class="wrap">
     <a class="home-feature-card" href="{{ .RelPermalink }}">

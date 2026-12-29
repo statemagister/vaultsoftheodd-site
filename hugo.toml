@@ -21,6 +21,14 @@ timeZone = "Europe/London"
   # Cloudflare Web Analytics (cookieless). Paste the token from your
   # Cloudflare dashboard > Analytics & Logs > Web Analytics. Leaving it
   # blank simply omits the analytics snippet.
+  # Home page banner: follow-on pieces in a set (the second and third parts)
+  # never take it. These are listed here, by file under content/, because their
+  # files are checked against Drew's copies and are not edited. Other follow-ons
+  # carry `follow_on: true` in their own front matter. See HANDOFF.md.
+  banner_follow_ons = [
+    "gaming/ravenloft-i6-encounter-guide-ii.md",
+    "gaming/ravenloft-i6-encounter-guide-iii.md",
+  ]
   cloudflareToken = "62f17538dacb49e2979a2dd99a91bed4"
   # giscus comments (GitHub Discussions). Fill these in after enabling
   # Discussions on the public site repo and installing the giscus app:

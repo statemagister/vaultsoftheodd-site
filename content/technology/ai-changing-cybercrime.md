@@ -5,6 +5,7 @@ date: 2027-01-08T07:00:02+00:00
 description: "Attackers are getting faster. Can Britain's defenders, regulators and public services keep up?"
 series: "cyber"
 weight: 1
+home_feature_first: true
 list_meta: "Article · 3 minute read"
 list_lede: "Attackers, defenders and regulators are working to different clocks."
 wide_tables: true

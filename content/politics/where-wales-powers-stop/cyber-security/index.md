@@ -48,7 +48,7 @@ But in July his own government had said powers like these should go to Welsh Min
 
 A say before the rules change, not an explanation afterwards.
 
-The UK Government could promise now, in writing, to obtain Welsh Ministers' agreement before changing the rules for services they regulate. Parliament could put that into law later. Westminster retains the power to legislate even in devolved areas. Any further devolution needs safeguards that Westminster cannot set aside on its own. Welsh hospitals would get earlier warning of what's coming, and Wales could plan the money and staff to meet it.
+The UK Government could promise now, in writing, to obtain Welsh Ministers' agreement before changing the rules for services they regulate. Parliament could put that into law later. Welsh hospitals would get earlier warning of what's coming, and Wales could plan the money and staff to meet it. Westminster retains the power to legislate even in devolved areas. Any further devolution needs safeguards that Westminster cannot set aside on its own.
 
 Wales needn't wait to do its own part, starting with finding and closing every account like that one.
 

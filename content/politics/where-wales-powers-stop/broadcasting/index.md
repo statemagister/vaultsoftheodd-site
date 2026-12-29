@@ -14,7 +14,7 @@ summary: "The UK Government has set out the BBC's future under a permanent Chart
 
 ## What's going wrong
 
-A democracy needs news about itself. Most people in Wales get their political news from UK-wide outlets, and a Cardiff University study found they often can't tell whether a story applies to Wales.[^1] In a survey for the same research, 69% didn't know that policing is controlled by Westminster.[^2] Voters can't hold the Senedd to account for what they don't know it does.
+A democracy needs news about itself. Most people in Wales get their political news from UK-wide outlets, and a Cardiff University study found they often can't tell whether a story applies to Wales.[^1] In a survey for the same research, 69% didn't know that policing is controlled by Westminster.[^2]
 
 Meanwhile BBC Cymru Wales is cutting 58 roles, and more than 250 hours of Radio Cymru news and sport are at risk. The Welsh Language Commissioner is reported to be investigating whether those savings decisions, including Wales's share, had to meet Welsh language standards; the BBC says they're exempt.[^3]
 
@@ -22,7 +22,7 @@ Meanwhile BBC Cymru Wales is cutting 58 roles, and more than 250 hours of Radio 
 
 On 16 December the UK Government published its plans for the BBC. From January 2028 the corporation would have a permanent Charter, reviewed every ten years.[^4] The TV licence would become a "national media licence" paid by every household, at a standard £150 rising with inflation, with existing concessions kept and a cheaper basic tier proposed. TV Licensing would still collect it.[^5] The Government keeps the funding decision: "it is right that the democratically-elected government should take ultimate responsibility".[^6]
 
-The plans also remove the Board's members for the nations. Under the current Charter, the member for Wales can't be appointed without the agreement of Welsh Ministers.[^7] In future the Board would appoint its own members, apart from the Chair, who stays a UK Government appointment. The stated aim is fewer political appointments and a more independent BBC.[^8] That is a fair aim, and UK ministers give up most of their own appointments too. But they keep the top one, and Wales keeps none. The Board would still have to include someone with a deep connection to each nation, and new committees and advisory panels would oversee services there.[^8]
+The plans also remove the Board's members for the nations. Under the current Charter, the member for Wales can't be appointed without the agreement of Welsh Ministers.[^7] In future the Board would appoint its own members, apart from the Chair, who stays a UK Government appointment. The stated aim is fewer political appointments and a more independent BBC.[^8] That is a fair aim, and UK ministers give up most of their own appointments too. But they keep the top one, and Wales keeps none. The Board would still need someone with a deep connection to each nation, and new committees and advisory panels would oversee services there.[^8]
 
 The plans designate Welsh as an "at-risk public service genre". S4C keeps its current funding, with extra money for children's programmes.[^9]
 
@@ -40,7 +40,7 @@ Steps short of that would still matter. At the very least, Wales should keep its
 
 ## Why everyone should care
 
-The BBC spends more in Wales than it estimates it raises here: £216 million against £196 million last year. But spending in Wales isn't spending for Wales: £69 million went on BBC content specifically for Wales.[^15] The question is who decides what the money buys. Welsh households will pay for a broadcaster whose priorities for Wales are decided outside Welsh democratic control, under a Charter Wales can comment on but not shape. If Welsh democracy depends on Welsh news, the decisions about that news should be made in Wales.
+The BBC estimates it spent £216 million in Wales last year against £196 million raised here, but only £69 million went on content specifically for Wales.[^15] The question is who decides what the money buys. The plans remove the Board's members for Scotland and Northern Ireland too, and extend the licence requirement to households across the UK regardless of what they watch, subject to concessions.[^5][^8] Wherever you live, the question is whether the people who fund a public broadcaster have any say, through those they elect, in how it serves them. If democracy depends on news about itself, decisions about that news belong close to the people it serves.
 
 [^1]: Cardiff University, "UK-wide news outlets are failing to help voters understand devolved powers before Senedd election, study finds", 7 April 2026, <https://www.cardiff.ac.uk/news/view/3037124-uk-wide-news-outlets-are-failing-to-help-voters-understand-devolved-powers-before-senedd-election,-study-finds>
 

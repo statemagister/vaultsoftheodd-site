@@ -42,7 +42,7 @@ Control wouldn't mean every line must run through Wales whatever the cost. It wo
 
 ## Why everyone should care
 
-Where power lines go shapes where industry, jobs and new homes can go. NESO weighs projected generation and demand, not just today's, but against priorities set for Britain as a whole. The deeper question is who sets those priorities for Wales. A line built in the 2030s will shape the Welsh economy for decades.
+Where power lines go shapes where industry, jobs and new homes can go, across Britain. NESO weighs projected generation and demand against priorities set for Britain as a whole, so those priorities can enable or constrain economic growth in communities across Britain. The deeper question is who sets them. A line built in the 2030s will shape regional economies for decades.
 
 [^1]: National Grid Electricity Transmission, RIIO-T3 regional reports (Wales), <https://riiot3.nationalgrid.com/regional-reports>
 

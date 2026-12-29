@@ -50,7 +50,7 @@ Wales has done this before. In 2005 it revalued council tax, moving beyond the 1
 
 ## Why everyone should care
 
-This series asks where Wales's powers stop. In this case, Westminster hasn't prevented Wales from acting. When Cardiff holds the power it needs and still delays, voters are entitled to what this series asks of Westminster: the published evidence for the choice.
+Council tax in England and Scotland still rests on 1991 values, older still.[^12] Wherever you live, the question is the same: when a government has the power to reform and chooses to delay, it should publish the evidence for that choice. This series asks that of Westminster. It applies to Cardiff too.
 
 [^1]: IFS, *Postponing Wales's council tax revaluation would mean over 300,000 households continue to pay 'too much' tax*, 8 December 2026, <https://ifs.org.uk/articles/postponing-waless-council-tax-revaluation-would-mean-over-300000-households-continue-pay>
 

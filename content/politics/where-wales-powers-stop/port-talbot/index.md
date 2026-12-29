@@ -40,7 +40,7 @@ When Westminster saved Scunthorpe, it said steel was vital to national security 
 
 Ministers cite Tata's commercial decision, and Tata, unlike Scunthorpe's owner, was investing in a future for the site. But a government that could legislate for Scunthorpe in a day could have legislated for Port Talbot in a year. It chose not to, and the Senedd couldn't compel it. The question isn't whether Welsh jobs deserve special treatment. It's whether they deserve equal consideration, and who should decide.
 
-[^1]: ITV Wales, "Tata Steel expect delay to new arc furnace due to electricity supply issue", 8 June 2026, <https://www.itv.com/news/wales/2026-06-08/tata-steel-expect-delay-to-new-arc-furnace-due-to-electricity-supply-issue>; and ITV Wales, "UK Government confirms commitment to invest £500m in Tata Steel", 11 September 2024, <https://itv.com/news/wales/2024-09-11/government-confirms-commitment-to-invest-500m-in-tata>
+[^1]: ITV Wales, "Tata Steel expect delay to new arc furnace due to electricity supply issue", 8 June 2026, <https://www.itv.com/news/wales/2026-06-08/tata-steel-expect-delay-to-new-arc-furnace-due-to-electricity-supply-issue>; and ITV Wales, "UK Government confirms commitment to invest £500m in Tata Steel", 11 September 2024, <https://www.itv.com/news/wales/2024-09-11/government-confirms-commitment-to-invest-500m-in-tata>
 
 [^2]: UK Government, "Statement on behalf of the Tata Steel/Port Talbot Transition Board", 11 December 2026 (Board meeting of 10 December 2026), <https://www.gov.uk/government/news/statement-on-behalf-of-the-tata-steelport-talbot-transition-board--3>
 
@@ -52,7 +52,7 @@ Ministers cite Tata's commercial decision, and Tata, unlike Scunthorpe's owner, 
 
 [^6]: GMB, "Joint statement on Tata announcement", January 2024, <https://www.gmb.org.uk/news/joint-statement-on-tata-announcement>; and S&P Global, "Tata Steel UK to proceed with Port Talbot shutdown", 25 April 2024, <https://www.spglobal.com/energy/en/news-research/latest-news/metals/042524-tata-steel-uk-to-proceed-with-port-talbot-shutdown-move-toward-electric-arc-furnace-production>
 
-[^7]: ITV News, "'Better deal available' for Port Talbot steel jobs, says Business Secretary", 7 July 2024, <https://itv.com/news/2024-07-07/better-deal-available-for-port-talbot-steel-jobs-says-business-secretary>; and UK Parliament, Written Statement HCWS87, 11 September 2024, <https://questions-statements.parliament.uk/written-statements/1728749>
+[^7]: ITV News, "'Better deal available' for Port Talbot steel jobs, says Business Secretary", 7 July 2024, <https://www.itv.com/news/2024-07-07/better-deal-available-for-port-talbot-steel-jobs-says-business-secretary>; and UK Parliament, Written Statement HCWS87, 11 September 2024, <https://questions-statements.parliament.uk/written-statements/detail/2024-09-11/HCWS87>
 
 [^8]: Jack Simpson, "Blow for British steel industry as 2,500 jobs go at Port Talbot", The Guardian, 11 September 2024, <https://www.theguardian.com/business/2024/sep/11/blow-for-british-steel-industry-as-2500-jobs-go-at-port-talbot>; and The Guardian, business live, 11 September 2024, <https://www.theguardian.com/business/live/2024/sep/11/uk-economy-gdp-figures-us-inflation-business-live>
 
@@ -66,7 +66,7 @@ Ministers cite Tata's commercial decision, and Tata, unlike Scunthorpe's owner, 
 
 [^13]: Welsh Affairs Committee, oral evidence, 2 December 2026, Q116 to Q119, <https://committees.parliament.uk/oralevidence/18445/html>
 
-[^14]: ITV Wales, "Tata Steel: UK government accused of 'failing to keep Welsh ministers and the workforce informed'", 19 September 2023, <https://itv.com/news/wales/2023-09-19/vaughan-gething-says-tata-deal-too-little-detail-and-too-many-questions>; and Welsh Government, report on intergovernmental relations, April 2023 to July 2024, <https://www.gov.wales/providing-inter-governmental-information-to-the-senedd-report-2023-to-2024-html>
+[^14]: ITV Wales, "Tata Steel: UK government accused of 'failing to keep Welsh ministers and the workforce informed'", 19 September 2023, <https://www.itv.com/news/wales/2023-09-19/vaughan-gething-says-tata-deal-too-little-detail-and-too-many-questions>; and Welsh Government, report on intergovernmental relations, April 2023 to July 2024, <https://www.gov.wales/providing-inter-governmental-information-to-the-senedd-report-2023-to-2024-html>
 
 [^15]: Government of Wales Act 2006, section 107(5) and (6). <https://www.legislation.gov.uk/ukpga/2006/32/section/107>
 

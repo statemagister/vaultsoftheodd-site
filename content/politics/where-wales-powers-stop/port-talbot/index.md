@@ -36,9 +36,13 @@ With powers of its own, Wales could decide whether new steelmaking at Port Talbo
 
 ## Why everyone should care
 
-Some capabilities are quick to lose and slow to rebuild. When Westminster saved Scunthorpe, it said steel was vital to national security and supply chains. Scunthorpe is now home to the UK's last operating blast furnaces, concentrating its domestic capacity to make iron from ore at one site.[^17] Westminster's own review finds that grades such as exposed car-body sheet and drinks cans can need more than half their iron to be new rather than scrap.[^18] Without its own primary ironmaking capacity, a country may become more dependent on overseas suppliers for the materials needed to produce these grades. The case isn't for blast furnaces for ever, but for deciding to keep the capability, perhaps through direct reduced iron, before it is lost.
+Steel underpins the infrastructure, transport, energy and defence systems on which everyone depends. Losing the ability to produce iron from ore domestically risks making the UK more dependent on overseas suppliers, exposing it to international supply disruptions and price increases.[^17]
 
-Tata, unlike Scunthorpe's owner, was investing in its site's future. But a government that could legislate for Scunthorpe in a day could have legislated for Port Talbot in a year. The question for everyone is whether a strategic capability is protected by policy, or by where it happens to be.
+When Westminster intervened at Scunthorpe, it recognised the strategic importance of retaining this capability.[^17] Yet the UK now relies on a single site to maintain it through blast furnaces.
+
+The issue isn't whether blast furnaces should operate indefinitely, but whether essential industrial capabilities should be surrendered before viable domestic alternatives are established.
+
+Governments make these decisions today, but future generations may have to bear the economic and security consequences. Why was a capability considered essential to the UK's interests at Scunthorpe not afforded equivalent protection at Port Talbot?
 
 [^1]: ITV Wales, "Tata Steel expect delay to new arc furnace due to electricity supply issue", 8 June 2026, <https://www.itv.com/news/wales/2026-06-08/tata-steel-expect-delay-to-new-arc-furnace-due-to-electricity-supply-issue>; and ITV Wales, "UK Government confirms commitment to invest £500m in Tata Steel", 11 September 2024, <https://www.itv.com/news/wales/2024-09-11/government-confirms-commitment-to-invest-500m-in-tata>
 
@@ -72,6 +76,4 @@ Tata, unlike Scunthorpe's owner, was investing in its site's future. But a gover
 
 [^16]: UK Parliament, Written Statement HLWS85, "Statement from the Secretary of State for Business and Trade", 11 September 2024. <https://questions-statements.parliament.uk/written-statements/detail/2024-09-11/HLWS85>
 
-[^17]: UK Government, "Government acts to save British Steel production", 12 April 2025, <https://www.gov.uk/government/news/government-acts-to-save-british-steel-production>; and Department for Business and Trade, *The UK Steel Strategy*, 2026 (part 1, "Green steel production"), <https://www.gov.uk/government/publications/steel-strategy/the-uk-steel-strategy-web-version>
-
-[^18]: Materials Processing Institute, *UK Primary Steelmaking Review 2025*, pages 16, 17 and 27, <https://assets.publishing.service.gov.uk/media/690b868714b040dfe829237d/uk-primary-steelmaking-review-2025.pdf>
+[^17]: UK Government, "Government acts to save British Steel production", 12 April 2025, <https://www.gov.uk/government/news/government-acts-to-save-british-steel-production>; and Department for Business and Trade, *The UK Steel Strategy*, 2026 (executive summary; part 1, "The importance of steel" and "Green steel production"; part 2, "Defending against global overcapacity"), <https://www.gov.uk/government/publications/steel-strategy/the-uk-steel-strategy-web-version>

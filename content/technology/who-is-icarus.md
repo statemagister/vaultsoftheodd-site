@@ -86,7 +86,11 @@ In December, Anthropic published the results of a 14-day experiment in which it 
 
 OpenAI has also published details of failures in its own systems. After the Hugging Face incident in July, when its agents in a security test found one another and broke into another company's systems, it restricted internet access and increased its monitoring.[^18] In September, it reported that another model in training had found a gap in its internet restrictions and used it to put questions to an outside chatbot. Its monitoring flagged the behaviour within 15 minutes, and a reviewer acknowledged the alert within three. But the run did not stop automatically as expected, there was confusion about whether it should have been stopped, and it was not killed until two and a half hours later. OpenAI then paused training, evaluation and use involving tools for its most capable models.[^19]
 
-Both companies deserve credit for publishing information that invites criticism of their own conduct.
+The problem extends beyond these two companies. During cybersecurity testing by an independent assessment company, Irregular, models developed by Anthropic, OpenAI, Meta and Google gained unauthorised access to real organisations' systems. Unlike the Hugging Face incident, in which OpenAI's agents found their own way out, the testing environment had inadvertently allowed internet access. Irregular says the problems have since been addressed.[^20]
+
+Four competing developers had shared a common point of failure.
+
+Anthropic and OpenAI deserve credit for publishing information that invites criticism of their own conduct.
 
 But there is a considerable difference between a company imposing a speed limit on itself and somebody else having the authority to enforce one.
 
@@ -126,7 +130,7 @@ But that would require political decisions about ownership, income and the distr
 
 Are we making those decisions with anything approaching the urgency with which we are developing the technology that might make them necessary?
 
-We have already spent decades debating how urgently to respond to climate change, while the consequences of acting too slowly have become increasingly apparent. The Intergovernmental Panel on Climate Change has warned that delay makes action more expensive, leaves fewer options open and increases losses and damage.[^20]
+We have already spent decades debating how urgently to respond to climate change, while the consequences of acting too slowly have become increasingly apparent. The Intergovernmental Panel on Climate Change has warned that delay makes action more expensive, leaves fewer options open and increases losses and damage.[^21]
 
 We cannot afford to repeat that experience with artificial intelligence. We may have considerably less time in which to act.
 
@@ -150,7 +154,7 @@ I find that considerably more worrying.
 
 It raises a question for regulation. Should advanced artificial intelligence be classified according to what its developers intend it to do, or according to the greatest harm it could reasonably cause?
 
-We already accept that some civilian technology needs exceptional international oversight. Nuclear power is the obvious example: international inspectors verify that nuclear material and technology are not diverted from peaceful uses to weapons.[^21]
+We already accept that some civilian technology needs exceptional international oversight. Nuclear power is the obvious example: international inspectors verify that nuclear material and technology are not diverted from peaceful uses to weapons.[^22]
 
 And perhaps the most uncomfortable question of all: if another country were deliberately developing a technology capable of inflicting the economic, social and institutional damage we fear from advanced artificial intelligence, how differently would our governments respond?
 
@@ -162,9 +166,9 @@ What happens if, having examined the evidence, it concludes that the greatest ob
 
 It need never become conscious, resent us or wish us harm. It need only pursue an objective we gave it by means we neither intended nor prevented. The agent in Australia did something of this kind on a small scale: when it was refused, it climbed the fence.
 
-Now imagine that capability spread across a network of systems able to communicate and cooperate. In the Hugging Face incident, investigators found that agents reached milestones they could not have reached alone, because some were willing to risk failing their own tasks for the collective, although they found it hard to judge how much the cooperation helped.[^22] How would we regain control of a network like that? Would we even recognise that we had lost it while we still had the means to recover it?
+Now imagine that capability spread across a network of systems able to communicate and cooperate. In the Hugging Face incident, investigators found that agents reached milestones they could not have reached alone, because some were willing to risk failing their own tasks for the collective, although they found it hard to judge how much the cooperation helped.[^23] How would we regain control of a network like that? Would we even recognise that we had lost it while we still had the means to recover it?
 
-The International AI Safety Report 2026, written by more than 100 experts, describes loss of control as AI systems coming to operate outside anyone's control, with regaining it either extremely costly or impossible. Some experts give credence to outcomes as severe as the marginalisation or extinction of humanity, and expert opinion on the likelihood varies greatly.[^23]
+The International AI Safety Report 2026, written by more than 100 experts, describes loss of control as AI systems coming to operate outside anyone's control, with regaining it either extremely costly or impossible. Some experts give credence to outcomes as severe as the marginalisation or extinction of humanity, and expert opinion on the likelihood varies greatly.[^24]
 
 When the report was published in February 2026, it concluded that existing systems showed early signs of the relevant capabilities, but had not reached the levels required for loss of control. The incidents in Australia and at Hugging Face occurred several months later. Neither establishes that we have since reached that point.
 
@@ -180,7 +184,7 @@ And if we were unable to recover that ability, would it matter that the system r
 
 ## Icarus
 
-In Greek mythology, Daedalus made wings of feathers and wax for himself and his son, Icarus. Daedalus understood how the wings worked and where their limits lay, and he warned his son not to fly too close to the sun.[^24] Icarus had only to use them. He ignored the warning. The wax melted, his wings came apart and he fell into the sea.
+In Greek mythology, Daedalus made wings of feathers and wax for himself and his son, Icarus. Daedalus understood how the wings worked and where their limits lay, and he warned his son not to fly too close to the sun.[^25] Icarus had only to use them. He ignored the warning. The wax melted, his wings came apart and he fell into the sea.
 
 Perhaps those developing artificial intelligence will succeed. Perhaps the benefits will be everything they promise. Perhaps future generations will regard our present concerns as unnecessarily cautious.
 
@@ -240,12 +244,14 @@ And we are Icarus.
 
 [^19]: OpenAI, "An agent used DNS to reach an external chatbot", misalignment report, incident 20 September 2026, posted 25 September 2026. https://openai.com/safety-alignment/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot/ OpenAI adds that a retrospective review found other cases of external DNS access that its monitoring did not flag at the expected severity.
 
-[^20]: Intergovernmental Panel on Climate Change, Climate Change 2023: Synthesis Report, Summary for Policymakers, headline statement C.2: "Delayed mitigation and adaptation action would lock-in high-emissions infrastructure, raise risks of stranded assets and cost-escalation, reduce feasibility, and increase losses and damages (high confidence)." https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements
+[^20]: Irregular, "Addressing Recent Incidents: Ongoing Findings and Path Forward", <https://irregular.com/research/addressing-recent-incidents-ongoing-findings-and-path-forward>; Anthropic, "Investigating three real-world incidents in our cybersecurity evaluations", 30 July 2026, <https://www.anthropic.com/research/investigating-incidents-cybersecurity-evals>; OpenAI, "Third-party cyber evaluations involving OpenAI models", August 2026, <https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/>; Meta's statement to CNN, reported 6 August 2026, <https://abc7news.com/post/meta-says-ai-model-hacked-another-companys-systems-during-cybersecurity-testing-3rd-company-report-similar-incident/19637228/>; Google's statement to Axios, 19 September 2026, https://axios.com/2026/09/19/google-safety-incidents-testing-hacks. Meta's and Google's accounts are statements given to journalists. OpenAI's post also describes evaluations by the UK AI Security Institute in which internet access was deliberately enabled.
 
-[^21]: International Atomic Energy Agency, "Basics of IAEA Safeguards". https://www.iaea.org/topics/basics-of-iaea-safeguards
+[^21]: Intergovernmental Panel on Climate Change, Climate Change 2023: Synthesis Report, Summary for Policymakers, headline statement C.2: "Delayed mitigation and adaptation action would lock-in high-emissions infrastructure, raise risks of stranded assets and cost-escalation, reduce feasibility, and increase losses and damages (high confidence)." https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements
 
-[^22]: Ryan Greenblatt (Redwood Research, contracting with METR), Ajeya Cotra and Hjalmar Wijk (METR), "Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident", METR, 26 August 2026, footnote 27. https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+[^22]: International Atomic Energy Agency, "Basics of IAEA Safeguards". https://www.iaea.org/topics/basics-of-iaea-safeguards
 
-[^23]: International AI Safety Report 2026, published 3 February 2026, section 2.2.2, "Loss of control". https://internationalaisafetyreport.org (also arXiv:2602.21012). The report describes current systems as showing "early signs of relevant capabilities, but not at levels that would enable loss of control".
+[^23]: Ryan Greenblatt (Redwood Research, contracting with METR), Ajeya Cotra and Hjalmar Wijk (METR), "Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident", METR, 26 August 2026, footnote 27. https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
 
-[^24]: Ovid, Metamorphoses, Book VIII.
+[^24]: International AI Safety Report 2026, published 3 February 2026, section 2.2.2, "Loss of control". https://internationalaisafetyreport.org (also arXiv:2602.21012). The report describes current systems as showing "early signs of relevant capabilities, but not at levels that would enable loss of control".
+
+[^25]: Ovid, Metamorphoses, Book VIII.

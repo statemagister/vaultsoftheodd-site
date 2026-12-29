@@ -50,7 +50,7 @@ Wales has done this before. In 2005 it revalued council tax, moving beyond the 1
 
 ## Why everyone should care
 
-Council tax in England and Scotland still rests on 1991 values, older still.[^12] Wherever you live, the question is the same: when a government has the power to reform and chooses to delay, it should publish the evidence for that choice. This series asks that of Westminster. It applies to Cardiff too.
+Council tax bands are meant to reflect the relative values of homes. When property values change unevenly, outdated valuations can leave households paying more than they would under an updated system. That isn't peculiar to Wales: England and Scotland still band homes on 1991 values, older still.[^12] Delay is a decision like any other. Wherever you live, a government with the power to reform should publish the evidence for waiting, and say what waiting costs the people overpaying. This series asks that of Westminster. It applies to Cardiff too.
 
 [^1]: IFS, *Postponing Wales's council tax revaluation would mean over 300,000 households continue to pay 'too much' tax*, 8 December 2026, <https://ifs.org.uk/articles/postponing-waless-council-tax-revaluation-would-mean-over-300000-households-continue-pay>
 

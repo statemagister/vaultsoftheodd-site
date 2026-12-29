@@ -26,7 +26,7 @@ Not Wales. Electricity transmission is reserved to Westminster.[^6] NESO, public
 
 An analysis commissioned by RenewableUK Cymru estimates that the Welsh route could bring £1.3 billion of extra spending with Welsh businesses, around 540 long-term jobs and up to 3 gigawatts of new connections for onshore wind and solar.[^8] It also models the Welsh route at about £547 million more to build.[^9] Those are industry projections, and they are contested: the Campaign for the Protection of Rural Wales argues the report never shows the extra cost is justified, and questions how much of the spending would stay in Wales.[^10] Witnesses have also told the Senedd of concerns for farming, tourism and rural businesses.[^11]
 
-That is exactly the kind of choice Wales should make. Weighing a line's cost against what it could open up, and what it would mean for the landscape and the people living there, is a judgement about the country Wales wants to be. At present it is made against priorities set for Britain, where Welsh development counts only as far as Wales can persuade others to count it.
+That is exactly the kind of choice Wales should make. Weighing a line's cost against what it could open up, and what it would mean for the landscape and the people living there, is a judgement about the country Wales wants to be.
 
 ## What Cardiff has done
 
@@ -42,7 +42,7 @@ Control wouldn't mean every line must run through Wales whatever the cost. It wo
 
 ## Why everyone should care
 
-Where power lines go shapes where industry, jobs and new homes can go, across Britain. NESO weighs projected generation and demand against priorities set for Britain as a whole, so those priorities can enable or constrain economic growth in communities across Britain. The deeper question is who sets them. A line built in the 2030s will shape regional economies for decades.
+Avoiding unnecessary capacity protects bill payers. But places with weak networks can struggle to attract the projects that would justify investment. NESO itself acknowledged this problem in mid Wales, calling it a "chicken-and-egg situation".[^4] The risk is that infrastructure reinforces existing regional inequalities rather than helping to overcome them. Across Britain, the question is whether planning should merely serve projected demand or help create the conditions for economic growth.
 
 [^1]: National Grid Electricity Transmission, RIIO-T3 regional reports (Wales), <https://riiot3.nationalgrid.com/regional-reports>
 

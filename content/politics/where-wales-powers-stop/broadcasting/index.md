@@ -20,7 +20,7 @@ Meanwhile BBC Cymru Wales is cutting 58 roles, and more than 250 hours of Radio 
 
 ## What Westminster has decided
 
-On 16 December the UK Government published its plans for the BBC. From January 2028 the corporation would have a permanent Charter, reviewed every ten years.[^4] The TV licence would become a "national media licence" paid by every household, at a standard £150 rising with inflation, with existing concessions kept and a cheaper basic tier proposed. TV Licensing would still collect it.[^5] The Government keeps the funding decision: "it is right that the democratically-elected government should take ultimate responsibility".[^6]
+On 16 December the UK Government published its plans for the BBC. From January 2028 the corporation would have a permanent Charter, reviewed every ten years.[^4] The TV licence would become a "national media licence" paid by every household, at a standard £150 rising with inflation, with existing concessions kept and a cheaper basic tier proposed.[^5] The Government keeps the funding decision: "it is right that the democratically-elected government should take ultimate responsibility".[^6]
 
 The plans also remove the Board's members for the nations. Under the current Charter, the member for Wales can't be appointed without the agreement of Welsh Ministers.[^7] In future the Board would appoint its own members, apart from the Chair, who stays a UK Government appointment. The stated aim is fewer political appointments and a more independent BBC.[^8] That is a fair aim, and UK ministers give up most of their own appointments too. But they keep the top one, and Wales keeps none. The Board would still need someone with a deep connection to each nation, and new committees and advisory panels would oversee services there.[^8]
 
@@ -30,17 +30,17 @@ The UK Government consulted the Welsh Government earlier in the review.[^10] But
 
 ## What Cardiff has done
 
-The previous Welsh Government responded to the review; I haven't located a published copy of its response.[^12] The present Government wants broadcasting powers and is setting up a Shadow Broadcasting and Communications Authority, but has set aside £45,000 this year and expects detailed plans only early in 2028, after the new Charter takes effect.[^13] An expert panel first recommended the shadow authority in 2023.[^14] Across two governments, Wales's preparations have arrived after the decision.
+The previous Welsh Government responded to the review; I haven't located a published copy.[^12] The present Government wants broadcasting powers and is setting up a Shadow Broadcasting and Communications Authority, but has set aside £45,000 this year and expects detailed plans only early in 2028, after the new Charter takes effect.[^13] An expert panel first recommended the shadow authority in 2023.[^14] Across two governments, Wales's preparations have arrived after the decision.
 
 ## What needs to change
 
 Wales should have the legislative and financial authority to establish its own independent public service broadcaster. That doesn't mean switching off the BBC or dismantling S4C. It means broadcasting for Wales, in English and Welsh, with national news and scrutiny, independent editorial governance and secure funding decided in Wales.
 
-Steps short of that would still matter. At the very least, Wales should keep its say over its seat on the Board. Beyond that: a formal role for the Senedd in the Charter and in how the BBC serves Wales, a Welsh say in how much is spent on services for Wales, and secure, independent funding for S4C. Any new Welsh powers need safeguards that stop Westminster withdrawing them on its own. A permanent Charter makes this urgent: it removes the expiry date that forces a renewal, and with it Wales's best moment to ask.
+Steps short of that would still matter. At the very least, Wales should keep its say over its seat on the Board. Beyond that: a formal role for the Senedd in the Charter and in how the BBC serves Wales, a Welsh say in how much is spent on services for Wales, and secure, independent funding for S4C. The BBC estimates it spent £216 million in Wales last year against £196 million raised here, but only £69 million on content specifically for Wales.[^15] Any new Welsh powers need safeguards that stop Westminster withdrawing them on its own. A permanent Charter makes this urgent: it removes the expiry date that forces a renewal, and with it Wales's best moment to ask.
 
 ## Why everyone should care
 
-The BBC estimates it spent £216 million in Wales last year against £196 million raised here, but only £69 million went on content specifically for Wales.[^15] The question is who decides what the money buys. The plans remove the Board's members for Scotland and Northern Ireland too, and extend the licence requirement to households across the UK regardless of what they watch, subject to concessions.[^5][^8] Wherever you live, the question is whether the people who fund a public broadcaster have any say, through those they elect, in how it serves them. If democracy depends on news about itself, decisions about that news belong close to the people it serves.
+Voters can't hold governments to account if they can't tell which decisions those governments make.[^1][^2] In a devolved UK, public service broadcasting must report on the institutions that actually govern each audience. Under the plans, Welsh Ministers would lose their formal approval of Wales's Board member.[^7][^8] The question, wherever you live, is whether BBC governance gives each nation's needs sufficient weight while protecting editorial independence.
 
 [^1]: Cardiff University, "UK-wide news outlets are failing to help voters understand devolved powers before Senedd election, study finds", 7 April 2026, <https://www.cardiff.ac.uk/news/view/3037124-uk-wide-news-outlets-are-failing-to-help-voters-understand-devolved-powers-before-senedd-election,-study-finds>
 

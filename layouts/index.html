@@ -11,24 +11,33 @@
   </div>
 </section>
 
-{{- /* A featured piece: any page with `home_feature_until` in the future gets a
-       linked banner above the vaults. The page is built without it once that time
-       has passed, and the script hides it in the meantime, so it never outstays
-       its date even if no deploy happens on the day. */ -}}
-{{- range where site.RegularPages "Params.home_feature_until" "!=" nil }}
-{{- $until := time .Params.home_feature_until }}
-{{- if lt now $until }}
-<section class="home-feature" data-until="{{ $until.Format "2006-01-02T15:04:05Z07:00" }}" aria-label="Featured">
+{{- /* The banner above the vaults shows the newest published article in any
+       vault. Future-dated pages and drafts are not built, and every publish is
+       a deploy, so the article that has just gone live takes the banner in the
+       same deploy and keeps it until the next one. Same-morning pages are
+       ordered by their time, to the second, as the Technology launch pages are.
+       Left out: pages marked `noindex: true` or `listed: false`, and any page
+       with `home_feature: false`. A page can set its own `home_feature_kicker`;
+       otherwise the line above the title reads "Latest · <vault>". */ -}}
+{{- $vaultNames := dict "gaming" "Gaming" "stories" "Stories" "mythology" "Mythology" "politics" "Politics" "economics" "Economics" "money" "Money" "technology" "Technology" }}
+{{- $candidates := slice }}
+{{- range site.RegularPages }}
+  {{- if and (index $vaultNames .Section) (ne .Params.noindex true) (ne .Params.listed false) (ne .Params.home_feature false) }}
+    {{- $candidates = $candidates | append . }}
+  {{- end }}
+{{- end }}
+{{- with $candidates }}
+{{- with index (sort . "Date" "desc") 0 }}
+<section class="home-feature" aria-label="Latest article">
   <div class="wrap">
     <a class="home-feature-card" href="{{ .RelPermalink }}">
-      {{- with .Params.home_feature_kicker }}<span class="hf-kicker">{{ . }}</span>{{ end }}
+      <span class="hf-kicker">{{ .Params.home_feature_kicker | default (printf "Latest · %s" (index $vaultNames .Section)) }}</span>
       <span class="hf-title">{{ .Title }}</span>
       {{- with .Description }}<span class="hf-text">{{ . }}</span>{{ end }}
       <span class="hf-go">Read it <span aria-hidden="true">&rarr;</span></span>
     </a>
   </div>
 </section>
-<script>(function(){var s=document.currentScript.previousElementSibling;if(s&&Date.now()>=Date.parse(s.getAttribute('data-until')))s.hidden=true;})();</script>
 {{- end }}
 {{- end }}
 

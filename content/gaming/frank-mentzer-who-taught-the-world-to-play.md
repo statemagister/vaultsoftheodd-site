@@ -5,9 +5,7 @@ date: 2026-12-27T13:00:00+00:00
 settings: ["Greyhawk"]
 tags: ["Greyhawk", "Commentary"]
 description: "Frank was hired to correct the spelling. He went on to teach a generation to play, to finish the Temple, and to imagine a continent of his own for Oerth."
-# Featured on the home page until the end of 2 January 2027 (London),
-# taking over the slot the Oerth piece had.
-home_feature_until: 2027-01-03T00:00:00+00:00
+# Line above the title in the home page banner while this is the newest article.
 home_feature_kicker: "A tribute · Dungeons & Dragons"
 draft: false
 ---

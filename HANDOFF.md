@@ -129,6 +129,26 @@ This trips up every newcomer. Keep the two ideas separate:
   field are unaffected. The logic is the `<title>` line in
   `layouts/partials/head.html`.
 
+### Home page banner (the newest article)
+
+- The banner above the vaults on the home page always shows the newest
+  published article in any vault (Drew's decision, 29 December 2026). Because
+  every publish is a deploy, the article that has just gone live takes the
+  banner in the same deploy and keeps it until the next article goes live.
+  Nothing has to be set per article.
+- The line above the title reads "Latest · <vault>". A page can set its own
+  with **`home_feature_kicker`** (the Frank Mentzer tribute uses "A tribute ·
+  Dungeons & Dragons").
+- Left out: pages with `noindex: true` or `listed: false` (such as the
+  corrections register), and any page that sets **`home_feature: false`**.
+- Pages published the same morning are ordered by their time to the second,
+  as the Technology launch pages are (07:00:00, 07:00:01, 07:00:02); the latest
+  time takes the banner. On an exact tie the banner went to Money 93 over
+  Encounter Guide II in a test build, but give the one you want a later second
+  rather than rely on that.
+- The logic is at the top of `layouts/index.html`. It replaced the earlier
+  `home_feature_until` dates, which are no longer read.
+
 ## What is deliberately **not** in this repository
 
 The editorial control documents — **SERIES.md, HANDOVER.md, PRINCIPLES.md** — are

@@ -1196,12 +1196,22 @@ figcaption, .wp-element-caption { display: table-caption; caption-side: bottom; 
 .privacy-notice[hidden] { display: none; }
 .privacy-notice p { margin: 0 0 0.8rem; }
 .privacy-notice .pn-actions { display: flex; gap: 0.8rem; justify-content: flex-end; align-items: center; }
+.privacy-notice a { color: var(--gold-bright); text-decoration: underline; text-underline-offset: 3px; }
 .privacy-notice button {
   font-family: var(--display); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase;
-  padding: 0.4rem 0.9rem; border: 1px solid var(--gold); background: var(--gold); color: var(--bg);
+  padding: 0.4rem 0.9rem; border: 1px solid var(--gold-bright); background: var(--gold-bright); color: var(--bg);
   border-radius: 2px; cursor: pointer;
 }
-.privacy-notice button:hover { background: var(--gold-bright); border-color: var(--gold-bright); }
+.privacy-notice button:hover { background: var(--text-body); border-color: var(--text-body); }
+/* The night-sky pages pair an off-white --bg-card with pale text colours, so the
+   notice needs dark text there, as the vault cards already have. */
+html:not([data-force]) body.theme-home .privacy-notice,
+html:not([data-force]) body.theme-page .privacy-notice,
+html:not([data-force]) body.theme-journals .privacy-notice {
+  --text-body: #2b2f36;
+  --gold-bright: #3b4a5c;
+  --bg: #ffffff;
+}
 
 @media (max-width: 720px) {
   .header-top { justify-content: space-between; gap: 0.6rem; }

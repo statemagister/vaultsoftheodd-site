@@ -1,15 +1,20 @@
 ---
-title: "Contact"
+title: "Get in touch"
+seo_title: "Contact · Vaults of the ODD"
 slug: "contact"
 layout: "page"
 ---
 
-For journal enquiries, corrections, permissions, review copies, or any other business, email:
+Whether you've spotted a mistake, have a question, or want to discuss something you've read, I'd like to hear from you.
+
+Email is the best way to reach me:
 
 <p class="contact-email"><a href="mailto:contact&#64;vaultsoftheodd.com"><strong>contact&#64;vaultsoftheodd.com</strong></a></p>
 
-Comments are also welcome on any article, and I read them, but for product and permissions questions, email is the better route.
+Corrections, journal enquiries, permissions and requests for review copies are all welcome at the same address.
 
-You can also support the writing through [buymeacoffee.com/drewgriffiths](https://buymeacoffee.com/drewgriffiths).
+You can also comment on most articles, although you'll need a free GitHub account.
+
+If you enjoy the site, you can support the writing at [Buy Me a Coffee](https://buymeacoffee.com/drewgriffiths).
 
 Vaults of the ODD is written and run by Drew Griffiths in the United Kingdom.

@@ -35,10 +35,13 @@ Each article carries a label describing the decision it examines:
 
 - **Refused:** the UK Government has explicitly said no.
 - **Pending:** Wales has asked, and the UK Government has not yet decided.
+- **Agreed:** the UK Government accepted a Welsh request, or the Senedd formally consented to UK legislation affecting devolved matters.
 - **Agreed in principle:** the UK Government has said yes after Wales had to ask, with conditions still to be met.
 - **Structural:** an established legal, constitutional, financial or institutional arrangement that limits Wales's ability to act in its own interests.
 - **Overridden:** Westminster legislated without the Senedd's consent.
 - **Cardiff's decision:** the responsibility lies with the Welsh Government.
+
+Classifications can overlap. Agreement on a policy does not necessarily mean Wales has adequate powers or constitutional safeguards.
 
 Positions change. Each article shows the date its position was last checked, and when something changes the article is updated with a dated note rather than quietly rewritten.
 

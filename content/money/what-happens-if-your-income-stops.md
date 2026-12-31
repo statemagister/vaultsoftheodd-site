@@ -99,5 +99,5 @@ Put those 4 things together and you'll have a better idea of how long you could 
 - [GOV.UK: New Style Jobseeker's Allowance](https://www.gov.uk/guidance/new-style-jobseekers-allowance) if you're looking for work.
 - [GOV.UK: Check your National Insurance record](https://www.gov.uk/check-national-insurance-record) for whether your recent years are full.
 - [GOV.UK: Benefits calculators](https://www.gov.uk/benefits-calculators) for means-tested support such as Universal Credit.
-- [Citizens Advice: Income protection insurance](https://www.citizensadvice.org.uk/consumer/insurance/insurance/income-protection-insurance) for the questions to ask before buying cover.
+- [MoneyHelper: Income protection insurance](https://www.moneyhelper.org.uk/en/everyday-money/insurance/income-protection-insurance) for the questions to ask before buying cover.
 - [MoneyHelper: What is life insurance?](https://www.moneyhelper.org.uk/en/everyday-money/insurance/what-is-life-insurance) for how life insurance works and who it's meant to protect.

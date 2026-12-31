@@ -137,6 +137,11 @@ schedule:
     title: "Who Else Is Responsible If a Purchase Goes Wrong?"
     teaser: "The airline went bust while we were abroad. It turned out the flights weren't only between us and them."
     date: "2027-01-25"
+  - slug: "what-happens-if-your-income-stops"
+    title: "What Happens If Your Income Stops?"
+    subtitle: "Find out what would still come in before you need to."
+    teaser: "If your pay stopped next month, would anything still come in? It's worth finding out before you need to."
+    date: "2027-02-15"
 ---
 
 A series about money in plain language: what it is for, how it behaves, and how to think about it. It is written for people for whom money is often tight, not for those who already have plenty.

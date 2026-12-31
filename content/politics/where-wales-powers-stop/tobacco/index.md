@@ -1,7 +1,7 @@
 ---
 title: "Wales and the Beginning of the End of Legal Tobacco Sales"
 date: 2027-01-01T07:00:00+00:00
-description: "From today, no one in Wales born on or after 1 January 2009 can ever legally be sold tobacco. The policy deserves to be celebrated. The terms on which Wales agreed to it deserve to be questioned."
+description: "From 1 January 2027, no one in Wales born on or after 1 January 2009 can ever legally be sold tobacco. The policy deserves to be celebrated. The terms on which Wales agreed to it deserve to be questioned."
 author: "Drew Griffiths"
 series: "wales-powers"
 weight: 4
@@ -9,7 +9,7 @@ classification: "Agreed / Structural"
 evidence_reviewed: 2026-12-31
 first_published: 2027-01-01
 position_checked: 2026-12-31
-summary: "From today, no one in Wales born on or after 1 January 2009 can ever legally be sold tobacco. The policy deserves to be celebrated. The terms on which Wales agreed to it deserve to be questioned."
+summary: "From 1 January 2027, no one in Wales born on or after 1 January 2009 can ever legally be sold tobacco. The policy deserves to be celebrated. The terms on which Wales agreed to it deserve to be questioned."
 ---
 
 ## What has changed
@@ -50,7 +50,7 @@ Agreement should make stronger safeguards easier to secure, not unnecessary. Som
 
 ## Why everyone should care
 
-The benefits of this law will accumulate over generations. Fewer people developing smoking-related illnesses will mean fewer premature deaths, less pressure on health services and fewer families losing loved ones. But passing a law is only the beginning. Its success depends on enforcement, sustained commitment and the ability of each nation to retain its protections if another changes course. Those are reasons to strengthen the terms of cooperation, not simply celebrate the agreement reached today.
+The benefits of this law will accumulate over generations. Fewer people developing smoking-related illnesses will mean fewer premature deaths, less pressure on health services and fewer families losing loved ones. But passing a law is only the beginning. Its success depends on enforcement, sustained commitment and the ability of each nation to retain its protections if another changes course. Those are reasons to strengthen the terms of cooperation, not simply celebrate the agreement now in force.
 
 [^1]: Welsh Government, "Smoke-free generation law coming into force in Wales", 31 December 2026, <https://www.gov.wales/smoke-free-generation-law-coming-force-wales>
 

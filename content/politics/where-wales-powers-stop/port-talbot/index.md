@@ -4,7 +4,7 @@ date: 2027-01-13T08:00:00+00:00
 description: "Westminster could have kept a blast furnace burning at Port Talbot, and chose not to. It saved Scunthorpe's in a day. The decision about Welsh steel still sits in London."
 author: "Drew Griffiths"
 series: "wales-powers"
-weight: 5
+weight: 6
 classification: "Refused / Structural"
 evidence_reviewed: 2026-12-29
 first_published: 2027-01-13

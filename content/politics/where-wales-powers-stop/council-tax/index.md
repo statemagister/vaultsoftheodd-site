@@ -4,7 +4,7 @@ date: 2027-01-06T08:00:00+00:00
 description: "Council tax in Wales still rests on what homes were worth in April 2003. The Senedd already has the legislative power to bring that up to date. For the second time, it has chosen not to."
 author: "Drew Griffiths"
 series: "wales-powers"
-weight: 4
+weight: 5
 classification: "Cardiff's decision"
 evidence_reviewed: 2026-12-26
 first_published: 2027-01-06

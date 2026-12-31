@@ -4,7 +4,7 @@ date: 2027-02-10T08:00:00+00:00
 description: "The Senedd can refuse consent to a UK law in devolved areas. Westminster can pass it anyway, and has, again and again. More powers for Wales are not enough while Westminster decides whether they can be used."
 author: "Drew Griffiths"
 series: "wales-powers"
-weight: 9
+weight: 10
 classification: "Overridden"
 evidence_reviewed: 2026-12-29
 first_published: 2027-02-10

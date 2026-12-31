@@ -4,7 +4,7 @@ date: 2027-01-27T08:00:00+00:00
 description: "The UK Government has set out the BBC's future under a permanent Charter. It would end Welsh Ministers' power to approve Wales's member of the BBC Board. The decision isn't Wales's to make."
 author: "Drew Griffiths"
 series: "wales-powers"
-weight: 7
+weight: 8
 classification: "Structural"
 evidence_reviewed: 2026-12-29
 first_published: 2027-01-27

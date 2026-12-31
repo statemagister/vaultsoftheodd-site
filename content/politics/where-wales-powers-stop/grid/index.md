@@ -4,7 +4,7 @@ date: 2027-01-20T08:00:00+00:00
 description: "A new power line could decide how much room mid Wales has to connect generation and industry for decades. The choice will be made within a framework Westminster controls, starting from what is cheapest for Britain."
 author: "Drew Griffiths"
 series: "wales-powers"
-weight: 6
+weight: 7
 classification: "Structural"
 evidence_reviewed: 2026-12-29
 first_published: 2027-01-20

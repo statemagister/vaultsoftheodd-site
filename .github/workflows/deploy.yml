@@ -6,13 +6,16 @@ on:
   workflow_dispatch:
   schedule:
     # Backup only. Hugo omits future-dated content, so a Monday (Money) or
-    # Friday (Technology) post dated 07:00 London appears at the first build
+    # Friday (Technology) post dated 07:00 London, or a Wednesday (Where
+    # Wales's Powers Stop) article dated 08:00, appears at the first build
     # after its timestamp. GitHub has been delivering scheduled runs 8-10 hours
-    # late (Nov 2026), so these publishes are started by a workflow_dispatch at
-    # 07:05 London from an external scheduled task. This cron is a late safety
-    # net in case that dispatch does not happen; whenever it fires, it is after
-    # 07:00. Wednesday articles are deployed by hand.
+    # late (Nov 2026), so these publishes are started by a workflow_dispatch
+    # (07:05 London Mon/Fri, 08:05 London Wed) from external scheduled tasks.
+    # These crons are late safety nets in case that dispatch does not happen;
+    # whenever they fire, it is after the publish time. To hold an article,
+    # set it to draft: true.
     - cron: '5 7 * * 1,5'
+    - cron: '5 8 * * 3'
 
 permissions:
   contents: read

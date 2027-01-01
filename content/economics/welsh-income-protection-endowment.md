@@ -3,7 +3,7 @@ title: "A Welsh Income Protection Endowment"
 subtitle: "The institutional architecture for a permanent, self-financing Welsh institution to end the Universal Credit cliff-edge"
 slug: "welsh-income-protection-endowment"
 date: 2026-07-21T09:10:00Z
-updated: 2026-07-26
+updated: 2027-01-01
 weight: 50
 format: "discussion-paper"
 series: "wales"
@@ -17,6 +17,18 @@ aliases: ["/politics/welsh-income-protection-endowment/"]
 *This paper develops the architecture for a permanent, largely self-financing Welsh capital institution to protect workers' incomes after redundancy or lost hours, and argues that its establishment should be tested, first through an independent constitutional opinion and then through actuarial feasibility work. It is offered as an institutional design study and a starting point for that examination, not as a finished plan or a scheme Wales can necessarily enact today.*
 
 **Constitutional status.** The compatibility of this proposal with the present Welsh devolution settlement has not been established. Social security schemes supported from public funds are reserved to Westminster under the Government of Wales Act 2006, so whether a contributory endowment of this kind can be structured within Wales's existing competence, or would instead require UK legislation or intergovernmental agreement, is an open question that an independent competence opinion must resolve. Competence is moreover only the first of two gateways: even a favourable legal opinion would leave the political agreement, potentially including cooperation from the UK Government, that establishing the institution would require. This paper treats those constitutional and political gateways as the first questions, ahead of the actuarial ones, and does not assert that the scheme is within current competence or that Wales can enact it today.
+
+**Note, January 2027**
+
+The fund pays out in two different ways:
+
+- **A claim is help when you need it.** If you lose your job or your working hours are cut, you can claim a temporary income top-up. This is what the fund is for.
+- **A reward is a potential bonus at the end of your working life.** It is paid only when the fund has money to spare, and is largest for people who never needed to claim. It is not guaranteed.
+
+I tested how the fund would perform under four recession scenarios. In every scenario, the fund was able to pay every claim in full. Rewards were far less certain. In a scenario where a depression began just as the levy ended, no rewards could be paid for 77 years. Several generations would have had the protection, but no bonus.
+
+These results come from my own illustrative model. No independent study has been carried out.
+
 
 ## 1. Executive summary
 
@@ -272,6 +284,8 @@ The model is a deterministic annual recursion on the fund corpus in constant 202
 The three milestones — income-covers-claims (~£4.2bn), levy-can-stop (~£6.3bn) and the build target — are corpus levels, not fixed dates; the date each is reached depends on the five levers in Section 5. Stress tests override the claim multiplier and the return for specified years and place the shocks after the levy has ended, then let the recursion continue; the outcome assessed is whether the corpus remains above zero and claims stay payable throughout.
 
 **Known limitations.** The model is deterministic, not stochastic; it uses a single average claim rather than a distribution; it does not model behavioural responses, migration, or the detailed interaction with Universal Credit; and recession timing is stylised. A feasibility study should replace it with a stochastic model on real Welsh claim and duration data and test the recession scenarios against historical experience. The present model establishes coherence and identifies the parameters requiring validation; it does not forecast.
+
+**Note, January 2027.** The model described here leaves out the reserve in section 8; the 77-year result includes it. "Average earnings" means median full-time earnings, about £35,800. The "reward-distribution cap" in question 13 limits how much of each year's surplus can be paid as rewards. The "automatic payout taper" in question 8 belongs to an earlier design.
 
 </details>
 
